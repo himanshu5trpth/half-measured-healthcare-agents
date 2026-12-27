@@ -1,5 +1,6 @@
 import { useEffect } from 'react';
-import { ArrowLeft, ArrowRight, Compass, X } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Compass, Play, X } from 'lucide-react';
+import { BASE } from '../../lib/base';
 import { blueprintParts } from '../../lib/studies';
 
 interface TourProps {
@@ -63,6 +64,10 @@ export default function Tour({ tourIndex, onStart, onPrev, onNext, onLeave }: To
           </p>
         </div>
         <div className="bp-tour-actions">
+          <a className="hm-btn hm-btn-sm" href={BASE}>
+            <Play size={15} aria-hidden="true" />
+            Play Demo Story
+          </a>
           <button type="button" className="hm-btn hm-btn-primary hm-btn-sm" onClick={onStart}>
             Start tour
           </button>
