@@ -82,7 +82,14 @@ test('command palette opens with Ctrl+K and searches local data', async ({ page 
 test('blueprint opens the demo stories and keeps the selected terminology', async ({ page }) => {
   await page.goto('blueprint/');
   await page.getByTestId('blueprint-tour').getByRole('link', { name: 'Play Demo Story' }).click();
-  await expect(page.getByTestId('opening-allow')).toBeVisible();
+  await expect(page.getByTestId('story-chip-triage')).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('.hm-story-chip')).toHaveCount(5);
+  await expect(page.locator('img[src*="architecture.svg"]').first()).toBeVisible();
+  await page.getByTestId('story-chip-refill').click();
+  await expect(page.getByTestId('story-chip-refill')).toHaveAttribute('aria-pressed', 'true');
+  const play = page.getByTestId('player-play-pause');
+  await play.click();
+  await expect(play).toContainText(/pause|your turn/i);
   const names = page.locator('[data-place="names"]').first();
   await names.getByRole('button', { name: 'Research terms', exact: true }).click();
   await expect(names.getByRole('button', { name: 'Research terms', exact: true })).toHaveAttribute('aria-pressed', 'true');
