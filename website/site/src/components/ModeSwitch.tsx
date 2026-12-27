@@ -5,20 +5,20 @@ import { useMode, type Mode } from '../lib/mode';
 /** What changes at each place that has the switch. */
 const HELP = {
   demo: {
-    concise: 'One short sentence for each step.',
-    verbose: 'The same sentence, and what the system does in detail.',
+    concise: 'A short description of each step.',
+    verbose: 'Each step includes details about how the system works.',
   },
   findings: {
     concise: 'Each result in one or two sentences.',
-    verbose: 'Also the intervals and how to read the numbers.',
+    verbose: 'Includes intervals and explains how to read them.',
   },
   part: {
     concise: 'What the part does, in one sentence.',
-    verbose: 'Also how the part works.',
+    verbose: 'Includes how the part works.',
   },
   study: {
     concise: 'The main finding.',
-    verbose: 'Also the contribution, the limits, and maintenance.',
+    verbose: 'Includes the contribution, limitations, and maintenance.',
   },
   names: {
     concise: 'Column names in everyday words, such as “Job of the agent”.',
@@ -27,8 +27,8 @@ const HELP = {
 } as const;
 
 const MODES: { id: Mode; label: string }[] = [
-  { id: 'concise', label: 'Concise' },
-  { id: 'verbose', label: 'Verbose' },
+  { id: 'concise', label: 'Everyday terms' },
+  { id: 'verbose', label: 'Research terms' },
 ];
 
 export default function ModeSwitch({ place }: { place: keyof typeof HELP }) {
@@ -57,7 +57,7 @@ export default function ModeSwitch({ place }: { place: keyof typeof HELP }) {
 
   return (
     <div className="hm-mode-wrap" ref={wrapRef} data-testid="mode-switch" data-place={place}>
-      <div className="hm-mode-switch" role="group" aria-label="Amount of detail">
+      <div className="hm-mode-switch" role="group" aria-label="Language and detail">
         <span className={`hm-mode-pill${mode === 'verbose' ? ' is-right' : ''}`} aria-hidden="true" />
         {MODES.map((m) => (
           <button
@@ -75,7 +75,7 @@ export default function ModeSwitch({ place }: { place: keyof typeof HELP }) {
       <button
         type="button"
         className="hm-mode-help-btn"
-        aria-label="What Concise and Verbose show"
+        aria-label="How Everyday terms and Research terms differ"
         aria-expanded={open}
         aria-controls={helpId}
         onClick={() => setOpen((v) => !v)}
@@ -85,12 +85,12 @@ export default function ModeSwitch({ place }: { place: keyof typeof HELP }) {
       {open && (
         <div className="hm-mode-help" id={helpId} role="note" data-testid="mode-help">
           <p>
-            <strong>Concise.</strong> {HELP[place].concise}
+            <strong>Everyday terms.</strong> {HELP[place].concise}
           </p>
           <p>
-            <strong>Verbose.</strong> {HELP[place].verbose}
+            <strong>Research terms.</strong> {HELP[place].verbose}
           </p>
-          <p className="hm-mode-help-foot">The numbers are the same in both. Your choice holds on every page.</p>
+          <p className="hm-mode-help-foot">Only the wording and level of detail change. Your choice applies across the site.</p>
         </div>
       )}
     </div>
