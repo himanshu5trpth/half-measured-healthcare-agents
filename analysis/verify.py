@@ -52,3 +52,14 @@ assert len(a[a.real.eq(1)&a.public.eq(1)&a.design.eq('Retrospective')])==63
 assert np.isclose(100*a[['mem','plan','api']].fillna(0).mean(axis=1).mean(),71,atol=.5) and np.isclose(100*a[['real','sme','prosp']].fillna(0).mean(axis=1).mean(),40,atol=.5)
 b=a[a.sno.ne(8)]
 assert round(spearmanr(b.capability,b.assurance).statistic,2)==.12 and [int(b[b.arch.eq(k)].prosp.sum()) for k in ['Multi','Single']]==[5,10] and b.arch.eq('Multi').sum()==89
+# Exploratory check in Section 8.1: abilities that Definition 1 does not ask for (memory, reflection) against testing
+from itertools import combinations
+f=a[['mem','refl','real','sme','prosp','pilot','nonag','agentic']].fillna(0)
+two=f[['mem','refl']].mean(axis=1)
+sets=[f[list(c)].mean(axis=1).mean() for c in combinations(['real','sme','prosp','pilot','nonag','agentic'],3)]
+ix=[np.flatnonzero(a.cluster.values==c) for c in a.cluster.unique()]
+rng=np.random.default_rng(20261227)
+boot=[two.values[np.concatenate([ix[j] for j in rng.integers(0,len(ix),len(ix))])].mean() for _ in range(5000)]
+print('Memory and reflection',two.mean(),np.percentile(boot,[2.5,97.5]),'forms of testing',len(sets),min(sets),max(sets))
+assert round(100*two.mean())==61 and len(sets)==20 and round(100*min(sets))==21 and round(100*max(sets))==58 and max(sets)<two.mean()
+assert [round(100*x) for x in np.percentile(boot,[2.5,97.5])]==[54,67]
