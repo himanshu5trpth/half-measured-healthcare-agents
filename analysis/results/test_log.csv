@@ -1,0 +1,274 @@
+id,tier,label,outcome,name,method,est,lo,hi,p,p_adj
+C01,P,A,Real patient data,Unadjusted,"Risk difference, Newcombe interval, Fisher exact",-0.14358974358974363,-0.29501535618826874,0.03775848672853341,0.16108834989177573,0.1617736713139774
+C02,P,A,Expert evaluation,Unadjusted,"Risk difference, Newcombe interval, Fisher exact",-0.16837606837606833,-0.3420362039940703,0.014107679632213849,0.0808868356569887,0.1617736713139774
+C03,P,A,Prospective data,Unadjusted,"Risk difference, Newcombe interval, Fisher exact",-0.20085470085470084,-0.3584602974579025,-0.07092784761561896,0.002187555679584814,0.006562667038754442
+C01,S,A,Real patient data,"Unadjusted, sheet before 28 Sept","Risk difference, Newcombe interval, Fisher exact",-0.38428083255669465,-0.5402256063181154,-0.19406916392105528,9.378169319849126e-05,
+C02,S,A,Expert evaluation,"Unadjusted, sheet before 28 Sept","Risk difference, Newcombe interval, Fisher exact",-0.22564424890006285,-0.37242242015382854,-0.040441267717091,0.024776175431201083,
+C03,S,A,Prospective data,"Unadjusted, sheet before 28 Sept","Risk difference, Newcombe interval, Fisher exact",-0.2904628766697732,-0.45823248299078556,-0.12559905787465303,0.00047507082785272546,
+A02,Q,A,,Planning,"Kappa between the sheet before and after 28 Sept 2026. stat = raw agreement, k1 = studies changed, p = exact McNemar for one-sided drift",0.9532739987285441,,,1.0,
+A02,Q,A,,Memory,"Kappa between the sheet before and after 28 Sept 2026. stat = raw agreement, k1 = studies changed, p = exact McNemar for one-sided drift",0.8151330957870467,,,0.00634765625,
+A02,Q,A,,Reflection,"Kappa between the sheet before and after 28 Sept 2026. stat = raw agreement, k1 = studies changed, p = exact McNemar for one-sided drift",0.9030160226201696,,,0.015625,
+A02,Q,A,,External calls,"Kappa between the sheet before and after 28 Sept 2026. stat = raw agreement, k1 = studies changed, p = exact McNemar for one-sided drift",0.8569575089198831,,,0.03125,
+A02,Q,A,,Permissions,"Kappa between the sheet before and after 28 Sept 2026. stat = raw agreement, k1 = studies changed, p = exact McNemar for one-sided drift",0.9547877793725651,,,0.25,
+A02,Q,A,,Irreversible actions,"Kappa between the sheet before and after 28 Sept 2026. stat = raw agreement, k1 = studies changed, p = exact McNemar for one-sided drift",1.0,,,1.0,
+A02,Q,A,,Escalation,"Kappa between the sheet before and after 28 Sept 2026. stat = raw agreement, k1 = studies changed, p = exact McNemar for one-sided drift",0.4891074001864881,,,1.8189894035458565e-12,
+A02,Q,A,,Public data,"Kappa between the sheet before and after 28 Sept 2026. stat = raw agreement, k1 = studies changed, p = exact McNemar for one-sided drift",0.8706412935870642,,,1.0,
+A02,Q,A,,Real patient data,"Kappa between the sheet before and after 28 Sept 2026. stat = raw agreement, k1 = studies changed, p = exact McNemar for one-sided drift",0.42116076014381093,,,3.0752289603697136e-11,
+A02,Q,A,,Prospective data,"Kappa between the sheet before and after 28 Sept 2026. stat = raw agreement, k1 = studies changed, p = exact McNemar for one-sided drift",0.7037285858246558,,,0.00634765625,
+A02,Q,A,,Expert evaluation,"Kappa between the sheet before and after 28 Sept 2026. stat = raw agreement, k1 = studies changed, p = exact McNemar for one-sided drift",0.5238970588235294,,,3.6729034036397934e-08,
+A02,Q,A,,Non-agentic baseline,"Kappa between the sheet before and after 28 Sept 2026. stat = raw agreement, k1 = studies changed, p = exact McNemar for one-sided drift",0.6018058690744922,,,1.0967254638671875e-05,
+A02,Q,A,,Agentic baseline,"Kappa between the sheet before and after 28 Sept 2026. stat = raw agreement, k1 = studies changed, p = exact McNemar for one-sided drift",0.7601522842639593,,,0.000518798828125,
+A02,Q,A,,Code,"Kappa between the sheet before and after 28 Sept 2026. stat = raw agreement, k1 = studies changed, p = exact McNemar for one-sided drift",0.8527188268512615,,,0.0390625,
+A02,Q,A,,Prompts,"Kappa between the sheet before and after 28 Sept 2026. stat = raw agreement, k1 = studies changed, p = exact McNemar for one-sided drift",0.9181058495821726,,,0.25,
+A03,Q,B,,"Outcome fields changed in the pass, multi v single","Risk difference, Fisher",0.09401709401709402,-0.09013793868708905,0.2699103876879511,0.3438166155423402,
+A06,S,B,Prospective data,Blank treated as missing,"Risk difference, Fisher",-0.21904761904761905,-0.38817396358274536,-0.07273570804413299,0.005116877281561162,
+A06,S,B,Real patient data,Blank treated as missing,"Risk difference, Fisher",-0.14358974358974363,-0.29501535618826874,0.03775848672853341,0.16108834989177573,
+A06,S,B,Prospective data,Blanks set against the finding,Extreme-case bound,-0.03418803418803418,-0.20519932020579223,0.112521520310924,0.6576101997527253,
+A06,S,B,Real patient data,Blanks set against the finding,Extreme-case bound,-0.14358974358974363,-0.29501535618826874,0.03775848672853341,0.16108834989177573,
+A06,S,B,Prospective data,Blanks set in favour of the finding,Extreme-case bound,-0.30341880341880345,-0.46341351216522314,-0.15533824914879255,2.842329262916384e-05,
+A06,S,B,Real patient data,Blanks set in favour of the finding,Extreme-case bound,-0.14358974358974363,-0.29501535618826874,0.03775848672853341,0.16108834989177573,
+A08,S,B,Real patient data,Only studies where the outcome applies,"Risk difference, Fisher",-0.0982456140350878,-0.26072984358400214,0.09108712561094684,0.33762850021492,
+A08,S,B,Expert evaluation,Only studies where the outcome applies,"Risk difference, Fisher",-0.11528822055137844,-0.3079137832183805,0.09181921880315363,0.3905357095348723,
+A08,S,B,Prospective data,Only studies where the outcome applies,"Risk difference, Fisher",-0.19999999999999998,-0.3874816441066964,-0.02481900871886586,0.03315264001093665,
+B02,S,B,Real patient data,Adding back scope and not-agentic exclusions,"Risk difference, Fisher",-0.15217391304347827,-0.2951378788375771,0.016332660311858455,0.08820970876489886,
+B02,X,B,Real patient data,Included v excluded records,"Risk difference, Fisher",0.1338304552590266,-0.018559898596571783,0.28459637901617274,0.09849363573348947,
+B03,S,B,Real patient data,Without IEEE Xplore,"Risk difference, Fisher",-0.08894230769230771,-0.2621495310690546,0.11174511519877059,0.4547291328353329,
+B03,S,B,Real patient data,Without ACM Digital Library,"Risk difference, Fisher",-0.16574074074074074,-0.33372422655361544,0.0479388641451364,0.1702027992658526,
+B03,S,B,Real patient data,Without Springer,"Risk difference, Fisher",-0.18055555555555558,-0.3449581911333346,0.021737202879912487,0.1236904934481273,
+B03,S,B,Real patient data,Without Nature,"Risk difference, Fisher",-0.10308441558441561,-0.27662942677559166,0.09865166599162789,0.3894391622667328,
+B03,S,B,Real patient data,Without the four small sources,"Risk difference, Fisher",-0.1499808208668968,-0.30865219011242095,0.04551743441847106,0.1912643915509899,
+B05,S,B,Real patient data,Without the study by the author team (8),"Risk difference, Fisher",-0.1480841256122155,-0.2998967101871914,0.03371143293373266,0.11555362755755486,
+B06,S,X,Real patient data,"Without the two borderline studies that were kept (35, 148)","Risk difference, Fisher",-0.1480841256122155,-0.2998967101871914,0.03371143293373266,0.11555362755755486,
+B02,S,B,Expert evaluation,Adding back scope and not-agentic exclusions,"Risk difference, Fisher",-0.19565217391304346,-0.35757537098907616,-0.021283699373234516,0.04303896325615229,
+B02,X,B,Expert evaluation,Included v excluded records,"Risk difference, Fisher",-0.03414442700156983,-0.18851698374805304,0.1158423638268763,0.7439994035204163,
+B03,S,B,Expert evaluation,Without IEEE Xplore,"Risk difference, Fisher",-0.07451923076923073,-0.27536759659574117,0.14024020145784102,0.6520952923578567,
+B03,S,B,Expert evaluation,Without ACM Digital Library,"Risk difference, Fisher",-0.15648148148148144,-0.3576960267394205,0.04866710566758736,0.16892314056031388,
+B03,S,B,Expert evaluation,Without Springer,"Risk difference, Fisher",-0.13541666666666669,-0.32882970988745797,0.061594055011517074,0.19715957486545535,
+B03,S,B,Expert evaluation,Without Nature,"Risk difference, Fisher",-0.1830357142857143,-0.37196958152169113,0.010714489850830206,0.07826801427747734,
+B03,S,B,Expert evaluation,Without the four small sources,"Risk difference, Fisher",-0.22899884925201375,-0.41020797997467817,-0.030735774193988374,0.03270695278244126,
+B05,S,B,Expert evaluation,Without the study by the author team (8),"Risk difference, Fisher",-0.16450590607893972,-0.3386103376535371,0.018356607197890673,0.11599662117190941,
+B06,S,X,Expert evaluation,"Without the two borderline studies that were kept (35, 148)","Risk difference, Fisher",-0.16450590607893972,-0.3386103376535371,0.018356607197890673,0.11599662117190941,
+B02,S,B,Prospective data,Adding back scope and not-agentic exclusions,"Risk difference, Fisher",-0.2608695652173913,-0.409288048030364,-0.12424259689756931,0.00020675778542525805,
+B02,X,B,Prospective data,Included v excluded records,"Risk difference, Fisher",-0.3322867608581894,-0.473071194336783,-0.18914592759515889,2.4598845988238558e-06,
+B03,S,B,Prospective data,Without IEEE Xplore,"Risk difference, Fisher",-0.21634615384615385,-0.3978506006934624,-0.04380751086304341,0.01817319939175264,
+B03,S,B,Prospective data,Without ACM Digital Library,"Risk difference, Fisher",-0.03657407407407407,-0.1980903870820021,0.049214360269504605,0.5983140248547798,
+B03,S,B,Prospective data,Without Springer,"Risk difference, Fisher",-0.22569444444444445,-0.4014585919255008,-0.07743697695293839,0.0027016940584888103,
+B03,S,B,Prospective data,Without Nature,"Risk difference, Fisher",-0.26055194805194803,-0.4365717729467614,-0.10830317720554916,0.0006076735071368185,
+B03,S,B,Prospective data,Without the four small sources,"Risk difference, Fisher",-0.22209436133486765,-0.3943135690672817,-0.080161022811861,0.001939347271779883,
+B05,S,B,Prospective data,Without the study by the author team (8),"Risk difference, Fisher",-0.2002304811293575,-0.3579070823274845,-0.06993990863200056,0.002342329742471202,
+B06,S,X,Prospective data,"Without the two borderline studies that were kept (35, 148)","Risk difference, Fisher",-0.2002304811293575,-0.3579070823274845,-0.06993990863200056,0.002342329742471202,
+D01,S,A,Pilot study,Pilot or later,"Risk difference, Fisher",-0.23418803418803416,-0.3894321474933887,-0.11045830527260246,0.00010324805873278808,0.0027876975857852784
+D02,S,B,Evidence ladder,"Evidence ladder, one step higher",Cumulative logit with year. Odds ratio under 1 means less evidence for multi-agent,,,,0.015259643720293417,0.06866839674132037
+D02,X,B,Evidence ladder,Cut at real data or more,Check of the proportional-odds assumption: the gap at each cut,-0.1581196581196581,-0.3049151961329067,0.021202483908235564,0.10609793259276407,
+D02,X,B,Evidence ladder,Cut at prospective or more,Check of the proportional-odds assumption: the gap at each cut,-0.2264957264957265,-0.38537084530691473,-0.09151090613453494,0.0007945891136073251,
+D02,X,B,Evidence ladder,Cut at pilot,Check of the proportional-odds assumption: the gap at each cut,-0.23418803418803416,-0.3894321474933887,-0.11045830527260246,0.00010324805873278808,
+D03,S,B,Realism count,Chance that a multi-agent study has fewer of the three,"Brunner-Munzel. est = probability, stat = difference in mean count (0 to 3)",0.6447293447293447,,,0.007325332633034736,0.04944599527298447
+D04,S,B,Technical rigour,Non-agentic baseline,"Risk difference, Fisher",-0.018803418803418848,-0.18602075872562113,0.16365123967639603,1.0,1.0
+D04,S,A,Technical rigour,Agentic baseline,"Risk difference, Fisher",0.16239316239316237,-0.021736125339887086,0.31787524636639497,0.11632002743586073,0.24158774928986457
+D04,S,B,Technical rigour,Code released,"Risk difference, Fisher",0.045299145299145305,-0.13906748049634673,0.21843604727331892,0.7015287560560907,0.8721045792946076
+D04,S,B,Technical rigour,Prompts released,"Risk difference, Fisher",-0.13589743589743597,-0.2825690257654758,0.04238459749307444,0.15506379887979133,0.28995902980519633
+D04,S,B,Technical rigour,Ablation (text signal),"Risk difference, Fisher",0.1803418803418803,7.344183961455197e-05,0.32711630670686226,0.0709401210358571,0.1596152723306785
+D04,S,B,Technical rigour,Repeated runs or spread (text signal),"Risk difference, Fisher",-0.04957264957264956,-0.22681599685821477,0.13389136244832406,0.7021766018270282,0.8721045792946076
+D04,S,B,Technical rigour,Cost or latency (text signal),"Risk difference, Fisher",0.1076923076923077,-0.07809452415005971,0.27434751798102497,0.3338887723504324,0.5161855981920028
+D05,S,B,Real patient data,Debate or consensus,"Risk difference against single-agent studies, Fisher",-0.31501831501831506,-0.5566436367725833,-0.02497966152315534,0.049174574293847806,0.13277135059338907
+D05,S,B,Expert evaluation,Debate or consensus,"Risk difference against single-agent studies, Fisher",-0.2985347985347985,-0.5016668850124957,0.0034366532419308204,0.0661376127488512,0.1596152723306785
+D05,S,B,Prospective data,Debate or consensus,"Risk difference against single-agent studies, Fisher",-0.2564102564102564,-0.4108165592168397,-0.014298292783826494,0.0469977853777435,0.13277135059338907
+D05,S,B,Real patient data,Manager with workers,"Risk difference against single-agent studies, Fisher",-0.14358974358974363,-0.3332950686806774,0.06251248228036838,0.23241057161269663,0.39219283959642554
+D05,S,B,Expert evaluation,Manager with workers,"Risk difference against single-agent studies, Fisher",-0.23782051282051275,-0.42500549382360187,-0.0227278911717618,0.039210045845531526,0.1323339047286689
+D05,S,B,Prospective data,Manager with workers,"Risk difference against single-agent studies, Fisher",-0.2064102564102564,-0.3649985613220058,-0.046743789649248774,0.01293860827072946,0.06866839674132037
+D05,S,B,Real patient data,Fixed pipeline,"Risk difference against single-agent studies, Fisher",-0.006747638326585759,-0.2572979253249558,0.20513324520815904,1.0,1.0
+D05,S,B,Expert evaluation,Fixed pipeline,"Risk difference against single-agent studies, Fisher",-0.14439946018893385,-0.37540437514241576,0.12331482929340765,0.4025966507777171,0.5721110300525454
+D05,S,B,Prospective data,Fixed pipeline,"Risk difference against single-agent studies, Fisher",-0.2564102564102564,-0.4108165592168397,-0.05505556299969619,0.02215320386154107,0.0854480720373727
+D05,S,B,Real patient data,"Role-based, other","Risk difference against single-agent studies, Fisher",-0.15535444947209653,-0.40898009788764833,0.09388809917314436,0.34412373212800185,0.5161855981920028
+D05,S,B,Expert evaluation,"Role-based, other","Risk difference against single-agent studies, Fisher",0.0754147812971343,-0.19684795230861313,0.322455852049887,0.7719156603967059,0.8721045792946076
+D05,S,B,Prospective data,"Role-based, other","Risk difference against single-agent studies, Fisher",-0.07993966817496226,-0.27220288507099655,0.17877469737214682,0.7331315856476,0.8721045792946076
+D06,X,B,Real patient data,"Trend over 1, 2-3, 4-6, 7+ agents","Slope per step, permutation p",-0.07593325791855206,-0.16076099015864523,0.008894474321541113,0.0939,
+D06,X,B,Real patient data,Trend among multi-agent studies only,"Slope per step, permutation p",-0.036538461538461554,-0.2079953171392392,0.1349183940623161,0.7414,
+D06,X,B,Expert evaluation,"Trend over 1, 2-3, 4-6, 7+ agents","Slope per step, permutation p",-0.09261877828054298,-0.18115088328030038,-0.004086673280785574,0.0465,
+D06,X,B,Expert evaluation,Trend among multi-agent studies only,"Slope per step, permutation p",-0.10192307692307695,-0.27820208092903714,0.07435592708288324,0.2193,
+D06,X,B,Prospective data,"Trend over 1, 2-3, 4-6, 7+ agents","Slope per step, permutation p",-0.10449660633484163,-0.15944129003909155,-0.049551922630591716,0.0004,
+D06,X,B,Prospective data,Trend among multi-agent studies only,"Slope per step, permutation p",-0.075,-0.15798244142104678,0.007982441421046801,0.0274,
+D07,S,B,Source of data,Public real records,"Risk difference, Fisher",0.011965811965811979,-0.1712498419489159,0.1854397935010268,1.0,1.0
+D07,S,B,Source of data,"Synthetic, simulated or examination","Risk difference, Fisher",0.14358974358974363,-0.03775848672853338,0.2950153561882688,0.16108834989177576,0.28995902980519633
+D07,S,B,Source of data,Prospective or live,"Risk difference, Fisher",-0.18632478632478633,-0.3412931623064685,-0.06377514390852522,0.0026471956276860682,0.030148492575371232
+D07,S,B,Source of data,Local real records,"Risk difference, Fisher",0.03076923076923077,-0.1135097274247534,0.13627790467706657,0.7752040704840957,0.8721045792946076
+D08,S,B,,Joint test of the three outcomes,"Permutation, maximum statistic, 20,000 draws",,,,0.0033498325083745812,0.030148492575371232
+D10,X,X,Capability v assurance,All included studies,"Spearman, 2,000 bootstraps",0.12104283865622073,-0.041432508944267483,0.2734813352729297,0.1441765032681667,
+D10,X,X,Capability v assurance,Sheet before 28 Sept,"Spearman, 2,000 bootstraps",0.15314834786314177,-0.014672056825891053,0.31372849173560047,0.06403818299987504,
+D10,X,X,Capability v assurance,Without ACM papers,"Spearman, 2,000 bootstraps",0.09443947895593743,-0.08462347193092065,0.27058686795056525,0.30904389744269106,
+D10,X,X,Capability v assurance,Only 2025 and 2026,"Spearman, 2,000 bootstraps",0.14075318119475888,-0.03326400429000985,0.309935761634633,0.11303023048051221,
+D10,X,X,Capability v assurance,"Clinical assurance only (real data, expert, prospective, escalation)","Spearman, 2,000 bootstraps",0.06107671752376252,-0.09603271249775004,0.21159711523956953,0.4624122003677889,
+D10,X,X,Assurance by capability,Mean assurance with v without: planning,Welch difference in points of seven,1.121304347826087,0.6411896875725189,1.6014190080796549,1.13418301567422e-05,
+D10,X,X,Assurance by capability,Mean assurance with v without: memory,Welch difference in points of seven,0.11186790505675992,-0.3918131167090856,0.6155489268226054,0.6606535691466139,
+D10,X,X,Assurance by capability,Mean assurance with v without: reflection,Welch difference in points of seven,0.5090839548670871,0.028241252833702768,0.9899266569004714,0.038138981447755224,
+D10,X,X,Assurance by capability,Mean assurance with v without: api use,Welch difference in points of seven,-0.24092009685230042,-0.8478193451212809,0.36597915141668,0.4277634696544528,
+D10,X,X,Assurance by capability,Mean assurance with v without: external calls,Welch difference in points of seven,0.12138188608776845,-0.5851580556267948,0.8279218278023317,0.7294411186743681,
+D10,X,X,Assurance by capability,Mean assurance with v without: acts on its own,Welch difference in points of seven,-0.1751375137513751,-0.6787546676306108,0.3284796401278606,0.4916826365239252,
+D10,X,X,Assurance by capability,Mean assurance with v without: multi-agent,Welch difference in points of seven,-0.3492990654205608,-0.8945691618627631,0.1959710310216416,0.2056378219938125,
+E04,X,B,Real patient data,No clinical team named,"Risk difference, Fisher",-0.022727272727272818,-0.2540741301281608,0.2202813920953308,1.0,
+E04,X,B,Real patient data,Clinical team named,"Risk difference, Fisher",-0.23308270676691722,-0.403504889697583,-0.0038775087629216443,0.07413598547593975,
+E05,X,X,Real patient data,Without ACM papers,"Risk difference, Fisher",-0.16574074074074074,-0.33372422655361544,0.0479388641451364,0.1702027992658526,
+E05,X,X,Real patient data,Only ACM papers,"Risk difference, Fisher",0.050000000000000044,-0.2991977666365765,0.36660118105228123,1.0,
+E07,S,A,Real patient data,Without patient-engagement studies,"Risk difference, Fisher",-0.13271604938271608,-0.2971541102069686,0.07548160023709072,0.25360707828029033,
+E13,S,B,Real patient data,Papers that share authors,Cluster-robust error with t reference,-0.1435897435897433,-0.31538744330192614,0.028207956122439537,0.10048793697226813,
+E14,S,B,Real patient data,Leave one study or cluster out,"lo and hi are the most extreme estimates, p the largest p",-0.14358974358974363,-0.16315789473684217,-0.12222222222222223,0.22484570261504214,
+E15,S,B,Real patient data,Barnard,Alternative test,,,,0.12868575174504587,
+E15,S,B,Real patient data,Boschloo,Alternative test,,,,0.12612050065327052,
+E15,S,B,Real patient data,Mid-p,Alternative test,,,,0.13708563191046347,
+E15,S,B,Real patient data,Permutation,Alternative test,,,,0.1626,
+E17,S,A,Real patient data,Counted as multi-agent,"Risk difference, Fisher",-0.11742151929067823,-0.2630200714080672,0.059223749914225327,0.23784442300192338,
+E17,S,B,Real patient data,Counted as single-agent,"Risk difference, Fisher",-0.15000000000000002,-0.29022439222133545,0.008607032511320473,0.07418970744139548,
+E17,S,B,Real patient data,"Both v single, as a third group","Risk difference, Fisher",0.02111613876319751,-0.2407656616070284,0.22936983234040684,1.0,
+E04,X,B,Expert evaluation,No clinical team named,"Risk difference, Fisher",-0.09545454545454546,-0.3330464478809376,0.11668120905514695,0.5614692971228076,
+E04,X,B,Expert evaluation,Clinical team named,"Risk difference, Fisher",-0.19849624060150378,-0.4233431113505435,0.07605233640133935,0.251530278558038,
+E05,X,X,Expert evaluation,Without ACM papers,"Risk difference, Fisher",-0.15648148148148144,-0.3576960267394205,0.04866710566758736,0.16892314056031388,
+E05,X,X,Expert evaluation,Only ACM papers,"Risk difference, Fisher",-0.08333333333333337,-0.428722387198706,0.2894739340531293,1.0,
+E07,S,A,Expert evaluation,Without patient-engagement studies,"Risk difference, Fisher",-0.19135802469135804,-0.3869663304617019,0.012804635195621694,0.10820176524857086,
+E13,S,B,Expert evaluation,Papers that share authors,Cluster-robust error with t reference,-0.16837606837606814,-0.3507931546326949,0.014041017880558643,0.07007141714507935,
+E14,S,B,Expert evaluation,Leave one study or cluster out,"lo and hi are the most extreme estimates, p the largest p",-0.16837606837606833,-0.19298245614035087,-0.14940783480109326,0.158194824519729,
+E15,S,B,Expert evaluation,Barnard,Alternative test,,,,0.0735248993351695,
+E15,S,B,Expert evaluation,Boschloo,Alternative test,,,,0.07713246695151948,
+E15,S,B,Expert evaluation,Mid-p,Alternative test,,,,0.06503308022504022,
+E15,S,B,Expert evaluation,Permutation,Alternative test,,,,0.0826,
+E17,S,A,Expert evaluation,Counted as multi-agent,"Risk difference, Fisher",-0.14833453151210158,-0.3194768844116326,0.029607836333701038,0.12838180534135293,
+E17,S,B,Expert evaluation,Counted as single-agent,"Risk difference, Fisher",-0.15555555555555556,-0.3109448703451124,0.007539672875418152,0.08270746511867236,
+E17,S,B,Expert evaluation,"Both v single, as a third group","Risk difference, Fisher",-0.042232277526395134,-0.2985820953592834,0.22432304467632336,1.0,
+E04,X,B,Prospective data,No clinical team named,"Risk difference, Fisher",-0.09545454545454546,-0.30890086527548033,0.04006324070892872,0.3326580735803193,
+E04,X,B,Prospective data,Clinical team named,"Risk difference, Fisher",-0.31127819548872177,-0.5362900520109019,-0.09236008471012114,0.006152500970367028,
+E05,X,X,Prospective data,Without ACM papers,"Risk difference, Fisher",-0.03657407407407407,-0.1980903870820021,0.049214360269504605,0.5983140248547798,
+E05,X,X,Prospective data,Only ACM papers,"Risk difference, Fisher",-0.4666666666666666,-0.7088406034526621,-0.051696905149424655,0.04273126254550403,
+E07,S,A,Prospective data,Without patient-engagement studies,"Risk difference, Fisher",-0.09479717813051146,-0.25992588064112093,-0.006171942143618214,0.05137841165174824,
+E13,S,B,Prospective data,Papers that share authors,Cluster-robust error with t reference,-0.20085470085470075,-0.3482058096579309,-0.05350359205147062,0.00800371565727734,
+E14,S,B,Prospective data,Leave one study or cluster out,"lo and hi are the most extreme estimates, p the largest p",-0.20085470085470084,-0.21471471471471473,-0.16666666666666666,0.009387841150431776,
+E15,S,B,Prospective data,Barnard,Alternative test,,,,0.0011234730752198011,
+E15,S,B,Prospective data,Boschloo,Alternative test,,,,0.0026641966679708876,
+E15,S,B,Prospective data,Mid-p,Alternative test,,,,0.0012534486882822627,
+E15,S,B,Prospective data,Permutation,Alternative test,,,,0.0017,
+E17,S,A,Prospective data,Counted as multi-agent,"Risk difference, Fisher",-0.1722981068775461,-0.33161011286876874,-0.042331762129726086,0.010878060784528517,
+E17,S,B,Prospective data,Counted as single-agent,"Risk difference, Fisher",-0.19444444444444445,-0.3252440400215233,-0.07776474948592041,0.001648456313303652,
+E17,S,B,Prospective data,"Both v single, as a third group","Risk difference, Fisher",-0.021116138763197567,-0.22936983234040687,0.24076566160702828,1.0,
+E11,S,B,Funding stated,Negative control: funding stated,"Risk difference, Fisher",-0.20341880341880342,-0.3616253509846932,-0.016818013829767914,0.036102622996487574,
+E19,S,B,Real patient data,All specifications together,"Median, smallest and largest estimate over all specifications, permutation p for the median (one-sided). stat = share below zero",-0.16413844725033266,-0.38428083255669476,-0.04193745339934231,0.003996003996003996,
+E19,S,B,Expert evaluation,All specifications together,"Median, smallest and largest estimate over all specifications, permutation p for the median (one-sided). stat = share below zero",-0.07947534861894598,-0.23205964585274935,-0.009075446306442842,0.12987012987012986,
+E19,S,B,Prospective data,All specifications together,"Median, smallest and largest estimate over all specifications, permutation p for the median (one-sided). stat = share below zero",-0.102384484503044,-0.2904628766697732,0.019038326570202588,0.026973026973026972,
+G02,S,B,notes,Silence differs between weaknesses,"GEE logistic with study as cluster, joint Wald test (replaces the planned mixed model)",,,,1.7492199714693497e-10,3.1485959486448296e-09
+G03,S,B,notes,Multi-agent,"GEE logistic, odds of silence",,,,0.007357247812508314,0.037017540969268174
+G03,S,B,notes,Per year,"GEE logistic, odds of silence",,,,0.4222065697187972,0.5948072074442103
+G03,S,B,notes,Preprint,"GEE logistic, odds of silence",,,,0.5076549180545613,0.6526991803558645
+G03,S,B,notes,Journal,"GEE logistic, odds of silence",,,,0.0682172540089586,0.1364345080179172
+G03,S,B,notes,Clinical team,"GEE logistic, odds of silence",,,,0.015689828488308622,0.04706948546492587
+G04,S,B,notes,Multi-agent,"GEE logistic, odds of silence",,,,0.010255777598231017,0.037017540969268174
+G04,S,B,notes,Per log unit of length,"GEE logistic, odds of silence",,,,0.8719201576783242,0.9232095787182256
+G04,S,B,notes,Has a limitations heading,"GEE logistic, odds of silence",,,,0.0607390010653426,0.1364345080179172
+G02,S,B,text,Silence differs between weaknesses,"GEE logistic with study as cluster, joint Wald test (replaces the planned mixed model)",,,,4.6943996096515135e-08,4.224959648686362e-07
+G03,S,B,text,Multi-agent,"GEE logistic, odds of silence",,,,0.658858857694675,0.7906306292336099
+G03,S,B,text,Per year,"GEE logistic, odds of silence",,,,0.22006272508408387,0.3601026410466827
+G03,S,B,text,Preprint,"GEE logistic, odds of silence",,,,0.8085971900113925,0.9096718387628165
+G03,S,B,text,Journal,"GEE logistic, odds of silence",,,,0.022970823744802766,0.059067832486635684
+G03,S,B,text,Clinical team,"GEE logistic, odds of silence",,,,0.9413928728576103,0.9413928728576102
+G04,S,B,text,Multi-agent,"GEE logistic, odds of silence",,,,0.4295829831541519,0.5948072074442103
+G04,S,B,text,Per log unit of length,"GEE logistic, odds of silence",,,,0.01028265026924116,0.037017540969268174
+G04,S,B,text,Has a limitations heading,"GEE logistic, odds of silence",,,,0.12866771645201885,0.23160188961363395
+G05,X,B,,"Mentions it, has it v does not: Acts without escalation","Risk difference, Fisher",-0.011904761904761904,-0.21493052536123014,0.17624813058275746,1.0,
+G05,X,B,,"Mentions it, has it v does not: Code or prompts not released","Risk difference, Fisher",-0.005200308166409859,-0.11194591359199975,0.08439761951852191,1.0,
+G05,X,B,,"Mentions it, has it v does not: No agentic baseline","Risk difference, Fisher",0.05749525616698292,-0.04026362250672148,0.14661305668305724,0.2404178340306371,
+G05,X,B,,"Mentions it, has it v does not: No expert evaluation","Risk difference, Fisher",-0.07298850574712645,-0.22676748619576423,0.07983824647697663,0.3803987312378605,
+G05,X,B,,"Mentions it, has it v does not: No non-agentic baseline","Risk difference, Fisher",0.11876288659793816,0.021417672241787394,0.24639462866414497,0.022339191137155545,
+G05,X,B,,"Mentions it, has it v does not: No prospective data","Risk difference, Fisher",-0.20111287758346585,-0.4107841622182913,0.05884597859768842,0.18035119631056712,
+G05,X,B,,"Mentions it, has it v does not: No real patient data","Risk difference, Fisher",0.35389610389610393,0.13812553226718605,0.5243151075596791,0.0016365577107343655,
+G05,X,B,,"Mentions it, has it v does not: No regulation or standard named","Risk difference, Fisher",-0.22065573770491803,-0.42190705926964,-0.047247524058103896,0.01773757094660597,
+G06,X,B,,"More weaknesses, larger share acknowledged","Spearman, strict notes",0.13418757681140492,,,0.10514936349692228,
+G07,X,B,,Claims benefit or readiness: studies without real data v with,"Risk difference, Fisher",0.043560606060606064,-0.04438764281555252,0.16548940820576863,0.3395453959867797,
+H02,S,A,,Multi-agent or both,"Change in share per year, permutation p",0.15363831174872594,0.04500460144793199,0.2622720220495199,0.0035,0.0189
+H02,X,X,without ACM,"Multi-agent or both, without ACM papers","Change in share per year, permutation p",0.028776978417315243,-0.10624531978870283,0.16379927662333332,0.7211,
+H02,S,B,,Acts on its own (level 2 or 3),"Change in share per year, permutation p",0.02990776111055727,-0.07598529908928028,0.1358008213103948,0.6217,0.80145
+H02,X,X,without ACM,"Acts on its own (level 2 or 3), without ACM papers","Change in share per year, permutation p",-0.04976019184650039,-0.20040989568434148,0.10088951199134068,0.5256,
+H02,S,B,,Planning,"Change in share per year, permutation p",-0.03782726171628287,-0.13721023462921078,0.06155571119664505,0.5331,0.7996500000000001
+H02,X,X,without ACM,"Planning, without ACM papers","Change in share per year, permutation p",0.002997601918506666,-0.13822783953623125,0.1442230433732446,1.0,
+H02,S,B,,Memory,"Change in share per year, permutation p",0.00419267679112822,-0.10606061996848835,0.1144459735507448,1.0,1.0
+H02,X,X,without ACM,"Memory, without ACM papers","Change in share per year, permutation p",0.06894484412473892,-0.08443686581009377,0.2223265540595716,0.4324,
+H02,S,B,,Reflection,"Change in share per year, permutation p",0.09959936643988473,-0.015283936760069339,0.2144826696398388,0.1063,0.23917500000000003
+H02,X,X,without ACM,"Reflection, without ACM papers","Change in share per year, permutation p",0.067745803357349,-0.08858071507797358,0.22407232179267159,0.4489,
+H02,S,B,,External calls,"Change in share per year, permutation p",-0.009782912512906753,-0.09225410329583508,0.07268827827002158,0.8837,0.934926923076923
+H02,X,X,without ACM,"External calls, without ACM papers","Change in share per year, permutation p",0.0959232613909374,-0.0387071793014625,0.2305537020833373,0.1347,
+H02,S,A,,Real patient data,"Change in share per year, permutation p",-0.02492614475615477,-0.13760026298406175,0.08774797347175221,0.71,0.80145
+H02,X,X,without ACM,"Real patient data, without ACM papers","Change in share per year, permutation p",0.01691581431944639,-0.13752266864275176,0.17135429728164453,0.8722,
+H02,S,A,,Expert evaluation,"Change in share per year, permutation p",0.028526587887816857,-0.0903867645521619,0.14743994032779562,0.6421,0.80145
+H02,X,X,without ACM,"Expert evaluation, without ACM papers","Change in share per year, permutation p",0.14830841856806445,0.0027623615656861,0.2938544755704428,0.0548,
+H02,S,A,,Prospective data,"Change in share per year, permutation p",-0.14771048744458423,-0.2458831298364265,-0.049537845052741974,0.0004,0.0054
+H02,X,X,without ACM,"Prospective data, without ACM papers","Change in share per year, permutation p",0.014948859166012083,-0.03852272771293846,0.06842044604496263,0.7547,
+H02,S,B,,Pilot study,"Change in share per year, permutation p",-0.1738367799113558,-0.26664404069824094,-0.08102951912447064,0.0001,0.0027
+H02,X,X,without ACM,"Pilot study, without ACM papers","Change in share per year, permutation p",-0.0027537372147911437,-0.0355775772629096,0.030070102833327318,1.0,
+H02,S,B,,Human escalation,"Change in share per year, permutation p",0.10131950989625092,-0.017391263616844926,0.22003028340934677,0.0989,0.23917500000000003
+H02,X,X,without ACM,"Human escalation, without ACM papers","Change in share per year, permutation p",0.14901801984200042,0.0023291893318145296,0.2957068503521863,0.0602,
+H02,S,A,,Names a law or standard,"Change in share per year, permutation p",0.08991875923193747,0.01542553714010278,0.16441198132377216,0.041,0.138375
+H02,X,X,without ACM,"Names a law or standard, without ACM papers","Change in share per year, permutation p",0.049567269866251144,-0.0665819901604168,0.16571652989291907,0.4528,
+H02,S,B,,Non-agentic baseline,"Change in share per year, permutation p",0.023725997045914455,-0.08948802277564655,0.13694001686747545,0.7124,0.80145
+H02,X,X,without ACM,"Non-agentic baseline, without ACM papers","Change in share per year, permutation p",0.044846577498046804,-0.10490270916114455,0.19459586415723815,0.6259,
+H02,S,B,,Agentic baseline,"Change in share per year, permutation p",0.05797636632208825,-0.05429235725826204,0.17024508990243856,0.3495,0.60969375
+H02,X,X,without ACM,"Agentic baseline, without ACM papers","Change in share per year, permutation p",0.05743509047994615,-0.0961614684825815,0.21103164944247382,0.5366,
+H02,S,A,,Code released,"Change in share per year, permutation p",0.14632570162490244,0.034102418499650594,0.2585489847501543,0.0142,0.0639
+H02,X,X,without ACM,"Code released, without ACM papers","Change in share per year, permutation p",0.17820613690008863,0.02068933623520039,0.33572293756497684,0.0225,
+H02,S,B,,Prompts released,"Change in share per year, permutation p",-0.010062776957032072,-0.11205973560967025,0.0919341816956061,0.9003,0.934926923076923
+H02,X,X,without ACM,"Prompts released, without ACM papers","Change in share per year, permutation p",0.10424862313140616,-0.04687813768327144,0.2553753839460838,0.2031,
+H02,S,B,,Code and prompts,"Change in share per year, permutation p",0.12915435745945517,0.016543396055689122,0.24176531886322122,0.0273,0.10530000000000002
+H02,X,X,without ACM,"Code and prompts, without ACM papers","Change in share per year, permutation p",0.178992918961456,0.019556248968412626,0.33842958895449937,0.0195,
+H02,S,B,,Public data,"Change in share per year, permutation p",0.03858936484503715,-0.07698598328154425,0.15416471297161854,0.5279,0.7996500000000001
+H02,X,X,without ACM,"Public data, without ACM papers","Change in share per year, permutation p",-0.11369000786780428,-0.23357319287003708,0.006193177134428504,0.1004,
+H02,S,B,,Open model used,"Change in share per year, permutation p",0.18066838995579698,0.07120322750032582,0.29013355241126815,0.0023,0.015525
+H02,X,X,without ACM,"Open model used, without ACM papers","Change in share per year, permutation p",0.1506687647521772,0.0012344591319379261,0.30010307037241646,0.0533,
+H03,S,B,Real patient data,"Change per risk tier (1 knowledge or admin, 2 patient or risk, 3 diagnosis or treatment, 4 clinical and acts)","Slope per tier, permutation p",0.06898116632629919,-0.001349685396755257,0.13931201804935364,0.0626,0.18780000000000002
+H03,S,B,Expert evaluation,"Change per risk tier (1 knowledge or admin, 2 patient or risk, 3 diagnosis or treatment, 4 clinical and acts)","Slope per tier, permutation p",0.06535057862491499,-0.006250638648238105,0.13695179589806808,0.0823,0.22220999999999996
+H03,S,B,Prospective data,"Change per risk tier (1 knowledge or admin, 2 patient or risk, 3 diagnosis or treatment, 4 clinical and acts)","Slope per tier, permutation p",0.01179941002949855,-0.026869313384016765,0.05046813344301386,0.6645,0.80145
+H03,S,B,Human escalation,"Change per risk tier (1 knowledge or admin, 2 patient or risk, 3 diagnosis or treatment, 4 clinical and acts)","Slope per tier, permutation p",0.03452243958573074,-0.03828295290341365,0.10732783207487512,0.3613,0.60969375
+H03,S,B,Names a law or standard,"Change per risk tier (1 knowledge or admin, 2 patient or risk, 3 diagnosis or treatment, 4 clinical and acts)","Slope per tier, permutation p",-0.011685954163830241,-0.06921371837807223,0.045841810050411755,0.699,0.80145
+H03,X,X,Real patient data,"Same trend, sheet before 28 Sept","Slope per tier, permutation p",0.03253518552367022,-0.030739376422999683,0.09580974747034013,0.3432,
+H03,X,X,Real patient data,"Same trend, without ACM papers","Slope per tier, permutation p",0.07704360041061098,0.00021767597444166675,0.1538695248467803,0.0484,
+H03,X,X,Real patient data,Tier 4 v all others,"Risk difference, Fisher",0.08727272727272728,-0.13589716866781615,0.2532248668969623,0.4773229337689632,
+H03,X,X,Expert evaluation,"Same trend, sheet before 28 Sept","Slope per tier, permutation p",0.012306829511465677,-0.05510725446184017,0.07972091348477153,0.7324,
+H03,X,X,Expert evaluation,"Same trend, without ACM papers","Slope per tier, permutation p",0.07293748986979304,-0.0018234739368149094,0.147698453676401,0.0676,
+H03,X,X,Expert evaluation,Tier 4 v all others,"Risk difference, Fisher",-0.052363636363636334,-0.24035202448219245,0.17038065925356036,0.8146703631112657,
+H03,X,X,Prospective data,"Same trend, sheet before 28 Sept","Slope per tier, permutation p",-0.004752330469749609,-0.05006617932825682,0.04056151838875761,0.8709,
+H03,X,X,Prospective data,"Same trend, without ACM papers","Slope per tier, permutation p",0.00907666540601869,-0.009223048448651487,0.027376379260688866,0.7248,
+H03,X,X,Prospective data,Tier 4 v all others,"Risk difference, Fisher",-0.0450909090909091,-0.14178793493215608,0.14853704910739668,0.739353095294901,
+H04,X,B,capabilities,plan with mem,"Phi, Fisher",0.18343917371360544,,,0.03917287258467084,
+H04,X,B,capabilities,plan with refl,"Phi, Fisher",0.2128689225287542,,,0.012141757463256455,
+H04,X,B,capabilities,plan with api,"Phi, Fisher",0.15646993416940724,,,0.07157545019750834,
+H04,X,B,capabilities,plan with ext,"Phi, Fisher",0.20861238567675328,,,0.020231559659870706,
+H04,X,B,capabilities,plan with multi,"Phi, Fisher",-0.07623306103321964,,,0.4236989059721237,
+H04,X,B,capabilities,plan with acts,"Phi, Fisher",-0.05817491762606739,,,0.5634239562996328,
+H04,X,B,capabilities,mem with refl,"Phi, Fisher",0.28986720324211374,,,0.000783432489284474,
+H04,X,B,capabilities,mem with api,"Phi, Fisher",0.08098006111462408,,,0.37990086354850594,
+H04,X,B,capabilities,mem with ext,"Phi, Fisher",0.05804077848413435,,,0.5078903805349766,
+H04,X,B,capabilities,mem with multi,"Phi, Fisher",0.07717175764403433,,,0.43296903979579004,
+H04,X,B,capabilities,mem with acts,"Phi, Fisher",0.022375639923198642,,,0.8522323828375323,
+H04,X,B,capabilities,refl with api,"Phi, Fisher",0.06736412779926776,,,0.5249463063991495,
+H04,X,B,capabilities,refl with ext,"Phi, Fisher",0.04806196717257515,,,0.6678039067511623,
+H04,X,B,capabilities,refl with multi,"Phi, Fisher",0.317901765911538,,,0.00015251568010765058,
+H04,X,B,capabilities,refl with acts,"Phi, Fisher",-0.017435831406838357,,,0.8579683682172274,
+H04,X,B,capabilities,api with ext,"Phi, Fisher",0.6193637447783128,,,2.6968766954440973e-11,
+H04,X,B,capabilities,api with multi,"Phi, Fisher",-0.09749096267468334,,,0.3422243202232567,
+H04,X,B,capabilities,api with acts,"Phi, Fisher",-0.051611090156295954,,,0.6493047886529344,
+H04,X,B,capabilities,ext with multi,"Phi, Fisher",-0.16795601454442555,,,0.053303434946718506,
+H04,X,B,capabilities,ext with acts,"Phi, Fisher",0.05050507291625052,,,0.6476581443620831,
+H04,X,B,capabilities,multi with acts,"Phi, Fisher",0.10126222210274624,,,0.3110513229862035,
+H06,X,B,,Clinical domain by task,"Chi-square, Monte Carlo p",,,,0.0002,
+H06,X,B,,Clinical domain by evidence level,"Chi-square, Monte Carlo p",,,,0.0002,
+H06,X,B,,Task by evidence level,"Chi-square, Monte Carlo p",,,,0.0002,
+H07,X,A,,"Meet real data, expert, escalation and named rule together","Share. stat = number expected if the four were independent, permutation p",0.034013605442176874,0.014614424794915794,0.07714720976437026,0.1062,
+H08,S,B,,Tested on real data,"Rate ratio for reported failures (in odds), Poisson with robust errors, adjusted for length",,,,0.21896106468827525,0.422282053327388
+H08,S,B,,Expert evaluation,"Rate ratio for reported failures (in odds), Poisson with robust errors, adjusted for length",,,,0.0006120041033161202,0.005508036929845081
+H08,S,B,,Multi-agent,"Rate ratio for reported failures (in odds), Poisson with robust errors, adjusted for length",,,,0.21462141749338304,0.422282053327388
+H08,X,X,,"Expert evaluation, only studies that report a failure","Rate ratio, same model",,,,0.00376871820477763,
+H08,X,X,,"Expert evaluation, without ACM papers","Rate ratio, same model",,,,8.76396791370132e-05,
+H08,X,X,,"Expert evaluation, sheet before 28 Sept","Rate ratio, same model",,,,0.16973923245892986,
+H08,X,X,,Failures reported per study: expert evaluation v none,"Difference in mean, Mann-Whitney",1.5580693815987932,,,0.0020239826273232117,
+H09,X,A,,Names a law or standard: acting v advisory,"Risk difference, Fisher",0.17997799779977997,0.04515886215618192,0.3322113537014903,0.013826384143288989,
+H09,X,B,,Names a law or standard: external calls or not,"Risk difference, Fisher",-0.0255213196389667,-0.21546046337618283,0.1029567141193892,0.7753174545273209,
+H10,X,B,,"Code and prompts, open or mixed v closed models","Risk difference, Fisher",0.14341085271317833,-0.02441992667151266,0.295650362772673,0.11451347363639636,
+R02,S,B,Real patient data,Only papers with a baseline and some measure of uncertainty,"Risk difference, Fisher",-0.09716599190283404,-0.29775555731611214,0.1568797284647961,0.5405435245792607,0.810815286868891
+R02,S,B,Expert evaluation,Only papers with a baseline and some measure of uncertainty,"Risk difference, Fisher",0.041835357624831315,-0.21964543855109891,0.2774215956261227,1.0,1.0
+R02,S,B,Prospective data,Only papers with a baseline and some measure of uncertainty,"Risk difference, Fisher",-0.10661268556005397,-0.32751116549587145,0.04949294499125949,0.3178832661591282,0.810815286868891
+R03,X,B,,Claims superiority up front: no uncertainty reported v some,"Risk difference, Fisher",-0.049604743083003944,-0.19680069649202583,0.1097902737834561,0.5922660040962184,
+V02,X,A,,"Coordination failures: multi v single, among reporters","Risk difference, Fisher",0.14131994261119082,0.004487399393946989,0.24001863352403027,0.06402379280421708,
+V12,X,B,,Known groups: prospective or pilot v no real data,Chance that the better-tested study scores higher on the four questions that do not ask about evidence. stat = median total of six,0.453125,,,0.45087709123551123,

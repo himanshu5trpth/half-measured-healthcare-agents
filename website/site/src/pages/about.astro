@@ -1,0 +1,78 @@
+---
+import Base from '../layouts/Base.astro';
+import aboutContent from '../content-in/about.json';
+import siteContent from '../content-in/site.json';
+import '../components/data/data.css';
+import Downloads from '../components/data/Downloads.astro';
+
+const affiliations = [...new Set(aboutContent.authors.map((author) => author.affiliation))];
+const corresponding = aboutContent.authors.find((author) => author.name === aboutContent.correspondingAuthor)!;
+---
+
+<Base
+  title="About"
+  description={siteContent.tagline}
+  activeTab="about"
+>
+  <div class="hm-container hm-about-wrap">
+    <header>
+      <h1 style="font-size: var(--text-3xl); margin-bottom: 10px;">
+        {aboutContent.title}
+      </h1>
+      <p style="color: var(--ink-muted); font-size: 1.02rem;">
+        Paper details, authors, and downloads.
+      </p>
+    </header>
+
+    <section class="hm-card hm-about-card" aria-labelledby="about-abstract">
+      <h2 id="about-abstract">Abstract</h2>
+      <p>{aboutContent.abstract}</p>
+    </section>
+
+    <section class="hm-card hm-about-card" aria-labelledby="about-authors">
+      <h2 id="about-authors">Authors</h2>
+      <p>{aboutContent.authors.map((author) => author.name).join(', ')}</p>
+      <p>{affiliations.join('; ')}</p>
+      <p>
+        Corresponding author: {corresponding.name},{' '}
+        <a href={`mailto:${corresponding.email}`}>{corresponding.email}</a>
+      </p>
+      <p style="font-size: 0.9rem; margin-top: 6px;">
+        Research lab:{' '}
+        <a href={aboutContent.lab.url} target="_blank" rel="noopener noreferrer">
+          {aboutContent.lab.name}
+        </a>
+      </p>
+    </section>
+
+    <section class="hm-card hm-about-card" aria-labelledby="about-not">
+      <h2 id="about-not">What this is not</h2>
+      <ul class="hm-about-list">
+        {aboutContent.whatThisIsNot.map((item) => (
+          <li>{item}</li>
+        ))}
+      </ul>
+    </section>
+
+    <section class="hm-card hm-about-card" aria-labelledby="about-thanks" data-testid="about-thanks">
+      <h2 id="about-thanks">Acknowledgments</h2>
+      <p>
+        The authors would like to thank the{' '}
+        <a href={aboutContent.lab.url} target="_blank" rel="noopener noreferrer">
+          Predictive Analytics and Technology Integration Laboratory (PATENT Laboratory)
+        </a>
+        , Department of Computer Science, The University of Alabama, for providing computational resources, technical support, and research facilities during the course of this research.
+      </p>
+    </section>
+
+    <section id="downloads" aria-labelledby="about-downloads">
+      <h2 id="about-downloads" style="font-size: var(--text-2xl); margin-bottom: 8px;">
+        Downloads
+      </h2>
+      <p style="color: var(--ink-muted);">
+        The data, the results, and the graphs of this review, so that you can check our work.
+      </p>
+      <Downloads />
+    </section>
+  </div>
+</Base>

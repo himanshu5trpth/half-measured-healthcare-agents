@@ -1,0 +1,178 @@
+{
+ "types": [
+  [
+   "Wrong or fabricated content",
+   "Single-agent",
+   {
+    "k": 7,
+    "n": 34,
+    "share": 0.2059,
+    "lo": 0.1035,
+    "hi": 0.368
+   }
+  ],
+  [
+   "Wrong or fabricated content",
+   "Multi-agent",
+   {
+    "k": 19,
+    "n": 82,
+    "share": 0.2317,
+    "lo": 0.1537,
+    "hi": 0.3338
+   }
+  ],
+  [
+   "Reasoning or diagnostic error",
+   "Single-agent",
+   {
+    "k": 1,
+    "n": 34,
+    "share": 0.0294,
+    "lo": 0.0052,
+    "hi": 0.1492
+   }
+  ],
+  [
+   "Reasoning or diagnostic error",
+   "Multi-agent",
+   {
+    "k": 9,
+    "n": 82,
+    "share": 0.1098,
+    "lo": 0.0588,
+    "hi": 0.1956
+   }
+  ],
+  [
+   "Tool, retrieval or action error",
+   "Single-agent",
+   {
+    "k": 11,
+    "n": 34,
+    "share": 0.3235,
+    "lo": 0.1913,
+    "hi": 0.4916
+   }
+  ],
+  [
+   "Tool, retrieval or action error",
+   "Multi-agent",
+   {
+    "k": 26,
+    "n": 82,
+    "share": 0.3171,
+    "lo": 0.2265,
+    "hi": 0.424
+   }
+  ],
+  [
+   "Coordination or propagation",
+   "Single-agent",
+   {
+    "k": 1,
+    "n": 34,
+    "share": 0.0294,
+    "lo": 0.0052,
+    "hi": 0.1492
+   }
+  ],
+  [
+   "Coordination or propagation",
+   "Multi-agent",
+   {
+    "k": 14,
+    "n": 82,
+    "share": 0.1707,
+    "lo": 0.1045,
+    "hi": 0.2664
+   }
+  ],
+  [
+   "Safety, security or privacy",
+   "Single-agent",
+   {
+    "k": 5,
+    "n": 34,
+    "share": 0.1471,
+    "lo": 0.0645,
+    "hi": 0.3013
+   }
+  ],
+  [
+   "Safety, security or privacy",
+   "Multi-agent",
+   {
+    "k": 9,
+    "n": 82,
+    "share": 0.1098,
+    "lo": 0.0588,
+    "hi": 0.1956
+   }
+  ],
+  [
+   "Bias",
+   "Single-agent",
+   {
+    "k": 1,
+    "n": 34,
+    "share": 0.0294,
+    "lo": 0.0052,
+    "hi": 0.1492
+   }
+  ],
+  [
+   "Bias",
+   "Multi-agent",
+   {
+    "k": 8,
+    "n": 82,
+    "share": 0.0976,
+    "lo": 0.0503,
+    "hi": 0.1809
+   }
+  ],
+  [
+   "Latency or cost",
+   "Single-agent",
+   {
+    "k": 1,
+    "n": 34,
+    "share": 0.0294,
+    "lo": 0.0052,
+    "hi": 0.1492
+   }
+  ],
+  [
+   "Latency or cost",
+   "Multi-agent",
+   {
+    "k": 10,
+    "n": 82,
+    "share": 0.122,
+    "lo": 0.0676,
+    "hi": 0.2101
+   }
+  ]
+ ],
+ "byExpert": [
+  [
+   "No expert review",
+   {
+    "n": 87,
+    "mean": 2.08,
+    "lo": 1.752,
+    "hi": 2.409
+   }
+  ],
+  [
+   "Expert review",
+   {
+    "n": 60,
+    "mean": 3.467,
+    "lo": 2.671,
+    "hi": 4.262
+   }
+  ]
+ ]
+}

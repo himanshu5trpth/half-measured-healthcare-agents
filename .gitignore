@@ -1,0 +1,20 @@
+node_modules/
+dist/
+.astro/
+.node/
+playwright-report/
+test-results/
+website/progress/
+__pycache__/
+.ipynb_checkpoints/
+notebook/figures/
+.DS_Store
+.env*
+
+# Copies that "npm run sync" makes from website/content, website/data, and website/assets
+website/site/src/content-in/
+website/site/src/data/
+website/site/public/download/
+website/site/public/figures/
+website/site/public/geo/
+website/site/public/architecture.svg

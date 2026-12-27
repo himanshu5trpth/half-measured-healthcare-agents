@@ -1,0 +1,118 @@
+{
+ "name": "The Half-Measured Healthcare Agent",
+ "shortName": "Half Measured",
+ "tagline": "A systematic review and open dataset of 147 studies of LLM-based healthcare agents.",
+ "release": {
+  "public": true,
+  "github": "https://github.com/himanshu5trpth/half-measured-healthcare-agents",
+  "huggingface": "https://huggingface.co/datasets/himanshu5trpth/half-measured-healthcare-agents"
+ },
+ "tabs": [
+  {
+   "id": "play",
+   "label": "Play",
+   "job": "The demo, home page"
+  },
+  {
+   "id": "blueprint",
+   "label": "Blueprint",
+   "job": "The clickable architecture"
+  },
+  {
+   "id": "results",
+   "label": "Results",
+   "job": "All findings, all graphs of the paper, and the graph builder"
+  },
+  {
+   "id": "data",
+   "label": "Data",
+   "job": "The 147 studies, the checklist, and the downloads"
+  },
+  {
+   "id": "about",
+   "label": "About",
+   "job": "Paper, citation, method, authors, and what this is not"
+  }
+ ],
+ "play": {
+  "headline": "An AI agent is about to act.",
+  "question": "Would you let it?",
+  "buttons": [
+   "Allow",
+   "Stop"
+  ],
+  "afterChoice": "24 of 45 studies of acting agents describe no route to a human decision maker.",
+  "next": "Now watch what a good system does.",
+  "run": "Run",
+  "step": "Next step",
+  "off": "Switch a part off",
+  "offHint": "See what goes wrong without it.",
+  "modes": [
+   "Concise",
+   "Verbose"
+  ],
+  "pick": "Pick a story"
+ },
+ "bigNumbers": [
+  {
+   "value": "71%",
+   "label": "of what agents can do is reported"
+  },
+  {
+   "value": "40%",
+   "label": "of the tests"
+  },
+  {
+   "value": "25%",
+   "label": "of the safety net"
+  }
+ ],
+ "whatIsAnAgent": "An agent is an AI that plans steps and carries them out. A chatbot only answers.",
+ "blueprint": {
+  "title": "The blueprint",
+  "intro": "Click on a part to see what it does and how to build it.",
+  "fit": {
+   "title": "Fit it to my system",
+   "questions": [
+    {
+     "q": "Does your agent only read, or does it also write?",
+     "a": [
+      "Only reads",
+      "Writes small things",
+      "Writes orders"
+     ]
+    },
+    {
+     "q": "Does it see data of patients?",
+     "a": [
+      "No",
+      "Yes"
+     ]
+    },
+    {
+     "q": "Who uses it?",
+     "a": [
+      "Staff",
+      "Patients",
+      "Both"
+     ]
+    }
+   ],
+   "result": "Your blueprint",
+   "download": "Download my blueprint",
+   "caveat": "This is a suggestion that follows from our design. We did not test it."
+  }
+ },
+ "data": {
+  "title": "All 147 studies",
+  "intro": "Each row is a study and each column is something that we looked for.",
+  "caveat": "“Not reported” means that we found no evidence for it in the paper. The system may still have it.",
+  "download": [
+   "CSV",
+   "Excel",
+   "JSON",
+   "GitHub",
+   "Hugging Face"
+  ]
+ }
+}

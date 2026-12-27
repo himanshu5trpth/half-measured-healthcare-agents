@@ -1,0 +1,832 @@
+{
+ "note": "box = position on assets/architecture.svg in percent. filter = how to find the studies behind the number in data/studies.json. For the key blueprint the value is the position in the list of 15 parts.",
+ "groups": {
+  "A": "Governance wrapper",
+  "B": "Assurance loop",
+  "C": "Maintenance",
+  "People": "People"
+ },
+ "parts": [
+  {
+   "id": "users",
+   "group": "People",
+   "step": "A1",
+   "title": "Users by Role",
+   "box": {
+    "left": 0.214,
+    "top": 6.833,
+    "width": 12.957,
+    "height": 58.14
+   },
+   "simple": "Each person sees and does only what the job allows.",
+   "does": "The blueprint starts with the person who asks. A nurse, a doctor, a patient, and a researcher need different views and different rights.",
+   "how": [
+    "List the roles in your setting before you build anything.",
+    "Write down for each role what it may see and what it may start.",
+    "Test the list with one request for each role."
+   ],
+   "gap": "The roles and rights in the figure are our proposal. We did not count them in the studies.",
+   "studies": null,
+   "filter": null
+  },
+  {
+   "id": "access",
+   "group": "A",
+   "step": "A1",
+   "title": "Access Control",
+   "box": {
+    "left": 17.513,
+    "top": 30.209,
+    "width": 9.183,
+    "height": 8.871
+   },
+   "simple": "A door that opens only for the right person and the right reason.",
+   "does": "This part checks the role of the person and the reason for the request before anything else happens.",
+   "how": [
+    "Connect the login of the hospital, for instance single sign-on.",
+    "Decide by role and by reason, and refuse when the reason is missing.",
+    "Let the right end after a set time."
+   ],
+   "gap": "Permissions are required in 47 of 147 studies.",
+   "studies": 47,
+   "filter": {
+    "permissions": true
+   }
+  },
+  {
+   "id": "phi",
+   "group": "A",
+   "step": "A2",
+   "title": "PHI Filter",
+   "box": {
+    "left": 28.974,
+    "top": 30.209,
+    "width": 8.614,
+    "height": 8.871
+   },
+   "simple": "Names, numbers, and dates are hidden before the AI reads them.",
+   "does": "PHI means protected health information. The filter replaces what can identify a patient with a placeholder and keeps the key inside the hospital.",
+   "how": [
+    "Run the filter inside the hospital and before each call to a model.",
+    "Replace names, record numbers, and dates with placeholders.",
+    "Measure how many identifiers slip through, since no filter finds all of them."
+   ],
+   "gap": "We did not count this part. A filter can miss identifiers, so access control and the log stay necessary.",
+   "studies": null,
+   "filter": null
+  },
+  {
+   "id": "core",
+   "group": "A",
+   "step": "A3",
+   "title": "Agent Core",
+   "box": {
+    "left": 40.08,
+    "top": 24.934,
+    "width": 26.055,
+    "height": 22.776
+   },
+   "simple": "The part that thinks, plans, and looks things up.",
+   "does": "A language model plans the steps, keeps notes, reads trusted sources, and uses tools. Start with one agent and add another only when the task needs it.",
+   "how": [
+    "Begin with one agent and a short list of tools.",
+    "Give each tool a clear input, a clear output, and a limit.",
+    "Add a second agent when the context is too large or when a check should come from a separate model."
+   ],
+   "gap": "Tools appear in 118 studies, planning in 100, and memory in 95.",
+   "studies": 118,
+   "filter": {
+    "tools": true
+   }
+  },
+  {
+   "id": "memory",
+   "group": "A",
+   "step": "A3",
+   "title": "Memory",
+   "box": {
+    "left": 50.402,
+    "top": 31.887,
+    "width": 7.19,
+    "height": 4.076
+   },
+   "simple": "The agent remembers earlier visits, with a rule for forgetting.",
+   "does": "Memory keeps information beyond one call. It helps with long care and also raises a privacy question.",
+   "how": [
+    "Store facts with the source and the date.",
+    "Set a time after which each kind of fact is deleted.",
+    "Let the patient see and correct what is kept."
+   ],
+   "gap": "95 of 147 studies keep memory.",
+   "studies": 95,
+   "filter": {
+    "memory": true
+   }
+  },
+  {
+   "id": "knowledge",
+   "group": "A",
+   "step": "A3",
+   "title": "Knowledge",
+   "box": {
+    "left": 50.402,
+    "top": 36.682,
+    "width": 7.19,
+    "height": 4.076
+   },
+   "simple": "A trusted bookshelf that the agent has to read first.",
+   "does": "Guidelines stay outside the model, so a new guideline replaces an old one without training.",
+   "how": [
+    "Keep guidelines in a searchable store with version numbers.",
+    "Return the passage together with the answer.",
+    "Name one person who updates the store."
+   ],
+   "gap": "Two studies updated knowledge as a working part, and seven more only name the need.",
+   "studies": 9,
+   "filter": {
+    "maintenanceParts": "Update knowledge"
+   }
+  },
+  {
+   "id": "handoff",
+   "group": "A",
+   "step": "A3",
+   "title": "Hand-Off Record",
+   "box": {
+    "left": 58.66,
+    "top": 39.079,
+    "width": 6.549,
+    "height": 7.672
+   },
+   "simple": "A note that says who did what when agents work together.",
+   "does": "When one agent passes work to another, the record keeps the source, the open disagreement, and how it was settled.",
+   "how": [
+    "Write one short entry for each hand-off.",
+    "Keep disagreement visible and do not average it away.",
+    "Show open points to the person who reviews."
+   ],
+   "gap": "Of 82 multi-agent studies that report failures, 14 describe coordination errors.",
+   "studies": null,
+   "filter": null
+  },
+  {
+   "id": "verifier",
+   "group": "A",
+   "step": "A4",
+   "title": "Verifier",
+   "box": {
+    "left": 69.339,
+    "top": 30.209,
+    "width": 7.333,
+    "height": 8.871
+   },
+   "simple": "A second check that asks where the answer comes from.",
+   "does": "The verifier ties each statement to a source. A statement without a source goes back to the agent.",
+   "how": [
+    "Run the check as a separate step or a separate model.",
+    "Ask for the exact passage behind each statement.",
+    "Send unsupported statements back, with a limit on the number of rounds."
+   ],
+   "gap": "42 of 147 studies have a separate check.",
+   "studies": 42,
+   "filter": {
+    "blueprint": 3
+   }
+  },
+  {
+   "id": "gate",
+   "group": "A",
+   "step": "A4",
+   "title": "Action Gate",
+   "box": {
+    "left": 79.946,
+    "top": 25.653,
+    "width": 10.821,
+    "height": 17.861
+   },
+   "simple": "The gate decides whether a step may happen.",
+   "does": "The gate asks two questions. Is this step safe, and does the whole course of steps stay safe? A low risk step passes and a risky step goes to a person.",
+   "how": [
+    "Sort all steps into read, write, and cannot be undone.",
+    "Block by default and allow by list.",
+    "Check the whole course and not only the last step."
+   ],
+   "gap": "45 agents act on their own, and 6 ask for approval before acting.",
+   "studies": 6,
+   "filter": {
+    "autonomy": "Acts after approval"
+   }
+  },
+  {
+   "id": "human",
+   "group": "A",
+   "step": "A6",
+   "title": "Human Review",
+   "box": {
+    "left": 93.187,
+    "top": 26.852,
+    "width": 5.98,
+    "height": 15.464
+   },
+   "simple": "A person with the right role decides about risky steps.",
+   "does": "A named person sees the proposal, the evidence, and the open points, and then approves, edits, or rejects with a reason.",
+   "how": [
+    "Name the role and a second person for nights and holidays.",
+    "Set a time limit and say what happens when nobody answers.",
+    "Store the reason for each rejection."
+   ],
+   "gap": "A path to a human is described in 57 of 147 studies. Among the 45 acting agents, 24 describe none.",
+   "studies": 57,
+   "filter": {
+    "pathToHuman": true
+   }
+  },
+  {
+   "id": "reviewer",
+   "group": "A",
+   "step": "A6",
+   "title": "Named Reviewer",
+   "box": {
+    "left": 89.628,
+    "top": 10.07,
+    "width": 9.539,
+    "height": 8.871
+   },
+   "simple": "We know who will answer before the question comes.",
+   "does": "Human review works only if somebody is responsible. The blueprint asks for a name and a role and not for the word human.",
+   "how": [
+    "Link the review to a role in the staff plan.",
+    "Show the reviewer how many cases are waiting.",
+    "Watch for approvals that come too fast to be real."
+   ],
+   "gap": "We did not count this part.",
+   "studies": null,
+   "filter": null
+  },
+  {
+   "id": "execute",
+   "group": "A",
+   "step": "A7",
+   "title": "Execute",
+   "box": {
+    "left": 79.59,
+    "top": 53.704,
+    "width": 10.963,
+    "height": 8.631
+   },
+   "simple": "The step is carried out with the smallest key that works.",
+   "does": "Only now are the hidden names put back, and the step runs with the least access that it needs.",
+   "how": [
+    "Give each agent an identity of its own.",
+    "Use a key that opens one door for a short time.",
+    "Confirm that the step happened before the agent says so."
+   ],
+   "gap": "45 of 147 studies describe agents that act.",
+   "studies": 45,
+   "filter": {
+    "acts": true
+   }
+  },
+  {
+   "id": "systems",
+   "group": "A",
+   "step": "A8",
+   "title": "Clinical Systems",
+   "box": {
+    "left": 56.809,
+    "top": 52.026,
+    "width": 8.97,
+    "height": 11.988
+   },
+   "simple": "The hospital record, where the result is written.",
+   "does": "The record, the order system, and the message system receive the result and keep it with the source.",
+   "how": [
+    "Write through the official interface and never into the database.",
+    "Mark each entry that an agent prepared.",
+    "Make it easy to take an entry back."
+   ],
+   "gap": "119 studies let the agent call outside systems.",
+   "studies": 119,
+   "filter": {
+    "externalCalls": true
+   }
+  },
+  {
+   "id": "fhir",
+   "group": "A",
+   "step": "A2",
+   "title": "FHIR, HL7",
+   "box": {
+    "left": 43.497,
+    "top": 53.704,
+    "width": 8.4,
+    "height": 8.631
+   },
+   "simple": "One shared language for hospital data.",
+   "does": "FHIR and HL7 are standards for the exchange of health data. They spare each hospital a new connection.",
+   "how": [
+    "Check which version the record system offers.",
+    "Request only the fields that the task needs.",
+    "Keep the source and the time with each value."
+   ],
+   "gap": "15 of 147 studies mention FHIR or HL7.",
+   "studies": 15,
+   "filter": {
+    "blueprint": 0
+   }
+  },
+  {
+   "id": "context",
+   "group": "A",
+   "step": "A2",
+   "title": "Context",
+   "box": {
+    "left": 28.689,
+    "top": 52.266,
+    "width": 12.245,
+    "height": 11.508
+   },
+   "simple": "The notes, images, and reports that the agent may read.",
+   "does": "The system gathers what the task needs and leaves out the rest.",
+   "how": [
+    "Write a list of allowed data for each task.",
+    "Keep the source and the time with each item.",
+    "Drop data that is too old to be safe."
+   ],
+   "gap": "128 studies use clinical text and 96 real-world data.",
+   "studies": 96,
+   "filter": {
+    "realData": true
+   }
+  },
+  {
+   "id": "consent",
+   "group": "A",
+   "step": "A2",
+   "title": "Consent Registry",
+   "box": {
+    "left": 17.94,
+    "top": 53.704,
+    "width": 7.831,
+    "height": 9.35
+   },
+   "simple": "The system asks whether the patient agreed.",
+   "does": "The registry stores what a patient allowed. The system checks it at each request.",
+   "how": [
+    "Store the choice of the patient in a form that a program can read.",
+    "Check it at each request and not once a year.",
+    "Give a simple way to take the consent back."
+   ],
+   "gap": "One of 147 studies checks consent inside the system.",
+   "studies": 1,
+   "filter": {
+    "blueprint": 1
+   }
+  },
+  {
+   "id": "audit",
+   "group": "A",
+   "step": "A8",
+   "title": "Audit Trail",
+   "box": {
+    "left": 92.689,
+    "top": 52.865,
+    "width": 6.478,
+    "height": 11.148
+   },
+   "simple": "A diary that nobody can rewrite.",
+   "does": "The trail keeps what was asked, seen, done, and overruled, so a decision can be followed later.",
+   "how": [
+    "Write each step at the moment it happens.",
+    "Protect the log against later changes.",
+    "Test once a month whether one old decision can be explained."
+   ],
+   "gap": "15 of 147 studies keep such a log.",
+   "studies": 15,
+   "filter": {
+    "blueprint": 9
+   }
+  },
+  {
+   "id": "rules",
+   "group": "A",
+   "step": "A1",
+   "title": "Rules",
+   "box": {
+    "left": 17.513,
+    "top": 9.95,
+    "width": 32.89,
+    "height": 9.95
+   },
+   "simple": "Laws and ethics rules that the system has to follow.",
+   "does": "The numbers beside the names show how many studies name each rule. A named rule is not yet a rule that the system follows.",
+   "how": [
+    "List the rules that hold in your country.",
+    "Give each rule an owner.",
+    "Turn each rule into a test, as the next part shows."
+   ],
+   "gap": "25 of 147 studies name a law, a regulation, or a standard.",
+   "studies": 25,
+   "filter": {
+    "namedRule": true
+   }
+  },
+  {
+   "id": "rulescode",
+   "group": "A",
+   "step": "A1",
+   "title": "Rules as Code",
+   "box": {
+    "left": 54.389,
+    "top": 10.309,
+    "width": 8.187,
+    "height": 9.35
+   },
+   "simple": "A rule becomes a test that runs each time.",
+   "does": "For instance, the rule that a researcher sees no names becomes a test that the program runs at each request.",
+   "how": [
+    "Write one small test for each rule.",
+    "Run the tests at each request and at each update.",
+    "Show in plain words why a request was refused."
+   ],
+   "gap": "11 of 147 studies build a rule into the system or its setting.",
+   "studies": 11,
+   "filter": {
+    "blueprint": 8
+   }
+  },
+  {
+   "id": "identity",
+   "group": "A",
+   "step": "A3",
+   "title": "Agent Identity",
+   "box": {
+    "left": 64.64,
+    "top": 10.309,
+    "width": 8.258,
+    "height": 8.152
+   },
+   "simple": "Each agent has its own name badge.",
+   "does": "An identity makes it possible to give rights to one agent, to follow its steps, and to switch it off.",
+   "how": [
+    "Give each agent its own account and never a shared one.",
+    "Tie the rights to the task.",
+    "Keep a switch that stops one agent."
+   ],
+   "gap": "We did not count this part.",
+   "studies": null,
+   "filter": null
+  },
+  {
+   "id": "limits",
+   "group": "A",
+   "step": "A3",
+   "title": "Limits",
+   "box": {
+    "left": 74.464,
+    "top": 10.549,
+    "width": 7.617,
+    "height": 7.912
+   },
+   "simple": "The agent has to stop in time and on budget.",
+   "does": "Limits on time, cost, and number of steps keep an agent from running in circles.",
+   "how": [
+    "Set a limit for time, cost, and steps.",
+    "Hand over to a person when a limit is reached.",
+    "Watch how often it happens."
+   ],
+   "gap": "65 studies measure cost or time.",
+   "studies": 65,
+   "filter": {
+    "costMeasured": true
+   }
+  },
+  {
+   "id": "answer",
+   "group": "A",
+   "step": "A5",
+   "title": "Answer in Words that Fit the Role",
+   "box": {
+    "left": 37.019,
+    "top": 1.678,
+    "width": 16.018,
+    "height": 4.316
+   },
+   "simple": "The doctor and the patient get different words for the same truth.",
+   "does": "The answer goes back to the person who asked, in words that fit the role.",
+   "how": [
+    "Write one version for staff and one for patients.",
+    "Show the source and what is uncertain.",
+    "Ask readers whether they understood it."
+   ],
+   "gap": "We did not count this part.",
+   "studies": null,
+   "filter": null
+  },
+  {
+   "id": "benchmark",
+   "group": "B",
+   "step": "B",
+   "title": "Benchmark, Simulation",
+   "box": {
+    "left": 0.997,
+    "top": 75.881,
+    "width": 7.831,
+    "height": 9.35
+   },
+   "simple": "First, a test with known answers.",
+   "does": "A benchmark or a simulation shows whether the agent can do the task at all. Nobody is at risk.",
+   "how": [
+    "Choose tasks that look like your work.",
+    "Test the steps and not only the final answer.",
+    "Keep the test set away from the agent."
+   ],
+   "gap": "87 of 147 studies stand here.",
+   "studies": 87,
+   "filter": {
+    "blueprint": 10
+   }
+  },
+  {
+   "id": "pastdata",
+   "group": "B",
+   "step": "B",
+   "title": "Past Patient Data",
+   "box": {
+    "left": 8.899,
+    "top": 75.881,
+    "width": 7.831,
+    "height": 9.35
+   },
+   "simple": "Then, a test on what already happened.",
+   "does": "Records of the past show whether the agent handles real and messy data.",
+   "how": [
+    "Use local records and not only public ones.",
+    "Let clinicians judge the output.",
+    "Report the cases that went wrong."
+   ],
+   "gap": "80 of 147 studies stand here with retrospective data alone.",
+   "studies": 80,
+   "filter": {
+    "realData": true,
+    "prospective": false
+   }
+  },
+  {
+   "id": "shadow",
+   "group": "B",
+   "step": "B",
+   "title": "Shadow Mode",
+   "box": {
+    "left": 16.801,
+    "top": 75.881,
+    "width": 7.831,
+    "height": 9.35
+   },
+   "simple": "The agent works beside the staff, and nobody acts on it.",
+   "does": "The agent sees present cases and writes what it would do. Staff compare it with the real decision.",
+   "how": [
+    "Run it on live cases with approval for data access.",
+    "Hide the proposal until the staff have decided.",
+    "Count agreement, harm avoided, and harm added."
+   ],
+   "gap": "We found no completed shadow test in 147 studies.",
+   "studies": 0,
+   "filter": null
+  },
+  {
+   "id": "prospective",
+   "group": "B",
+   "step": "B",
+   "title": "Prospective Study",
+   "box": {
+    "left": 24.774,
+    "top": 75.881,
+    "width": 7.831,
+    "height": 9.35
+   },
+   "simple": "A planned study with new patients.",
+   "does": "Data are collected for the study while the agent is at work, with a plan that was written before.",
+   "how": [
+    "Write the plan and the main outcome first.",
+    "Decide who may stop the study.",
+    "Report the result also when it is bad."
+   ],
+   "gap": "19 of 147 studies have prospective data.",
+   "studies": 19,
+   "filter": {
+    "prospective": true
+   }
+  },
+  {
+   "id": "pilot",
+   "group": "B",
+   "step": "B",
+   "title": "Pilot",
+   "box": {
+    "left": 32.676,
+    "top": 75.881,
+    "width": 8.187,
+    "height": 9.35
+   },
+   "simple": "Small use with real users.",
+   "does": "A small group uses the agent in daily work, and the team watches closely.",
+   "how": [
+    "Start with one ward or one clinic.",
+    "Give staff a simple way to report trouble.",
+    "Decide in advance what would end the pilot."
+   ],
+   "gap": "14 of 147 studies reached a pilot.",
+   "studies": 14,
+   "filter": {
+    "pilot": true
+   }
+  },
+  {
+   "id": "safe",
+   "group": "B",
+   "step": "C1",
+   "title": "Safe?",
+   "box": {
+    "left": 42.571,
+    "top": 75.521,
+    "width": 5.553,
+    "height": 10.07
+   },
+   "simple": "Somebody decides, and no is a real answer.",
+   "does": "The evidence of all tests comes together in one decision. A system that fails goes back to the start.",
+   "how": [
+    "Write the limits before the tests begin.",
+    "Let a person who did not build the system decide.",
+    "Keep the decision and the reason."
+   ],
+   "gap": "We did not count this part.",
+   "studies": null,
+   "filter": null
+  },
+  {
+   "id": "watch",
+   "group": "C",
+   "step": "C1",
+   "title": "Watch",
+   "box": {
+    "left": 51.897,
+    "top": 75.042,
+    "width": 11.034,
+    "height": 11.029
+   },
+   "simple": "Somebody looks after the agent after the first day.",
+   "does": "The owner watches performance, drift, bias, use, and cost.",
+   "how": [
+    "Choose five numbers and look at them each week.",
+    "Compare groups of patients.",
+    "Set a value that triggers an alarm."
+   ],
+   "gap": "12 of 147 studies watch performance or drift, or name the need.",
+   "studies": 12,
+   "filter": {
+    "maintenanceParts": "Watch performance or drift"
+   }
+  },
+  {
+   "id": "owner",
+   "group": "C",
+   "step": "C1",
+   "title": "Named Owner",
+   "box": {
+    "left": 51.541,
+    "top": 87.269,
+    "width": 10.536,
+    "height": 5.754
+   },
+   "simple": "One person who is responsible.",
+   "does": "Maintenance fails when it belongs to everybody. The blueprint asks for one name.",
+   "how": [
+    "Name the owner before release.",
+    "Give the owner time and the right to stop the agent.",
+    "Name a second person."
+   ],
+   "gap": "We did not count this part.",
+   "studies": null,
+   "filter": null
+  },
+  {
+   "id": "incident",
+   "group": "C",
+   "step": "C2",
+   "title": "Incident Response",
+   "box": {
+    "left": 76.386,
+    "top": 76.001,
+    "width": 7.404,
+    "height": 9.111
+   },
+   "simple": "A plan for the day when something goes wrong.",
+   "does": "A problem has to be seen, stopped, explained, and repaired.",
+   "how": [
+    "Write the plan before release and practice it.",
+    "Stop first and search for the cause after.",
+    "Tell the people who were affected."
+   ],
+   "gap": "One study names this part, and none built it.",
+   "studies": 1,
+   "filter": {
+    "maintenanceParts": "Handle incidents"
+   }
+  },
+  {
+   "id": "breach",
+   "group": "C",
+   "step": "C2",
+   "title": "Breach Notice",
+   "box": {
+    "left": 78.237,
+    "top": 87.269,
+    "width": 9.255,
+    "height": 6.473
+   },
+   "simple": "Patients hear about it when their data got out.",
+   "does": "The team finds out which records were involved and informs patients and the regulator.",
+   "how": [
+    "Know the deadline of the law in your country.",
+    "Keep a contact list.",
+    "Write the letter in plain words in advance."
+   ],
+   "gap": "We did not count this part.",
+   "studies": null,
+   "filter": null
+  },
+  {
+   "id": "update",
+   "group": "C",
+   "step": "C3",
+   "title": "Update",
+   "box": {
+    "left": 86.638,
+    "top": 75.042,
+    "width": 12.245,
+    "height": 11.029
+   },
+   "simple": "Medicine changes, so the agent has to change too.",
+   "does": "Guidelines, the model, the code, and the rules get updates in a planned way.",
+   "how": [
+    "Plan updates like updates of a drug list.",
+    "Change one thing at a time.",
+    "Test again before release."
+   ],
+   "gap": "11 studies update the model or software or name the need, and 9 do so for knowledge.",
+   "studies": 11,
+   "filter": {
+    "maintenanceParts": "Update model or software"
+   }
+  },
+  {
+   "id": "versions",
+   "group": "C",
+   "step": "C4",
+   "title": "Every Version",
+   "box": {
+    "left": 88.489,
+    "top": 87.269,
+    "width": 8.828,
+    "height": 6.473
+   },
+   "simple": "We can always go back to yesterday.",
+   "does": "Each version is kept with its tests, so the owner can return to an earlier one.",
+   "how": [
+    "Give each version a number.",
+    "Keep the model, the prompts, and the guidelines together.",
+    "Practice the way back."
+   ],
+   "gap": "6 of 147 studies control versions or name the need.",
+   "studies": 6,
+   "filter": {
+    "maintenanceParts": "Version and change control"
+   }
+  },
+  {
+   "id": "retire",
+   "group": "C",
+   "step": "C2",
+   "title": "Retire",
+   "box": {
+    "left": 63.572,
+    "top": 87.509,
+    "width": 7.831,
+    "height": 5.754
+   },
+   "simple": "Some systems should stop.",
+   "does": "A system that cannot be repaired is switched off, and its data are kept or deleted by a plan.",
+   "how": [
+    "Write down what would end the system.",
+    "Tell the users what replaces it.",
+    "Keep the log as long as the law asks."
+   ],
+   "gap": "One study names this part, and none built it.",
+   "studies": 1,
+   "filter": {
+    "maintenanceParts": "Retire the system"
+   }
+  }
+ ]
+}

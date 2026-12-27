@@ -1,0 +1,221 @@
+[
+ {
+  "outcome": "Real-world data",
+  "multi": {
+   "k": 54,
+   "n": 90,
+   "share": 0.6,
+   "lo": 0.4967,
+   "hi": 0.6951
+  },
+  "single": {
+   "k": 29,
+   "n": 39,
+   "share": 0.7436,
+   "lo": 0.5892,
+   "hi": 0.8543
+  },
+  "rows": [
+   [
+    "Unadjusted",
+    -0.1436,
+    -0.295,
+    0.0378
+   ],
+   [
+    "Unadjusted, earlier coding",
+    -0.3843,
+    -0.5402,
+    -0.1941
+   ],
+   [
+    "Year, use, and team",
+    -0.1075,
+    -0.278,
+    0.0764
+   ],
+   [
+    "Year, use, and team, earlier coding",
+    -0.281,
+    -0.4743,
+    -0.0934
+   ],
+   [
+    "Year, eight tasks, and team",
+    -0.059,
+    -0.2299,
+    0.1114
+   ],
+   [
+    "Year, eight tasks, and team, earlier coding",
+    -0.2299,
+    -0.4433,
+    -0.0341
+   ],
+   [
+    "Overlap weighting",
+    -0.0689,
+    -0.2248,
+    0.0856
+   ],
+   [
+    "Without ACM papers",
+    -0.1657,
+    -0.3337,
+    0.0479
+   ],
+   [
+    "Only where it applies",
+    -0.0982,
+    -0.2607,
+    0.0911
+   ]
+  ]
+ },
+ {
+  "outcome": "Expert review",
+  "multi": {
+   "k": 31,
+   "n": 90,
+   "share": 0.3444,
+   "lo": 0.2545,
+   "hi": 0.4472
+  },
+  "single": {
+   "k": 20,
+   "n": 39,
+   "share": 0.5128,
+   "lo": 0.362,
+   "hi": 0.6613
+  },
+  "rows": [
+   [
+    "Unadjusted",
+    -0.1684,
+    -0.342,
+    0.0141
+   ],
+   [
+    "Unadjusted, earlier coding",
+    -0.2256,
+    -0.3724,
+    -0.0404
+   ],
+   [
+    "Year, use, and team",
+    -0.0658,
+    -0.2522,
+    0.1023
+   ],
+   [
+    "Year, use, and team, earlier coding",
+    -0.0943,
+    -0.2731,
+    0.0835
+   ],
+   [
+    "Year, eight tasks, and team",
+    -0.0244,
+    -0.2253,
+    0.1463
+   ],
+   [
+    "Year, eight tasks, and team, earlier coding",
+    -0.0324,
+    -0.2434,
+    0.1639
+   ],
+   [
+    "Overlap weighting",
+    -0.0626,
+    -0.2517,
+    0.1275
+   ],
+   [
+    "Without ACM papers",
+    -0.1565,
+    -0.3577,
+    0.0487
+   ],
+   [
+    "Only where it applies",
+    -0.1153,
+    -0.3079,
+    0.0918
+   ]
+  ]
+ },
+ {
+  "outcome": "Prospective data",
+  "multi": {
+   "k": 5,
+   "n": 90,
+   "share": 0.0556,
+   "lo": 0.024,
+   "hi": 0.1235
+  },
+  "single": {
+   "k": 10,
+   "n": 39,
+   "share": 0.2564,
+   "lo": 0.1457,
+   "hi": 0.4108
+  },
+  "rows": [
+   [
+    "Unadjusted",
+    -0.2009,
+    -0.3585,
+    -0.0709
+   ],
+   [
+    "Unadjusted, earlier coding",
+    -0.2905,
+    -0.4582,
+    -0.1256
+   ],
+   [
+    "Year, use, and team",
+    -0.0432,
+    -0.1457,
+    0.0455
+   ],
+   [
+    "Year, use, and team, earlier coding",
+    -0.1162,
+    -0.2985,
+    0.0349
+   ],
+   [
+    "Year, eight tasks, and team",
+    -0.0361,
+    -0.1603,
+    0.0645
+   ],
+   [
+    "Year, eight tasks, and team, earlier coding",
+    -0.1502,
+    -0.3665,
+    0.0401
+   ],
+   [
+    "Overlap weighting",
+    -0.0624,
+    -0.176,
+    0.0347
+   ],
+   [
+    "Without ACM papers",
+    -0.0366,
+    -0.1981,
+    0.0492
+   ],
+   [
+    "Only where it applies",
+    -0.2,
+    -0.3875,
+    -0.0248
+   ]
+  ]
+ }
+]

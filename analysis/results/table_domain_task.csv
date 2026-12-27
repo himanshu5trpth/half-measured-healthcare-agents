@@ -1,0 +1,11 @@
+domain,Diagnosis,Documentation,Medical QA,Patient engagement,Research,Risk prediction,Treatment,Workflow
+Chronic & Preventive Care,1,0,1,4,2,2,0,1
+Critical & Emergency Care,0,1,0,0,1,7,1,0
+General & Multi-specialty Medicine,19,0,13,2,1,1,4,7
+Health Informatics & Administration,0,4,0,0,2,1,0,8
+Medical Imaging & Radiology,6,3,0,0,0,0,0,0
+Mental & Behavioural Health,3,0,0,10,0,1,0,0
+Neurology & Dementia,4,1,0,2,0,2,3,0
+Oncology,0,3,0,2,3,1,3,0
+Other Specialties,3,1,2,2,1,0,1,0
+Rare Diseases & Genetics,5,1,0,0,0,0,1,0

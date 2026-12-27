@@ -1,0 +1,650 @@
+[
+{
+"key": "id",
+"type": "id",
+"group": "The paper",
+"label": "Study number",
+"simple": "Number",
+"help": "Number of the study in our sheet"
+},
+{
+"key": "cite",
+"type": "text",
+"group": "The paper",
+"label": "Study",
+"simple": "Study",
+"help": "Short name and year"
+},
+{
+"key": "title",
+"type": "text",
+"group": "The paper",
+"label": "Title",
+"simple": "Title",
+"help": "Title of the paper"
+},
+{
+"key": "authors",
+"type": "text",
+"group": "The paper",
+"label": "Authors",
+"simple": "Authors",
+"help": "Authors of the paper"
+},
+{
+"key": "year",
+"type": "cat",
+"group": "The paper",
+"label": "Year",
+"simple": "Year",
+"help": "Year of publication"
+},
+{
+"key": "venue",
+"type": "text",
+"group": "The paper",
+"label": "Venue",
+"simple": "Where it appeared",
+"help": "Journal, conference, or preprint server"
+},
+{
+"key": "venueType",
+"type": "cat",
+"group": "The paper",
+"label": "Venue type",
+"simple": "Kind of publication",
+"help": "Journal, conference, or preprint"
+},
+{
+"key": "source",
+"type": "cat",
+"group": "The paper",
+"label": "Source database",
+"simple": "Where we found it",
+"help": "One of eight sources"
+},
+{
+"key": "doi",
+"type": "link",
+"group": "The paper",
+"label": "DOI",
+"simple": "Link",
+"help": "Permanent link to the paper"
+},
+{
+"key": "url",
+"type": "link",
+"group": "The paper",
+"label": "Page of the publisher",
+"simple": "Page",
+"help": "Page of the paper"
+},
+{
+"key": "countries",
+"type": "multi",
+"group": "The paper",
+"label": "Countries",
+"simple": "Countries",
+"help": "Countries of the authors, a study can count for several"
+},
+{
+"key": "income",
+"type": "cat",
+"group": "The paper",
+"label": "Income group of the countries",
+"simple": "Income of the countries",
+"help": "Grouping of the World Bank"
+},
+{
+"key": "funded",
+"type": "bool",
+"group": "The paper",
+"label": "Funding stated",
+"simple": "Paid by somebody",
+"help": "The paper names a funder"
+},
+{
+"key": "clinicalTeam",
+"type": "bool",
+"group": "The paper",
+"label": "Clinical affiliation",
+"simple": "Hospital or medical school involved",
+"help": "Found by a word search in the affiliations"
+},
+{
+"key": "paperWords",
+"type": "num",
+"group": "The paper",
+"label": "Length of the paper in words",
+"simple": "Length of the paper",
+"help": "Words without the reference list"
+},
+{
+"key": "task",
+"type": "cat",
+"group": "The task",
+"label": "Healthcare task",
+"simple": "Job of the agent",
+"help": "Main task, one of eight"
+},
+{
+"key": "domain",
+"type": "cat",
+"group": "The task",
+"label": "Clinical domain",
+"simple": "Field of medicine",
+"help": "Main field, one of ten"
+},
+{
+"key": "use",
+"type": "cat",
+"group": "The task",
+"label": "Kind of use",
+"simple": "Who it is for",
+"help": "Clinical decision, patient-facing, or knowledge and workflow"
+},
+{
+"key": "riskTier",
+"type": "cat",
+"group": "The task",
+"label": "Risk of the use",
+"simple": "How risky the use is",
+"help": "Four tiers that we defined"
+},
+{
+"key": "inputs",
+"type": "multi",
+"group": "The task",
+"label": "Input data",
+"simple": "What the agent reads",
+"help": "A study can count for several types"
+},
+{
+"key": "design",
+"type": "cat",
+"group": "The agent",
+"label": "Architecture",
+"simple": "One agent or many",
+"help": "Multi-agent, single-agent, or both compared"
+},
+{
+"key": "teamwork",
+"type": "cat",
+"group": "The agent",
+"label": "Way of cooperating",
+"simple": "How agents work together",
+"help": "Manager, pipeline, debate, roles, or single agent"
+},
+{
+"key": "agents",
+"type": "num",
+"group": "The agent",
+"label": "Number of agents",
+"simple": "Number of agents",
+"help": "Blank where the paper gives no clear number"
+},
+{
+"key": "planning",
+"type": "bool",
+"group": "The agent",
+"label": "Planning",
+"simple": "Makes a plan",
+"help": "Splits a goal into steps"
+},
+{
+"key": "memory",
+"type": "bool",
+"group": "The agent",
+"label": "Memory",
+"simple": "Remembers",
+"help": "Keeps information beyond one call"
+},
+{
+"key": "reflection",
+"type": "bool",
+"group": "The agent",
+"label": "Reflection",
+"simple": "Checks its own work",
+"help": "Criticizes and improves its own output"
+},
+{
+"key": "tools",
+"type": "bool",
+"group": "The agent",
+"label": "Tools",
+"simple": "Uses tools",
+"help": "Calls tools or programs"
+},
+{
+"key": "externalCalls",
+"type": "bool",
+"group": "The agent",
+"label": "Calls outside systems",
+"simple": "Reaches outside",
+"help": "Calls systems outside the agent"
+},
+{
+"key": "techniques",
+"type": "multi",
+"group": "The agent",
+"label": "Techniques",
+"simple": "Techniques",
+"help": "Found by a word search in our notes"
+},
+{
+"key": "models",
+"type": "multi",
+"group": "The agent",
+"label": "Model families",
+"simple": "AI models",
+"help": "A study can name several families"
+},
+{
+"key": "modelAccess",
+"type": "cat",
+"group": "The agent",
+"label": "Model access",
+"simple": "Open or closed model",
+"help": "Open, closed, both, or not stated"
+},
+{
+"key": "modelSizes",
+"type": "multi",
+"group": "The agent",
+"label": "Model size",
+"simple": "Size of the model",
+"help": "In billions of parameters, only where stated"
+},
+{
+"key": "autonomy",
+"type": "cat",
+"group": "The agent",
+"label": "Level of autonomy",
+"simple": "How free it is",
+"help": "From advice only to fully autonomous"
+},
+{
+"key": "acts",
+"type": "bool",
+"group": "The agent",
+"label": "Acts on its own",
+"simple": "Acts on its own",
+"help": "Bounded or full autonomy"
+},
+{
+"key": "clinicalAction",
+"type": "bool",
+"group": "The agent",
+"label": "Clinical action possible",
+"simple": "Can touch care",
+"help": "The action can be clinical and not only administrative"
+},
+{
+"key": "permissions",
+"type": "bool",
+"group": "The agent",
+"label": "Permissions required",
+"simple": "Needs a permission",
+"help": "System permissions are required"
+},
+{
+"key": "irreversible",
+"type": "bool",
+"group": "The agent",
+"label": "Step that cannot be undone",
+"simple": "Can do something final",
+"help": "The agent can take a step that cannot be undone"
+},
+{
+"key": "settings",
+"type": "multi",
+"group": "The tests",
+"label": "Setting of the test",
+"simple": "Where it was tested",
+"help": "Benchmark, simulation, real world, or concept"
+},
+{
+"key": "dataTiming",
+"type": "cat",
+"group": "The tests",
+"label": "Timing of the data",
+"simple": "Old or new data",
+"help": "Prospective, retrospective, or both"
+},
+{
+"key": "dataKind",
+"type": "cat",
+"group": "The tests",
+"label": "Kind of data",
+"simple": "Kind of data",
+"help": "Public records, local records, live, or simulated and exam data"
+},
+{
+"key": "publicData",
+"type": "bool",
+"group": "The tests",
+"label": "Public data",
+"simple": "Data that anybody can get",
+"help": "The data are public"
+},
+{
+"key": "realData",
+"type": "bool",
+"group": "The tests",
+"label": "Real-world data",
+"simple": "Real patients or users",
+"help": "Setting coded as real world"
+},
+{
+"key": "expertReview",
+"type": "bool",
+"group": "The tests",
+"label": "Expert review",
+"simple": "Judged by experts",
+"help": "Clinicians or other experts judged the output"
+},
+{
+"key": "experts",
+"type": "num",
+"group": "The tests",
+"label": "Number of experts",
+"simple": "Number of experts",
+"help": "Blank where not reported"
+},
+{
+"key": "prospective",
+"type": "bool",
+"group": "The tests",
+"label": "Prospective data",
+"simple": "Tested on new cases",
+"help": "Data collected while the agent is at work"
+},
+{
+"key": "pilot",
+"type": "bool",
+"group": "The tests",
+"label": "Pilot",
+"simple": "Tried in practice",
+"help": "Small use with intended users"
+},
+{
+"key": "stage",
+"type": "cat",
+"group": "The tests",
+"label": "Readiness stage",
+"simple": "How far it got",
+"help": "Highest stage that the study reached"
+},
+{
+"key": "evidence",
+"type": "cat",
+"group": "The tests",
+"label": "Highest evidence",
+"simple": "Best proof",
+"help": "No real-world data, retrospective, prospective, or pilot"
+},
+{
+"key": "evalUnit",
+"type": "cat",
+"group": "The tests",
+"label": "What was counted",
+"simple": "What was counted",
+"help": "Patients, questions, images, runs, or users"
+},
+{
+"key": "evalSize",
+"type": "num",
+"group": "The tests",
+"label": "Size of the main test",
+"simple": "Size of the test",
+"help": "Compare only within the same unit and on a log scale"
+},
+{
+"key": "comparedNonAgent",
+"type": "bool",
+"group": "The tests",
+"label": "Compared with a system that is not an agent",
+"simple": "Compared with a simpler system",
+"help": "A comparison is reported"
+},
+{
+"key": "comparedAgent",
+"type": "bool",
+"group": "The tests",
+"label": "Compared with another agent",
+"simple": "Compared with another agent",
+"help": "A comparison is reported"
+},
+{
+"key": "result",
+"type": "cat",
+"group": "The tests",
+"label": "Result of the comparison",
+"simple": "Who won",
+"help": "Only for the 97 studies with a comparison"
+},
+{
+"key": "uncertainty",
+"type": "bool",
+"group": "The tests",
+"label": "Measure of uncertainty",
+"simple": "Says how sure it is",
+"help": "Interval, spread, or test, found by a word search"
+},
+{
+"key": "ablation",
+"type": "bool",
+"group": "The tests",
+"label": "Ablation",
+"simple": "Tests what each part adds",
+"help": "Found by a word search"
+},
+{
+"key": "costMeasured",
+"type": "bool",
+"group": "The tests",
+"label": "Cost or time measured",
+"simple": "Measures cost or time",
+"help": "Found by a word search"
+},
+{
+"key": "code",
+"type": "bool",
+"group": "The tests",
+"label": "Code available",
+"simple": "Shares the code",
+"help": "Code is public"
+},
+{
+"key": "prompts",
+"type": "bool",
+"group": "The tests",
+"label": "Prompts available",
+"simple": "Shares the prompts",
+"help": "Prompts are public"
+},
+{
+"key": "codeAndPrompts",
+"type": "bool",
+"group": "The tests",
+"label": "Code and prompts available",
+"simple": "Shares both",
+"help": "Both are public"
+},
+{
+"key": "pathToHuman",
+"type": "bool",
+"group": "The safety net",
+"label": "Path to a human",
+"simple": "A person can step in",
+"help": "A described way to a person who decides"
+},
+{
+"key": "namedRule",
+"type": "bool",
+"group": "The safety net",
+"label": "Named rule",
+"simple": "Names a law or standard",
+"help": "A law, regulation, or standard is named"
+},
+{
+"key": "rules",
+"type": "multi",
+"group": "The safety net",
+"label": "Rules named",
+"simple": "Which rules",
+"help": "A study can name several"
+},
+{
+"key": "rulesCount",
+"type": "num",
+"group": "The safety net",
+"label": "Number of rules named",
+"simple": "Number of rules",
+"help": "Count of named rules"
+},
+{
+"key": "maintenance",
+"type": "cat",
+"group": "The safety net",
+"label": "Maintenance",
+"simple": "Care after the start",
+"help": "Built, named, or no mention found"
+},
+{
+"key": "maintenanceParts",
+"type": "multi",
+"group": "The safety net",
+"label": "Parts of maintenance",
+"simple": "What is looked after",
+"help": "Six parts"
+},
+{
+"key": "gaps",
+"type": "multi",
+"group": "The safety net",
+"label": "Gaps",
+"simple": "What is missing",
+"help": "Eight gaps that we searched for"
+},
+{
+"key": "reportsFailure",
+"type": "bool",
+"group": "What went wrong",
+"label": "Failure reported",
+"simple": "Admits a failure",
+"help": "At least one failure is reported"
+},
+{
+"key": "failureTypes",
+"type": "multi",
+"group": "What went wrong",
+"label": "Types of failure",
+"simple": "What failed",
+"help": "Found by a word search in our notes"
+},
+{
+"key": "failureCount",
+"type": "num",
+"group": "What went wrong",
+"label": "Number of failures reported",
+"simple": "Number of failures",
+"help": "Failures listed in our sheet"
+},
+{
+"key": "authorThemes",
+"type": "multi",
+"group": "What went wrong",
+"label": "Limits named by the authors",
+"simple": "What the authors worry about",
+"help": "Themes in the limitations and gaps"
+},
+{
+"key": "capabilityScore",
+"type": "num",
+"group": "Scores",
+"label": "Capability score",
+"simple": "Points for abilities",
+"help": "0 to 7, exploratory"
+},
+{
+"key": "assuranceScore",
+"type": "num",
+"group": "Scores",
+"label": "Assurance score",
+"simple": "Points for tests and safety",
+"help": "0 to 7, exploratory"
+},
+{
+"key": "nineParts",
+"type": "num",
+"group": "Scores",
+"label": "Parts of nine",
+"simple": "Points of nine",
+"help": "How many of the nine parts are reported"
+},
+{
+"key": "blueprintParts",
+"type": "num",
+"group": "Scores",
+"label": "Parts of the blueprint",
+"simple": "Parts of our blueprint",
+"help": "How many of the 15 countable parts are reported"
+},
+{
+"key": "canDoShare",
+"type": "num",
+"group": "Scores",
+"label": "Share of abilities",
+"simple": "Can do",
+"help": "Share of three parts"
+},
+{
+"key": "testedShare",
+"type": "num",
+"group": "Scores",
+"label": "Share of tests",
+"simple": "Tested",
+"help": "Share of three parts"
+},
+{
+"key": "safeShare",
+"type": "num",
+"group": "Scores",
+"label": "Share of safeguards",
+"simple": "Safe",
+"help": "Share of three parts"
+},
+{
+"key": "maintenanceNote",
+"type": "text",
+"group": "Texts",
+"label": "Note on maintenance",
+"simple": "Note on maintenance",
+"help": "Our note"
+},
+{
+"key": "contribution",
+"type": "text",
+"group": "Texts",
+"label": "Main contribution",
+"simple": "What is new",
+"help": "Our note"
+},
+{
+"key": "finding",
+"type": "text",
+"group": "Texts",
+"label": "Key finding",
+"simple": "What they found",
+"help": "Our note"
+},
+{
+"key": "limitations",
+"type": "text",
+"group": "Texts",
+"label": "Limits",
+"simple": "What the authors say is missing",
+"help": "Our note"
+}
+]

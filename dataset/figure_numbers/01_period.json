@@ -1,0 +1,72 @@
+{
+ "searchResults": [
+  [
+   2022,
+   21
+  ],
+  [
+   2023,
+   257
+  ],
+  [
+   2024,
+   1117
+  ],
+  [
+   2025,
+   2810
+  ],
+  [
+   2026,
+   4499
+  ]
+ ],
+ "note": "2026 runs to 28 September",
+ "included": [
+  [
+   2024,
+   "Both compared",
+   1
+  ],
+  [
+   2024,
+   "Multi-agent",
+   6
+  ],
+  [
+   2024,
+   "Single-agent",
+   12
+  ],
+  [
+   2025,
+   "Both compared",
+   6
+  ],
+  [
+   2025,
+   "Multi-agent",
+   31
+  ],
+  [
+   2025,
+   "Single-agent",
+   10
+  ],
+  [
+   2026,
+   "Both compared",
+   10
+  ],
+  [
+   2026,
+   "Multi-agent",
+   53
+  ],
+  [
+   2026,
+   "Single-agent",
+   17
+  ]
+ ]
+}

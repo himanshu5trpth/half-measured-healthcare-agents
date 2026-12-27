@@ -1,0 +1,272 @@
+[
+ {
+  "id": 1,
+  "cite": "Iqbal et al. (2026)",
+  "pathToHuman": false,
+  "prospective": false
+ },
+ {
+  "id": 7,
+  "cite": "Obeng et al. (2025)",
+  "pathToHuman": false,
+  "prospective": false
+ },
+ {
+  "id": 8,
+  "cite": "Tripathi et al. (2026)",
+  "pathToHuman": true,
+  "prospective": false
+ },
+ {
+  "id": 9,
+  "cite": "Bellard et al. (2025)",
+  "pathToHuman": true,
+  "prospective": false
+ },
+ {
+  "id": 11,
+  "cite": "Öğdü et al. (2025)",
+  "pathToHuman": true,
+  "prospective": false
+ },
+ {
+  "id": 12,
+  "cite": "Khan et al. (2025)",
+  "pathToHuman": true,
+  "prospective": false
+ },
+ {
+  "id": 14,
+  "cite": "Shimgekar et al. (2025)",
+  "pathToHuman": true,
+  "prospective": false
+ },
+ {
+  "id": 15,
+  "cite": "Liu et al. (2025)",
+  "pathToHuman": false,
+  "prospective": false
+ },
+ {
+  "id": 16,
+  "cite": "Chen et al. (2025a)",
+  "pathToHuman": false,
+  "prospective": false
+ },
+ {
+  "id": 18,
+  "cite": "Yang et al. (2025a)",
+  "pathToHuman": false,
+  "prospective": false
+ },
+ {
+  "id": 19,
+  "cite": "Yue et al. (2024)",
+  "pathToHuman": false,
+  "prospective": false
+ },
+ {
+  "id": 20,
+  "cite": "Huang et al. (2026)",
+  "pathToHuman": false,
+  "prospective": false
+ },
+ {
+  "id": 24,
+  "cite": "de Urries et al. (2026)",
+  "pathToHuman": false,
+  "prospective": false
+ },
+ {
+  "id": 74,
+  "cite": "Mishra et al. (2026)",
+  "pathToHuman": false,
+  "prospective": false
+ },
+ {
+  "id": 79,
+  "cite": "Dhar et al. (2026)",
+  "pathToHuman": true,
+  "prospective": false
+ },
+ {
+  "id": 80,
+  "cite": "Vatanparvar et al. (2026)",
+  "pathToHuman": true,
+  "prospective": false
+ },
+ {
+  "id": 83,
+  "cite": "Wu et al. (2026b)",
+  "pathToHuman": true,
+  "prospective": true
+ },
+ {
+  "id": 90,
+  "cite": "Karim et al. (2026)",
+  "pathToHuman": true,
+  "prospective": false
+ },
+ {
+  "id": 140,
+  "cite": "Liu et al. (2026a)",
+  "pathToHuman": false,
+  "prospective": false
+ },
+ {
+  "id": 142,
+  "cite": "Zhu and Wu (2025)",
+  "pathToHuman": true,
+  "prospective": false
+ },
+ {
+  "id": 147,
+  "cite": "Panaro and Maresca (2026)",
+  "pathToHuman": false,
+  "prospective": false
+ },
+ {
+  "id": 148,
+  "cite": "Chandrasekaran (2025)",
+  "pathToHuman": true,
+  "prospective": false
+ },
+ {
+  "id": 149,
+  "cite": "Kumar (2024)",
+  "pathToHuman": true,
+  "prospective": false
+ },
+ {
+  "id": 151,
+  "cite": "Thaiprayoon and Songthung (2026)",
+  "pathToHuman": true,
+  "prospective": false
+ },
+ {
+  "id": 152,
+  "cite": "Zhang et al. (2025)",
+  "pathToHuman": false,
+  "prospective": false
+ },
+ {
+  "id": 153,
+  "cite": "Tippani et al. (2025)",
+  "pathToHuman": false,
+  "prospective": false
+ },
+ {
+  "id": 154,
+  "cite": "Ehtesham et al. (2025)",
+  "pathToHuman": false,
+  "prospective": false
+ },
+ {
+  "id": 155,
+  "cite": "Kim et al. (2026)",
+  "pathToHuman": false,
+  "prospective": false
+ },
+ {
+  "id": 158,
+  "cite": "Ratchakom et al. (2026)",
+  "pathToHuman": true,
+  "prospective": false
+ },
+ {
+  "id": 159,
+  "cite": "Jamal et al. (2026)",
+  "pathToHuman": false,
+  "prospective": false
+ },
+ {
+  "id": 161,
+  "cite": "Chandrasekaran (2026)",
+  "pathToHuman": true,
+  "prospective": false
+ },
+ {
+  "id": 169,
+  "cite": "De Maio et al. (2024)",
+  "pathToHuman": false,
+  "prospective": false
+ },
+ {
+  "id": 170,
+  "cite": "Gebreab et al. (2024)",
+  "pathToHuman": false,
+  "prospective": false
+ },
+ {
+  "id": 180,
+  "cite": "Sun et al. (2024)",
+  "pathToHuman": false,
+  "prospective": true
+ },
+ {
+  "id": 194,
+  "cite": "Lai et al. (2026)",
+  "pathToHuman": false,
+  "prospective": false
+ },
+ {
+  "id": 195,
+  "cite": "Li et al. (2026c)",
+  "pathToHuman": true,
+  "prospective": false
+ },
+ {
+  "id": 197,
+  "cite": "Trost et al. (2026)",
+  "pathToHuman": true,
+  "prospective": false
+ },
+ {
+  "id": 199,
+  "cite": "Zhang et al. (2026)",
+  "pathToHuman": true,
+  "prospective": false
+ },
+ {
+  "id": 200,
+  "cite": "Ferber et al. (2026)",
+  "pathToHuman": true,
+  "prospective": false
+ },
+ {
+  "id": 201,
+  "cite": "Lee et al. (2026)",
+  "pathToHuman": false,
+  "prospective": false
+ },
+ {
+  "id": 202,
+  "cite": "Schwoebel et al. (2026)",
+  "pathToHuman": true,
+  "prospective": false
+ },
+ {
+  "id": 203,
+  "cite": "Dhingra et al. (2026)",
+  "pathToHuman": false,
+  "prospective": false
+ },
+ {
+  "id": 204,
+  "cite": "Klang et al. (2025)",
+  "pathToHuman": false,
+  "prospective": false
+ },
+ {
+  "id": 205,
+  "cite": "Shi et al. (2026a)",
+  "pathToHuman": false,
+  "prospective": false
+ },
+ {
+  "id": 207,
+  "cite": "Amagai et al. (2026)",
+  "pathToHuman": true,
+  "prospective": false
+ }
+]

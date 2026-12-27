@@ -1,0 +1,16 @@
+,30,82,149,151,207
+Data and context: standard interface,0,0,0,0,1
+Data and context: consent checked by the system,0,0,0,1,0
+Agent core: verifier or critic,0,1,0,1,1
+Agent core: retained memory,1,0,1,1,0
+Action gate: permission required,0,0,0,0,1
+Action gate: approval before acting,0,1,0,0,0
+Human interface: escalation path,1,1,1,1,1
+Human interface: expert judged outputs,1,1,1,1,1
+Governance: rule implemented,1,0,0,0,1
+Governance: audit trail,0,0,0,1,0
+Assurance: simulation or benchmark,0,0,0,1,0
+Assurance: shadow mode,0,0,0,0,0
+Assurance: prospective data,1,0,0,0,0
+Assurance: pilot,0,0,0,0,0
+Maintenance,1,0,0,0,1

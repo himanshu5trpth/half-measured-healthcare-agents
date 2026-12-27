@@ -1,0 +1,1220 @@
+[
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Clinical Application",
+  "attribute": "Healthcare task",
+  "value": "Diagnosis",
+  "studies": 41
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Clinical Application",
+  "attribute": "Healthcare task",
+  "value": "Patient engagement",
+  "studies": 22
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Clinical Application",
+  "attribute": "Healthcare task",
+  "value": "Medical QA",
+  "studies": 16
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Clinical Application",
+  "attribute": "Healthcare task",
+  "value": "Workflow",
+  "studies": 16
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Clinical Application",
+  "attribute": "Healthcare task",
+  "value": "Risk prediction",
+  "studies": 15
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Clinical Application",
+  "attribute": "Healthcare task",
+  "value": "Documentation",
+  "studies": 14
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Clinical Application",
+  "attribute": "Healthcare task",
+  "value": "Treatment",
+  "studies": 13
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Clinical Application",
+  "attribute": "Healthcare task",
+  "value": "Research",
+  "studies": 10
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Clinical Application",
+  "attribute": "Clinical domain",
+  "value": "General medicine",
+  "studies": 47
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Clinical Application",
+  "attribute": "Clinical domain",
+  "value": "Informatics and administration",
+  "studies": 15
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Clinical Application",
+  "attribute": "Clinical domain",
+  "value": "Mental and behavioral health",
+  "studies": 14
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Clinical Application",
+  "attribute": "Clinical domain",
+  "value": "Oncology",
+  "studies": 12
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Clinical Application",
+  "attribute": "Clinical domain",
+  "value": "Neurology and dementia",
+  "studies": 12
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Clinical Application",
+  "attribute": "Clinical domain",
+  "value": "Chronic and preventive care",
+  "studies": 11
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Clinical Application",
+  "attribute": "Clinical domain",
+  "value": "Other specialties",
+  "studies": 10
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Clinical Application",
+  "attribute": "Clinical domain",
+  "value": "Critical and emergency care",
+  "studies": 10
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Clinical Application",
+  "attribute": "Clinical domain",
+  "value": "Imaging and radiology",
+  "studies": 9
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Clinical Application",
+  "attribute": "Clinical domain",
+  "value": "Rare diseases and genetics",
+  "studies": 7
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Clinical Application",
+  "attribute": "Kind of use",
+  "value": "Clinical",
+  "studies": 113
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Clinical Application",
+  "attribute": "Kind of use",
+  "value": "Administrative",
+  "studies": 18
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Clinical Application",
+  "attribute": "Kind of use",
+  "value": "Both",
+  "studies": 14
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Input and Data Modality",
+  "attribute": "Text and records",
+  "value": "Clinical text",
+  "studies": 123
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Input and Data Modality",
+  "attribute": "Text and records",
+  "value": "Structured EHR",
+  "studies": 45
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Input and Data Modality",
+  "attribute": "Text and records",
+  "value": "Laboratory",
+  "studies": 21
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Input and Data Modality",
+  "attribute": "Text and records",
+  "value": "Tables",
+  "studies": 18
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Input and Data Modality",
+  "attribute": "Text and records",
+  "value": "EHR notes",
+  "studies": 13
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Input and Data Modality",
+  "attribute": "Text and records",
+  "value": "Medication",
+  "studies": 11
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Input and Data Modality",
+  "attribute": "Visual",
+  "value": "Medical imaging",
+  "studies": 27
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Input and Data Modality",
+  "attribute": "Visual",
+  "value": "Video",
+  "studies": 3
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Input and Data Modality",
+  "attribute": "Visual",
+  "value": "Digital pathology",
+  "studies": 2
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Input and Data Modality",
+  "attribute": "Signals and sound",
+  "value": "Audio",
+  "studies": 13
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Input and Data Modality",
+  "attribute": "Signals and sound",
+  "value": "Speech",
+  "studies": 12
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Input and Data Modality",
+  "attribute": "Signals and sound",
+  "value": "Vital signs",
+  "studies": 7
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Input and Data Modality",
+  "attribute": "Signals and sound",
+  "value": "Wearables",
+  "studies": 5
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Input and Data Modality",
+  "attribute": "Signals and sound",
+  "value": "Physiological signals",
+  "studies": 5
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Input and Data Modality",
+  "attribute": "Signals and sound",
+  "value": "Waveforms",
+  "studies": 2
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Input and Data Modality",
+  "attribute": "Signals and sound",
+  "value": "Medical devices",
+  "studies": 2
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Input and Data Modality",
+  "attribute": "Patient, web and gene",
+  "value": "Patient-reported",
+  "studies": 37
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Input and Data Modality",
+  "attribute": "Patient, web and gene",
+  "value": "Web",
+  "studies": 13
+ },
+ {
+  "branch": "Clinical Context and Data",
+  "dimension": "Input and Data Modality",
+  "attribute": "Patient, web and gene",
+  "value": "Genomic",
+  "studies": 5
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Model Foundation",
+  "attribute": "Model family",
+  "value": "GPT",
+  "studies": 99
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Model Foundation",
+  "attribute": "Model family",
+  "value": "Llama",
+  "studies": 39
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Model Foundation",
+  "attribute": "Model family",
+  "value": "Qwen",
+  "studies": 35
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Model Foundation",
+  "attribute": "Model family",
+  "value": "Gemini or PaLM",
+  "studies": 25
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Model Foundation",
+  "attribute": "Model family",
+  "value": "Claude",
+  "studies": 22
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Model Foundation",
+  "attribute": "Model family",
+  "value": "DeepSeek",
+  "studies": 19
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Model Foundation",
+  "attribute": "Model family",
+  "value": "Gemma or MedGemma",
+  "studies": 16
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Model Foundation",
+  "attribute": "Model family",
+  "value": "Mistral",
+  "studies": 12
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Model Foundation",
+  "attribute": "Model family",
+  "value": "GPT-OSS",
+  "studies": 7
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Model Foundation",
+  "attribute": "Access",
+  "value": "Open and closed",
+  "studies": 60
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Model Foundation",
+  "attribute": "Access",
+  "value": "Closed",
+  "studies": 54
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Model Foundation",
+  "attribute": "Access",
+  "value": "Open",
+  "studies": 26
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Model Foundation",
+  "attribute": "Access",
+  "value": "Not stated",
+  "studies": 7
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Model Foundation",
+  "attribute": "Stated size",
+  "value": "Under 10B",
+  "studies": 36
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Model Foundation",
+  "attribute": "Stated size",
+  "value": "10B to 30B",
+  "studies": 16
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Model Foundation",
+  "attribute": "Stated size",
+  "value": "30B to 70B",
+  "studies": 8
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Model Foundation",
+  "attribute": "Stated size",
+  "value": "70B to 100B",
+  "studies": 25
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Model Foundation",
+  "attribute": "Stated size",
+  "value": "100B or more",
+  "studies": 10
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Agent Organization",
+  "attribute": "Architecture",
+  "value": "Multi-agent",
+  "studies": 90
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Agent Organization",
+  "attribute": "Architecture",
+  "value": "Single-agent",
+  "studies": 39
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Agent Organization",
+  "attribute": "Architecture",
+  "value": "Both compared",
+  "studies": 17
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Agent Organization",
+  "attribute": "Number of agents",
+  "value": "One",
+  "studies": 39
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Agent Organization",
+  "attribute": "Number of agents",
+  "value": "2 to 3",
+  "studies": 29
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Agent Organization",
+  "attribute": "Number of agents",
+  "value": "4 to 6",
+  "studies": 42
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Agent Organization",
+  "attribute": "Number of agents",
+  "value": "7 or more",
+  "studies": 16
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Agent Organization",
+  "attribute": "Way of cooperating",
+  "value": "Manager with workers",
+  "studies": 43
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Agent Organization",
+  "attribute": "Way of cooperating",
+  "value": "Role-based, other",
+  "studies": 25
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Agent Organization",
+  "attribute": "Way of cooperating",
+  "value": "Fixed pipeline",
+  "studies": 23
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Agent Organization",
+  "attribute": "Way of cooperating",
+  "value": "Debate or consensus",
+  "studies": 16
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Agentic Capabilities",
+  "attribute": "Ability",
+  "value": "External systems",
+  "studies": 119
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Agentic Capabilities",
+  "attribute": "Ability",
+  "value": "API use",
+  "studies": 118
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Agentic Capabilities",
+  "attribute": "Ability",
+  "value": "Memory",
+  "studies": 95
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Agentic Capabilities",
+  "attribute": "Ability",
+  "value": "Planning",
+  "studies": 100
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Agentic Capabilities",
+  "attribute": "Ability",
+  "value": "Reflection",
+  "studies": 83
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Agentic Capabilities",
+  "attribute": "How many of the five",
+  "value": "All five",
+  "studies": 43
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Agentic Capabilities",
+  "attribute": "How many of the five",
+  "value": "Four",
+  "studies": 37
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Agentic Capabilities",
+  "attribute": "How many of the five",
+  "value": "Three",
+  "studies": 34
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Agentic Capabilities",
+  "attribute": "How many of the five",
+  "value": "Two",
+  "studies": 23
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Agentic Capabilities",
+  "attribute": "How many of the five",
+  "value": "One",
+  "studies": 4
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Agentic Capabilities",
+  "attribute": "How many of the five",
+  "value": null,
+  "studies": 6
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Enabling Technologies",
+  "attribute": "Technology",
+  "value": "Retrieval",
+  "studies": 72
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Enabling Technologies",
+  "attribute": "Technology",
+  "value": "Chain of thought or ReAct",
+  "studies": 36
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Enabling Technologies",
+  "attribute": "Technology",
+  "value": "Tool or function calling",
+  "studies": 29
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Enabling Technologies",
+  "attribute": "Technology",
+  "value": "Agent framework",
+  "studies": 28
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Enabling Technologies",
+  "attribute": "Technology",
+  "value": "Fine-tuning or RL",
+  "studies": 18
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Enabling Technologies",
+  "attribute": "Technology",
+  "value": "Knowledge graph",
+  "studies": 17
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Enabling Technologies",
+  "attribute": "Technology",
+  "value": "Debate or consensus",
+  "studies": 9
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Enabling Technologies",
+  "attribute": "Technology",
+  "value": "MCP",
+  "studies": 7
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Autonomy and Action",
+  "attribute": "Action level",
+  "value": "Advisory only",
+  "studies": 95
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Autonomy and Action",
+  "attribute": "Action level",
+  "value": "Approval required",
+  "studies": 6
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Autonomy and Action",
+  "attribute": "Action level",
+  "value": "Bounded action",
+  "studies": 43
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Autonomy and Action",
+  "attribute": "Action level",
+  "value": "Autonomous action",
+  "studies": 2
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Autonomy and Action",
+  "attribute": "What it may touch",
+  "value": "System permissions",
+  "studies": 47
+ },
+ {
+  "branch": "Agentic System Design and Autonomy",
+  "dimension": "Autonomy and Action",
+  "attribute": "What it may touch",
+  "value": "Irreversible actions",
+  "studies": 6
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Evaluation Design",
+  "attribute": "Setting",
+  "value": "Real world",
+  "studies": 96
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Evaluation Design",
+  "attribute": "Setting",
+  "value": "Simulation",
+  "studies": 51
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Evaluation Design",
+  "attribute": "Setting",
+  "value": "Benchmark",
+  "studies": 43
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Evaluation Design",
+  "attribute": "Setting",
+  "value": "Conceptual",
+  "studies": 3
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Evaluation Design",
+  "attribute": "Timing of data",
+  "value": "Retrospective",
+  "studies": 108
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Evaluation Design",
+  "attribute": "Timing of data",
+  "value": "Prospective",
+  "studies": 17
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Evaluation Design",
+  "attribute": "Timing of data",
+  "value": "Both",
+  "studies": 2
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Evaluation Design",
+  "attribute": "Counted in",
+  "value": "Patients or records",
+  "studies": 54
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Evaluation Design",
+  "attribute": "Counted in",
+  "value": "Questions or tasks",
+  "studies": 36
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Evaluation Design",
+  "attribute": "Counted in",
+  "value": "People who used it",
+  "studies": 19
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Evaluation Design",
+  "attribute": "Counted in",
+  "value": "Simulated runs",
+  "studies": 7
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Evaluation Design",
+  "attribute": "Counted in",
+  "value": "Images or signals",
+  "studies": 3
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Evaluation Design",
+  "attribute": "Rigor signals",
+  "value": "Repeated runs or spread",
+  "studies": 77
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Evaluation Design",
+  "attribute": "Rigor signals",
+  "value": "Cost or latency",
+  "studies": 65
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Evaluation Design",
+  "attribute": "Rigor signals",
+  "value": "Significance test",
+  "studies": 54
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Evaluation Design",
+  "attribute": "Rigor signals",
+  "value": "Ablation",
+  "studies": 53
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Evaluation Design",
+  "attribute": "Rigor signals",
+  "value": "Confidence interval",
+  "studies": 37
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Evaluation Design",
+  "attribute": "Rigor signals",
+  "value": "Data leakage",
+  "studies": 18
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Human and Comparative Evidence",
+  "attribute": "Experts who judged",
+  "value": "One",
+  "studies": 4
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Human and Comparative Evidence",
+  "attribute": "Experts who judged",
+  "value": "2 to 3",
+  "studies": 18
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Human and Comparative Evidence",
+  "attribute": "Experts who judged",
+  "value": "4 to 5",
+  "studies": 8
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Human and Comparative Evidence",
+  "attribute": "Experts who judged",
+  "value": "6 to 10",
+  "studies": 10
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Human and Comparative Evidence",
+  "attribute": "Experts who judged",
+  "value": "11 or more",
+  "studies": 11
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Human and Comparative Evidence",
+  "attribute": "Experts who judged",
+  "value": "Number not clear",
+  "studies": 9
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Human and Comparative Evidence",
+  "attribute": "Compared with",
+  "value": "Non-agentic system",
+  "studies": 97
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Human and Comparative Evidence",
+  "attribute": "Compared with",
+  "value": "Other agents",
+  "studies": 62
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Human and Comparative Evidence",
+  "attribute": "Claimed result",
+  "value": "Agent better",
+  "studies": 83
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Human and Comparative Evidence",
+  "attribute": "Claimed result",
+  "value": "Mixed or equal",
+  "studies": 13
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Human and Comparative Evidence",
+  "attribute": "Claimed result",
+  "value": "Agent worse",
+  "studies": 1
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Human and Comparative Evidence",
+  "attribute": "Claimed result",
+  "value": "Not stated",
+  "studies": 0
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Failure Modes",
+  "attribute": "Reported failure",
+  "value": "Tool, retrieval or action error",
+  "studies": 40
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Failure Modes",
+  "attribute": "Reported failure",
+  "value": "Wrong or fabricated content",
+  "studies": 28
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Failure Modes",
+  "attribute": "Reported failure",
+  "value": "Coordination or propagation",
+  "studies": 18
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Failure Modes",
+  "attribute": "Reported failure",
+  "value": "Safety, security or privacy",
+  "studies": 17
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Failure Modes",
+  "attribute": "Reported failure",
+  "value": "Reasoning or diagnostic error",
+  "studies": 13
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Failure Modes",
+  "attribute": "Reported failure",
+  "value": "Latency or cost",
+  "studies": 12
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Failure Modes",
+  "attribute": "Reported failure",
+  "value": "Bias",
+  "studies": 11
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Safety Mechanisms",
+  "attribute": "Mechanism",
+  "value": "Path to a human",
+  "studies": 57
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Safety Mechanisms",
+  "attribute": "Mechanism",
+  "value": "Verifier or critic",
+  "studies": 42
+ },
+ {
+  "branch": "Evaluation, Failure and Safety",
+  "dimension": "Safety Mechanisms",
+  "attribute": "Mechanism",
+  "value": "Audit trail",
+  "studies": 15
+ },
+ {
+  "branch": "Clinical Translation and Governance",
+  "dimension": "Clinical Readiness",
+  "attribute": "Stage reached",
+  "value": "Concept",
+  "studies": 6
+ },
+ {
+  "branch": "Clinical Translation and Governance",
+  "dimension": "Clinical Readiness",
+  "attribute": "Stage reached",
+  "value": "Prototype",
+  "studies": 54
+ },
+ {
+  "branch": "Clinical Translation and Governance",
+  "dimension": "Clinical Readiness",
+  "attribute": "Stage reached",
+  "value": "Benchmark",
+  "studies": 34
+ },
+ {
+  "branch": "Clinical Translation and Governance",
+  "dimension": "Clinical Readiness",
+  "attribute": "Stage reached",
+  "value": "Simulation",
+  "studies": 14
+ },
+ {
+  "branch": "Clinical Translation and Governance",
+  "dimension": "Clinical Readiness",
+  "attribute": "Stage reached",
+  "value": "Retrospective clinical",
+  "studies": 25
+ },
+ {
+  "branch": "Clinical Translation and Governance",
+  "dimension": "Clinical Readiness",
+  "attribute": "Stage reached",
+  "value": "Pilot",
+  "studies": 14
+ },
+ {
+  "branch": "Clinical Translation and Governance",
+  "dimension": "Healthcare Integration",
+  "attribute": "Link to clinical systems",
+  "value": "External connectivity",
+  "studies": 119
+ },
+ {
+  "branch": "Clinical Translation and Governance",
+  "dimension": "Healthcare Integration",
+  "attribute": "Link to clinical systems",
+  "value": "FHIR or HL7 mentioned",
+  "studies": 15
+ },
+ {
+  "branch": "Clinical Translation and Governance",
+  "dimension": "Governance and Regulation",
+  "attribute": "Privacy law",
+  "value": "HIPAA",
+  "studies": 16
+ },
+ {
+  "branch": "Clinical Translation and Governance",
+  "dimension": "Governance and Regulation",
+  "attribute": "Privacy law",
+  "value": "GDPR",
+  "studies": 9
+ },
+ {
+  "branch": "Clinical Translation and Governance",
+  "dimension": "Governance and Regulation",
+  "attribute": "Privacy law",
+  "value": "National privacy law",
+  "studies": 6
+ },
+ {
+  "branch": "Clinical Translation and Governance",
+  "dimension": "Governance and Regulation",
+  "attribute": "AI governance",
+  "value": "EU AI Act",
+  "studies": 7
+ },
+ {
+  "branch": "Clinical Translation and Governance",
+  "dimension": "Governance and Regulation",
+  "attribute": "AI governance",
+  "value": "WHO",
+  "studies": 3
+ },
+ {
+  "branch": "Clinical Translation and Governance",
+  "dimension": "Governance and Regulation",
+  "attribute": "AI governance",
+  "value": "ISO/IEC",
+  "studies": 2
+ },
+ {
+  "branch": "Clinical Translation and Governance",
+  "dimension": "Governance and Regulation",
+  "attribute": "AI governance",
+  "value": "Other AI ethics",
+  "studies": 2
+ },
+ {
+  "branch": "Clinical Translation and Governance",
+  "dimension": "Governance and Regulation",
+  "attribute": "AI governance",
+  "value": "NIST AI RMF",
+  "studies": 1
+ },
+ {
+  "branch": "Clinical Translation and Governance",
+  "dimension": "Governance and Regulation",
+  "attribute": "Device regulation",
+  "value": "FDA",
+  "studies": 4
+ },
+ {
+  "branch": "Clinical Translation and Governance",
+  "dimension": "Governance and Regulation",
+  "attribute": "Device regulation",
+  "value": "Other regulators",
+  "studies": 2
+ },
+ {
+  "branch": "Clinical Translation and Governance",
+  "dimension": "Governance and Regulation",
+  "attribute": "Research ethics",
+  "value": "Ethics committee",
+  "studies": 16
+ },
+ {
+  "branch": "Clinical Translation and Governance",
+  "dimension": "Governance and Regulation",
+  "attribute": "Research ethics",
+  "value": "Declaration of Helsinki",
+  "studies": 5
+ },
+ {
+  "branch": "Clinical Translation and Governance",
+  "dimension": "Governance and Regulation",
+  "attribute": "Research ethics",
+  "value": "Reporting guidelines",
+  "studies": 3
+ },
+ {
+  "branch": "Clinical Translation and Governance",
+  "dimension": "Reproducibility",
+  "attribute": "Shared",
+  "value": "Dataset",
+  "studies": 104
+ },
+ {
+  "branch": "Clinical Translation and Governance",
+  "dimension": "Reproducibility",
+  "attribute": "Shared",
+  "value": "Prompts",
+  "studies": 103
+ },
+ {
+  "branch": "Clinical Translation and Governance",
+  "dimension": "Reproducibility",
+  "attribute": "Shared",
+  "value": "Code",
+  "studies": 68
+ },
+ {
+  "branch": "Clinical Translation and Governance",
+  "dimension": "Reproducibility",
+  "attribute": "Shared",
+  "value": "Code and prompts",
+  "studies": 59
+ },
+ {
+  "branch": "Maintenance After Deployment",
+  "dimension": "Monitoring and Response",
+  "attribute": "Performance or drift",
+  "value": "Built, measured or specified",
+  "studies": 3
+ },
+ {
+  "branch": "Maintenance After Deployment",
+  "dimension": "Monitoring and Response",
+  "attribute": "Performance or drift",
+  "value": "Only named",
+  "studies": 9
+ },
+ {
+  "branch": "Maintenance After Deployment",
+  "dimension": "Monitoring and Response",
+  "attribute": "Incident handling",
+  "value": "Built, measured or specified",
+  "studies": 0
+ },
+ {
+  "branch": "Maintenance After Deployment",
+  "dimension": "Monitoring and Response",
+  "attribute": "Incident handling",
+  "value": "Only named",
+  "studies": 1
+ },
+ {
+  "branch": "Maintenance After Deployment",
+  "dimension": "Updating",
+  "attribute": "Knowledge or guidelines",
+  "value": "Built, measured or specified",
+  "studies": 2
+ },
+ {
+  "branch": "Maintenance After Deployment",
+  "dimension": "Updating",
+  "attribute": "Knowledge or guidelines",
+  "value": "Only named",
+  "studies": 7
+ },
+ {
+  "branch": "Maintenance After Deployment",
+  "dimension": "Updating",
+  "attribute": "Model or software",
+  "value": "Built, measured or specified",
+  "studies": 1
+ },
+ {
+  "branch": "Maintenance After Deployment",
+  "dimension": "Updating",
+  "attribute": "Model or software",
+  "value": "Only named",
+  "studies": 10
+ },
+ {
+  "branch": "Maintenance After Deployment",
+  "dimension": "Change Control",
+  "attribute": "Versions and changes",
+  "value": "Built, measured or specified",
+  "studies": 1
+ },
+ {
+  "branch": "Maintenance After Deployment",
+  "dimension": "Change Control",
+  "attribute": "Versions and changes",
+  "value": "Only named",
+  "studies": 5
+ },
+ {
+  "branch": "Maintenance After Deployment",
+  "dimension": "Change Control",
+  "attribute": "Retirement",
+  "value": "Built, measured or specified",
+  "studies": 0
+ },
+ {
+  "branch": "Maintenance After Deployment",
+  "dimension": "Change Control",
+  "attribute": "Retirement",
+  "value": "Only named",
+  "studies": 1
+ },
+ {
+  "branch": "Maintenance After Deployment",
+  "dimension": "Attention Given",
+  "attribute": "Depth",
+  "value": "No passage found",
+  "studies": 118
+ },
+ {
+  "branch": "Maintenance After Deployment",
+  "dimension": "Attention Given",
+  "attribute": "Depth",
+  "value": "Need named only",
+  "studies": 23
+ },
+ {
+  "branch": "Maintenance After Deployment",
+  "dimension": "Attention Given",
+  "attribute": "Depth",
+  "value": "Part built or measured",
+  "studies": 6
+ }
+]

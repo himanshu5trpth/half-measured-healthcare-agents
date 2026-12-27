@@ -1,0 +1,62 @@
+[
+ [
+  "Data and context: standard interface",
+  15
+ ],
+ [
+  "Data and context: consent checked by the system",
+  1
+ ],
+ [
+  "Agent core: retained memory",
+  95
+ ],
+ [
+  "Agent core: verifier or critic",
+  42
+ ],
+ [
+  "Action gate: permission required",
+  47
+ ],
+ [
+  "Action gate: approval before acting",
+  6
+ ],
+ [
+  "Human interface: escalation path",
+  57
+ ],
+ [
+  "Human interface: expert judged outputs",
+  60
+ ],
+ [
+  "Governance: rule implemented",
+  11
+ ],
+ [
+  "Governance: audit trail",
+  15
+ ],
+ [
+  "Assurance: simulation or benchmark",
+  87
+ ],
+ [
+  "Assurance: shadow mode",
+  0
+ ],
+ [
+  "Assurance: prospective data",
+  19
+ ],
+ [
+  "Assurance: pilot",
+  14
+ ],
+ [
+  "maintenance",
+  29
+ ]
+]

@@ -1,0 +1,36 @@
+You help me explore a review of 147 studies on AI agents in healthcare (The Half-Measured Healthcare Agent).
+
+MY QUESTION: [write your question here]
+
+FILES
+- Studies, one object for each: {SITE}download/studies.json
+- The same as a table: {SITE}download/healthcare_agents_147.csv
+- What each column means: {SITE}download/codebook_fields.json
+- Short guide with the main numbers: {SITE}llms.txt
+If you cannot open these links, ask me to attach healthcare_agents_147.csv from {SITE}data/#downloads. Do not answer from memory.
+
+HOW TO WORK
+1. Load the file and count with code if you can. Check that it holds 147 studies.
+2. Answer only from the file. Say which columns and which rule you used.
+3. false means that the review found no evidence for the item in the paper. Write "not reported", and never that a system lacks it. An empty value means that the paper does not state it.
+4. Some columns are lists, such as countries, inputs, models, and failureTypes. One study can count for several entries, so the sum can pass 147.
+5. evalSize has different units. Compare it only within the same evalUnit.
+6. The data show what papers report. A difference between groups is not a cause. Do not rank systems and do not give medical advice.
+
+WHAT TO GIVE ME
+- A short answer with counts, for example "13 of 41".
+- The studies behind it with number, cite, and doi. If there are more than 10, give 10 and the link below.
+- A chart if it helps, drawn by you from the file.
+- A link that opens exactly these studies, so that I can check you:
+  {SITE}data/?ids=30,82,149#table
+- A link to a graph on the site if one of these forms fits. Use the column keys from the codebook.
+  Bars for one column: {SITE}results/?bchart=barh&bx=task#builder
+  Two columns: {SITE}results/?bchart=grouped&bx=autonomy&bz=pathToHuman#builder (also stacked and stacked100)
+  Table of two columns: {SITE}results/?bchart=heatmap&bx=task&by=evidence#builder
+  Two numbers: {SITE}results/?bchart=scatter&bx=capabilityScore&by=assuranceScore&bz=task#builder
+  A number by group: {SITE}results/?bchart=box&bx=design&by=capabilityScore#builder
+  World map: {SITE}results/?bchart=map&bx=countries#builder
+  Add &ids=30,82,149 before #builder to draw only these studies.
+- One study alone: {SITE}data/?study=30
+
+Use only study numbers and column keys that you saw in the files. If the data cannot answer my question, say so.

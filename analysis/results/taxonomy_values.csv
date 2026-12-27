@@ -1,0 +1,175 @@
+branch,dimension,attribute,value,studies
+Clinical Context and Data,Clinical Application,Healthcare task,Diagnosis,41
+Clinical Context and Data,Clinical Application,Healthcare task,Patient engagement,22
+Clinical Context and Data,Clinical Application,Healthcare task,Medical QA,16
+Clinical Context and Data,Clinical Application,Healthcare task,Workflow,16
+Clinical Context and Data,Clinical Application,Healthcare task,Risk prediction,15
+Clinical Context and Data,Clinical Application,Healthcare task,Documentation,14
+Clinical Context and Data,Clinical Application,Healthcare task,Treatment,13
+Clinical Context and Data,Clinical Application,Healthcare task,Research,10
+Clinical Context and Data,Clinical Application,Clinical domain,General medicine,47
+Clinical Context and Data,Clinical Application,Clinical domain,Informatics and administration,15
+Clinical Context and Data,Clinical Application,Clinical domain,Mental and behavioral health,14
+Clinical Context and Data,Clinical Application,Clinical domain,Oncology,12
+Clinical Context and Data,Clinical Application,Clinical domain,Neurology and dementia,12
+Clinical Context and Data,Clinical Application,Clinical domain,Chronic and preventive care,11
+Clinical Context and Data,Clinical Application,Clinical domain,Other specialties,10
+Clinical Context and Data,Clinical Application,Clinical domain,Critical and emergency care,10
+Clinical Context and Data,Clinical Application,Clinical domain,Imaging and radiology,9
+Clinical Context and Data,Clinical Application,Clinical domain,Rare diseases and genetics,7
+Clinical Context and Data,Clinical Application,Kind of use,Clinical,113
+Clinical Context and Data,Clinical Application,Kind of use,Administrative,18
+Clinical Context and Data,Clinical Application,Kind of use,Both,14
+Clinical Context and Data,Input and Data Modality,Text and records,Clinical text,123
+Clinical Context and Data,Input and Data Modality,Text and records,Structured EHR,45
+Clinical Context and Data,Input and Data Modality,Text and records,Laboratory,21
+Clinical Context and Data,Input and Data Modality,Text and records,Tables,18
+Clinical Context and Data,Input and Data Modality,Text and records,EHR notes,13
+Clinical Context and Data,Input and Data Modality,Text and records,Medication,11
+Clinical Context and Data,Input and Data Modality,Visual,Medical imaging,27
+Clinical Context and Data,Input and Data Modality,Visual,Video,3
+Clinical Context and Data,Input and Data Modality,Visual,Digital pathology,2
+Clinical Context and Data,Input and Data Modality,Signals and sound,Audio,13
+Clinical Context and Data,Input and Data Modality,Signals and sound,Speech,12
+Clinical Context and Data,Input and Data Modality,Signals and sound,Vital signs,7
+Clinical Context and Data,Input and Data Modality,Signals and sound,Wearables,5
+Clinical Context and Data,Input and Data Modality,Signals and sound,Physiological signals,5
+Clinical Context and Data,Input and Data Modality,Signals and sound,Waveforms,2
+Clinical Context and Data,Input and Data Modality,Signals and sound,Medical devices,2
+Clinical Context and Data,Input and Data Modality,"Patient, web and gene",Patient-reported,37
+Clinical Context and Data,Input and Data Modality,"Patient, web and gene",Web,13
+Clinical Context and Data,Input and Data Modality,"Patient, web and gene",Genomic,5
+Agentic System Design and Autonomy,Model Foundation,Model family,GPT,99
+Agentic System Design and Autonomy,Model Foundation,Model family,Llama,39
+Agentic System Design and Autonomy,Model Foundation,Model family,Qwen,35
+Agentic System Design and Autonomy,Model Foundation,Model family,Gemini or PaLM,25
+Agentic System Design and Autonomy,Model Foundation,Model family,Claude,22
+Agentic System Design and Autonomy,Model Foundation,Model family,DeepSeek,19
+Agentic System Design and Autonomy,Model Foundation,Model family,Gemma or MedGemma,16
+Agentic System Design and Autonomy,Model Foundation,Model family,Mistral,12
+Agentic System Design and Autonomy,Model Foundation,Model family,GPT-OSS,7
+Agentic System Design and Autonomy,Model Foundation,Access,Open and closed,60
+Agentic System Design and Autonomy,Model Foundation,Access,Closed,54
+Agentic System Design and Autonomy,Model Foundation,Access,Open,26
+Agentic System Design and Autonomy,Model Foundation,Access,Not stated,7
+Agentic System Design and Autonomy,Model Foundation,Stated size,Under 10B,36
+Agentic System Design and Autonomy,Model Foundation,Stated size,10B to 30B,16
+Agentic System Design and Autonomy,Model Foundation,Stated size,30B to 70B,8
+Agentic System Design and Autonomy,Model Foundation,Stated size,70B to 100B,25
+Agentic System Design and Autonomy,Model Foundation,Stated size,100B or more,10
+Agentic System Design and Autonomy,Agent Organization,Architecture,Multi-agent,90
+Agentic System Design and Autonomy,Agent Organization,Architecture,Single-agent,39
+Agentic System Design and Autonomy,Agent Organization,Architecture,Both compared,17
+Agentic System Design and Autonomy,Agent Organization,Number of agents,One,39
+Agentic System Design and Autonomy,Agent Organization,Number of agents,2 to 3,29
+Agentic System Design and Autonomy,Agent Organization,Number of agents,4 to 6,42
+Agentic System Design and Autonomy,Agent Organization,Number of agents,7 or more,16
+Agentic System Design and Autonomy,Agent Organization,Way of cooperating,Manager with workers,43
+Agentic System Design and Autonomy,Agent Organization,Way of cooperating,"Role-based, other",25
+Agentic System Design and Autonomy,Agent Organization,Way of cooperating,Fixed pipeline,23
+Agentic System Design and Autonomy,Agent Organization,Way of cooperating,Debate or consensus,16
+Agentic System Design and Autonomy,Agentic Capabilities,Ability,External systems,119
+Agentic System Design and Autonomy,Agentic Capabilities,Ability,API use,118
+Agentic System Design and Autonomy,Agentic Capabilities,Ability,Memory,95
+Agentic System Design and Autonomy,Agentic Capabilities,Ability,Planning,100
+Agentic System Design and Autonomy,Agentic Capabilities,Ability,Reflection,83
+Agentic System Design and Autonomy,Agentic Capabilities,How many of the five,All five,43
+Agentic System Design and Autonomy,Agentic Capabilities,How many of the five,Four,37
+Agentic System Design and Autonomy,Agentic Capabilities,How many of the five,Three,34
+Agentic System Design and Autonomy,Agentic Capabilities,How many of the five,Two,23
+Agentic System Design and Autonomy,Agentic Capabilities,How many of the five,One,4
+Agentic System Design and Autonomy,Agentic Capabilities,How many of the five,None,6
+Agentic System Design and Autonomy,Enabling Technologies,Technology,Retrieval,72
+Agentic System Design and Autonomy,Enabling Technologies,Technology,Chain of thought or ReAct,36
+Agentic System Design and Autonomy,Enabling Technologies,Technology,Tool or function calling,29
+Agentic System Design and Autonomy,Enabling Technologies,Technology,Agent framework,28
+Agentic System Design and Autonomy,Enabling Technologies,Technology,Fine-tuning or RL,18
+Agentic System Design and Autonomy,Enabling Technologies,Technology,Knowledge graph,17
+Agentic System Design and Autonomy,Enabling Technologies,Technology,Debate or consensus,9
+Agentic System Design and Autonomy,Enabling Technologies,Technology,MCP,7
+Agentic System Design and Autonomy,Autonomy and Action,Action level,Advisory only,95
+Agentic System Design and Autonomy,Autonomy and Action,Action level,Approval required,6
+Agentic System Design and Autonomy,Autonomy and Action,Action level,Bounded action,43
+Agentic System Design and Autonomy,Autonomy and Action,Action level,Autonomous action,2
+Agentic System Design and Autonomy,Autonomy and Action,What it may touch,System permissions,47
+Agentic System Design and Autonomy,Autonomy and Action,What it may touch,Irreversible actions,6
+"Evaluation, Failure and Safety",Evaluation Design,Setting,Real world,96
+"Evaluation, Failure and Safety",Evaluation Design,Setting,Simulation,51
+"Evaluation, Failure and Safety",Evaluation Design,Setting,Benchmark,43
+"Evaluation, Failure and Safety",Evaluation Design,Setting,Conceptual,3
+"Evaluation, Failure and Safety",Evaluation Design,Timing of data,Retrospective,108
+"Evaluation, Failure and Safety",Evaluation Design,Timing of data,Prospective,17
+"Evaluation, Failure and Safety",Evaluation Design,Timing of data,Both,2
+"Evaluation, Failure and Safety",Evaluation Design,Counted in,Patients or records,54
+"Evaluation, Failure and Safety",Evaluation Design,Counted in,Questions or tasks,36
+"Evaluation, Failure and Safety",Evaluation Design,Counted in,People who used it,19
+"Evaluation, Failure and Safety",Evaluation Design,Counted in,Simulated runs,7
+"Evaluation, Failure and Safety",Evaluation Design,Counted in,Images or signals,3
+"Evaluation, Failure and Safety",Evaluation Design,Rigor signals,Repeated runs or spread,77
+"Evaluation, Failure and Safety",Evaluation Design,Rigor signals,Cost or latency,65
+"Evaluation, Failure and Safety",Evaluation Design,Rigor signals,Significance test,54
+"Evaluation, Failure and Safety",Evaluation Design,Rigor signals,Ablation,53
+"Evaluation, Failure and Safety",Evaluation Design,Rigor signals,Confidence interval,37
+"Evaluation, Failure and Safety",Evaluation Design,Rigor signals,Data leakage,18
+"Evaluation, Failure and Safety",Human and Comparative Evidence,Experts who judged,One,4
+"Evaluation, Failure and Safety",Human and Comparative Evidence,Experts who judged,2 to 3,18
+"Evaluation, Failure and Safety",Human and Comparative Evidence,Experts who judged,4 to 5,8
+"Evaluation, Failure and Safety",Human and Comparative Evidence,Experts who judged,6 to 10,10
+"Evaluation, Failure and Safety",Human and Comparative Evidence,Experts who judged,11 or more,11
+"Evaluation, Failure and Safety",Human and Comparative Evidence,Experts who judged,Number not clear,9
+"Evaluation, Failure and Safety",Human and Comparative Evidence,Compared with,Non-agentic system,97
+"Evaluation, Failure and Safety",Human and Comparative Evidence,Compared with,Other agents,62
+"Evaluation, Failure and Safety",Human and Comparative Evidence,Claimed result,Agent better,83
+"Evaluation, Failure and Safety",Human and Comparative Evidence,Claimed result,Mixed or equal,13
+"Evaluation, Failure and Safety",Human and Comparative Evidence,Claimed result,Agent worse,1
+"Evaluation, Failure and Safety",Human and Comparative Evidence,Claimed result,Not stated,0
+"Evaluation, Failure and Safety",Failure Modes,Reported failure,"Tool, retrieval or action error",40
+"Evaluation, Failure and Safety",Failure Modes,Reported failure,Wrong or fabricated content,28
+"Evaluation, Failure and Safety",Failure Modes,Reported failure,Coordination or propagation,18
+"Evaluation, Failure and Safety",Failure Modes,Reported failure,"Safety, security or privacy",17
+"Evaluation, Failure and Safety",Failure Modes,Reported failure,Reasoning or diagnostic error,13
+"Evaluation, Failure and Safety",Failure Modes,Reported failure,Latency or cost,12
+"Evaluation, Failure and Safety",Failure Modes,Reported failure,Bias,11
+"Evaluation, Failure and Safety",Safety Mechanisms,Mechanism,Path to a human,57
+"Evaluation, Failure and Safety",Safety Mechanisms,Mechanism,Verifier or critic,42
+"Evaluation, Failure and Safety",Safety Mechanisms,Mechanism,Audit trail,15
+Clinical Translation and Governance,Clinical Readiness,Stage reached,Concept,6
+Clinical Translation and Governance,Clinical Readiness,Stage reached,Prototype,54
+Clinical Translation and Governance,Clinical Readiness,Stage reached,Benchmark,34
+Clinical Translation and Governance,Clinical Readiness,Stage reached,Simulation,14
+Clinical Translation and Governance,Clinical Readiness,Stage reached,Retrospective clinical,25
+Clinical Translation and Governance,Clinical Readiness,Stage reached,Pilot,14
+Clinical Translation and Governance,Healthcare Integration,Link to clinical systems,External connectivity,119
+Clinical Translation and Governance,Healthcare Integration,Link to clinical systems,FHIR or HL7 mentioned,15
+Clinical Translation and Governance,Governance and Regulation,Privacy law,HIPAA,16
+Clinical Translation and Governance,Governance and Regulation,Privacy law,GDPR,9
+Clinical Translation and Governance,Governance and Regulation,Privacy law,National privacy law,6
+Clinical Translation and Governance,Governance and Regulation,AI governance,EU AI Act,7
+Clinical Translation and Governance,Governance and Regulation,AI governance,WHO,3
+Clinical Translation and Governance,Governance and Regulation,AI governance,ISO/IEC,2
+Clinical Translation and Governance,Governance and Regulation,AI governance,Other AI ethics,2
+Clinical Translation and Governance,Governance and Regulation,AI governance,NIST AI RMF,1
+Clinical Translation and Governance,Governance and Regulation,Device regulation,FDA,4
+Clinical Translation and Governance,Governance and Regulation,Device regulation,Other regulators,2
+Clinical Translation and Governance,Governance and Regulation,Research ethics,Ethics committee,16
+Clinical Translation and Governance,Governance and Regulation,Research ethics,Declaration of Helsinki,5
+Clinical Translation and Governance,Governance and Regulation,Research ethics,Reporting guidelines,3
+Clinical Translation and Governance,Reproducibility,Shared,Dataset,104
+Clinical Translation and Governance,Reproducibility,Shared,Prompts,103
+Clinical Translation and Governance,Reproducibility,Shared,Code,68
+Clinical Translation and Governance,Reproducibility,Shared,Code and prompts,59
+Maintenance After Deployment,Monitoring and Response,Performance or drift,"Built, measured or specified",3
+Maintenance After Deployment,Monitoring and Response,Performance or drift,Only named,9
+Maintenance After Deployment,Monitoring and Response,Incident handling,"Built, measured or specified",0
+Maintenance After Deployment,Monitoring and Response,Incident handling,Only named,1
+Maintenance After Deployment,Updating,Knowledge or guidelines,"Built, measured or specified",2
+Maintenance After Deployment,Updating,Knowledge or guidelines,Only named,7
+Maintenance After Deployment,Updating,Model or software,"Built, measured or specified",1
+Maintenance After Deployment,Updating,Model or software,Only named,10
+Maintenance After Deployment,Change Control,Versions and changes,"Built, measured or specified",1
+Maintenance After Deployment,Change Control,Versions and changes,Only named,5
+Maintenance After Deployment,Change Control,Retirement,"Built, measured or specified",0
+Maintenance After Deployment,Change Control,Retirement,Only named,1
+Maintenance After Deployment,Attention Given,Depth,No passage found,118
+Maintenance After Deployment,Attention Given,Depth,Need named only,23
+Maintenance After Deployment,Attention Given,Depth,Part built or measured,6

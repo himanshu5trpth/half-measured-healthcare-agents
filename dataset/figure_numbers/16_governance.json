@@ -1,0 +1,184 @@
+{
+ "byYear": [
+  [
+   2024,
+   {
+    "k": 1,
+    "n": 19,
+    "share": 0.0526,
+    "lo": 0.0094,
+    "hi": 0.2464
+   }
+  ],
+  [
+   2025,
+   {
+    "k": 6,
+    "n": 48,
+    "share": 0.125,
+    "lo": 0.0586,
+    "hi": 0.247
+   }
+  ],
+  [
+   2026,
+   {
+    "k": 18,
+    "n": 80,
+    "share": 0.225,
+    "lo": 0.1473,
+    "hi": 0.3279
+   }
+  ]
+ ],
+ "byRisk": [
+  [
+   "Acts",
+   "No, only advises",
+   {
+    "k": 10,
+    "n": 95,
+    "share": 0.1053,
+    "lo": 0.0582,
+    "hi": 0.183
+   }
+  ],
+  [
+   "Acts",
+   "Yes",
+   {
+    "k": 13,
+    "n": 45,
+    "share": 0.2889,
+    "lo": 0.1773,
+    "hi": 0.4337
+   }
+  ],
+  [
+   "Needs permissions",
+   "No",
+   {
+    "k": 10,
+    "n": 99,
+    "share": 0.101,
+    "lo": 0.0558,
+    "hi": 0.176
+   }
+  ],
+  [
+   "Needs permissions",
+   "Yes",
+   {
+    "k": 14,
+    "n": 47,
+    "share": 0.2979,
+    "lo": 0.1865,
+    "hi": 0.4398
+   }
+  ],
+  [
+   "Step that cannot be undone",
+   "No",
+   {
+    "k": 21,
+    "n": 140,
+    "share": 0.15,
+    "lo": 0.1003,
+    "hi": 0.2184
+   }
+  ],
+  [
+   "Step that cannot be undone",
+   "Yes",
+   {
+    "k": 3,
+    "n": 6,
+    "share": 0.5,
+    "lo": 0.1876,
+    "hi": 0.8124
+   }
+  ],
+  [
+   "Real-world data",
+   "No",
+   {
+    "k": 9,
+    "n": 51,
+    "share": 0.1765,
+    "lo": 0.0957,
+    "hi": 0.3025
+   }
+  ],
+  [
+   "Real-world data",
+   "Yes",
+   {
+    "k": 16,
+    "n": 96,
+    "share": 0.1667,
+    "lo": 0.1053,
+    "hi": 0.2537
+   }
+  ]
+ ],
+ "perStudy": [
+  [
+   "0",
+   122
+  ],
+  [
+   "1",
+   13
+  ],
+  [
+   "2",
+   6
+  ],
+  [
+   "3 or more",
+   6
+  ]
+ ],
+ "rules": [
+  [
+   "HIPAA",
+   16
+  ],
+  [
+   "GDPR",
+   9
+  ],
+  [
+   "EU AI Act",
+   7
+  ],
+  [
+   "National privacy law",
+   6
+  ],
+  [
+   "FDA",
+   4
+  ],
+  [
+   "WHO",
+   3
+  ],
+  [
+   "Other AI ethics guidance",
+   2
+  ],
+  [
+   "Other device regulators",
+   2
+  ],
+  [
+   "ISO/IEC",
+   2
+  ],
+  [
+   "NIST AI RMF",
+   1
+  ]
+ ]
+}

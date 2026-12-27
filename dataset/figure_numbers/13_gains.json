@@ -1,0 +1,94 @@
+{
+ "sunburst": [
+  [
+   "Agent better",
+   "No real-world data",
+   "Neither",
+   11
+  ],
+  [
+   "Agent better",
+   "No real-world data",
+   "One of the two",
+   10
+  ],
+  [
+   "Agent better",
+   "No real-world data",
+   "Expert review and uncertainty",
+   6
+  ],
+  [
+   "Agent better",
+   "Real-world data",
+   "Neither",
+   6
+  ],
+  [
+   "Agent better",
+   "Real-world data",
+   "One of the two",
+   32
+  ],
+  [
+   "Agent better",
+   "Real-world data",
+   "Expert review and uncertainty",
+   18
+  ],
+  [
+   "Agent worse",
+   "Real-world data",
+   "One of the two",
+   1
+  ],
+  [
+   "Mixed or small",
+   "No real-world data",
+   "Neither",
+   1
+  ],
+  [
+   "Mixed or small",
+   "No real-world data",
+   "One of the two",
+   2
+  ],
+  [
+   "Mixed or small",
+   "No real-world data",
+   "Expert review and uncertainty",
+   1
+  ],
+  [
+   "Mixed or small",
+   "Real-world data",
+   "One of the two",
+   5
+  ],
+  [
+   "Mixed or small",
+   "Real-world data",
+   "Expert review and uncertainty",
+   4
+  ]
+ ],
+ "funnel": [
+  [
+   "Agent reported as better",
+   83
+  ],
+  [
+   "and real-world data",
+   56
+  ],
+  [
+   "and a measure of uncertainty",
+   42
+  ],
+  [
+   "and expert review",
+   18
+  ]
+ ]
+}

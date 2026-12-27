@@ -1,0 +1,161 @@
+{
+ "stage": [
+  [
+   "Concept / Framework",
+   6
+  ],
+  [
+   "Prototype",
+   54
+  ],
+  [
+   "Benchmark Evaluation",
+   34
+  ],
+  [
+   "Simulation",
+   14
+  ],
+  [
+   "Retrospective Clinical Evaluation",
+   25
+  ],
+  [
+   "Pilot Study",
+   14
+  ]
+ ],
+ "openness": [
+  [
+   "Code",
+   {
+    "k": 68,
+    "n": 147,
+    "share": 0.4626,
+    "lo": 0.384,
+    "hi": 0.5431
+   }
+  ],
+  [
+   "Prompts",
+   {
+    "k": 103,
+    "n": 147,
+    "share": 0.7007,
+    "lo": 0.6223,
+    "hi": 0.7688
+   }
+  ],
+  [
+   "Both",
+   {
+    "k": 59,
+    "n": 147,
+    "share": 0.4014,
+    "lo": 0.3256,
+    "hi": 0.4821
+   }
+  ]
+ ],
+ "oversight": [
+  [
+   "Concept or prototype",
+   "Expert review",
+   {
+    "k": 23,
+    "n": 60,
+    "share": 0.3833,
+    "lo": 0.2709,
+    "hi": 0.5098
+   }
+  ],
+  [
+   "Concept or prototype",
+   "Path to a human",
+   {
+    "k": 24,
+    "n": 60,
+    "share": 0.4,
+    "lo": 0.2857,
+    "hi": 0.5263
+   }
+  ],
+  [
+   "Concept or prototype",
+   "Named rule",
+   {
+    "k": 14,
+    "n": 60,
+    "share": 0.2333,
+    "lo": 0.1444,
+    "hi": 0.3544
+   }
+  ],
+  [
+   "Offline evaluation",
+   "Expert review",
+   {
+    "k": 27,
+    "n": 73,
+    "share": 0.3699,
+    "lo": 0.2682,
+    "hi": 0.4845
+   }
+  ],
+  [
+   "Offline evaluation",
+   "Path to a human",
+   {
+    "k": 26,
+    "n": 73,
+    "share": 0.3562,
+    "lo": 0.256,
+    "hi": 0.4707
+   }
+  ],
+  [
+   "Offline evaluation",
+   "Named rule",
+   {
+    "k": 9,
+    "n": 73,
+    "share": 0.1233,
+    "lo": 0.0662,
+    "hi": 0.218
+   }
+  ],
+  [
+   "Pilot",
+   "Expert review",
+   {
+    "k": 10,
+    "n": 14,
+    "share": 0.7143,
+    "lo": 0.4535,
+    "hi": 0.8828
+   }
+  ],
+  [
+   "Pilot",
+   "Path to a human",
+   {
+    "k": 7,
+    "n": 14,
+    "share": 0.5,
+    "lo": 0.268,
+    "hi": 0.732
+   }
+  ],
+  [
+   "Pilot",
+   "Named rule",
+   {
+    "k": 2,
+    "n": 14,
+    "share": 0.1429,
+    "lo": 0.0401,
+    "hi": 0.3994
+   }
+  ]
+ ]
+}

@@ -1,0 +1,356 @@
+{
+ "inputs": [
+  [
+   "Clinical text",
+   128
+  ],
+  [
+   "Structured records",
+   62
+  ],
+  [
+   "Patient reports",
+   37
+  ],
+  [
+   "Images and video",
+   30
+  ],
+  [
+   "Sensor signals",
+   14
+  ],
+  [
+   "Audio",
+   14
+  ],
+  [
+   "Web pages",
+   13
+  ],
+  [
+   "Molecular data",
+   5
+  ]
+ ],
+ "byTask": [
+  [
+   "Diagnosis",
+   "Clinical text",
+   37,
+   0.9024
+  ],
+  [
+   "Diagnosis",
+   "Images and video",
+   15,
+   0.3659
+  ],
+  [
+   "Diagnosis",
+   "Structured records",
+   12,
+   0.2927
+  ],
+  [
+   "Diagnosis",
+   "Web pages",
+   3,
+   0.0732
+  ],
+  [
+   "Diagnosis",
+   "Patient reports",
+   6,
+   0.1463
+  ],
+  [
+   "Diagnosis",
+   "Molecular data",
+   4,
+   0.0976
+  ],
+  [
+   "Diagnosis",
+   "Sensor signals",
+   2,
+   0.0488
+  ],
+  [
+   "Diagnosis",
+   "Audio",
+   1,
+   0.0244
+  ],
+  [
+   "Treatment planning",
+   "Clinical text",
+   10,
+   0.7692
+  ],
+  [
+   "Treatment planning",
+   "Structured records",
+   7,
+   0.5385
+  ],
+  [
+   "Treatment planning",
+   "Molecular data",
+   1,
+   0.0769
+  ],
+  [
+   "Treatment planning",
+   "Images and video",
+   3,
+   0.2308
+  ],
+  [
+   "Treatment planning",
+   "Patient reports",
+   3,
+   0.2308
+  ],
+  [
+   "Treatment planning",
+   "Web pages",
+   1,
+   0.0769
+  ],
+  [
+   "Treatment planning",
+   "Audio",
+   1,
+   0.0769
+  ],
+  [
+   "Risk prediction",
+   "Sensor signals",
+   8,
+   0.5333
+  ],
+  [
+   "Risk prediction",
+   "Clinical text",
+   11,
+   0.7333
+  ],
+  [
+   "Risk prediction",
+   "Structured records",
+   10,
+   0.6667
+  ],
+  [
+   "Risk prediction",
+   "Web pages",
+   2,
+   0.1333
+  ],
+  [
+   "Risk prediction",
+   "Patient reports",
+   2,
+   0.1333
+  ],
+  [
+   "Risk prediction",
+   "Images and video",
+   1,
+   0.0667
+  ],
+  [
+   "Risk prediction",
+   "Audio",
+   2,
+   0.1333
+  ],
+  [
+   "Documentation",
+   "Clinical text",
+   13,
+   0.9286
+  ],
+  [
+   "Documentation",
+   "Images and video",
+   4,
+   0.2857
+  ],
+  [
+   "Documentation",
+   "Structured records",
+   9,
+   0.6429
+  ],
+  [
+   "Documentation",
+   "Audio",
+   2,
+   0.1429
+  ],
+  [
+   "Documentation",
+   "Web pages",
+   1,
+   0.0714
+  ],
+  [
+   "Documentation",
+   "Patient reports",
+   3,
+   0.2143
+  ],
+  [
+   "Question answering",
+   "Clinical text",
+   16,
+   1.0
+  ],
+  [
+   "Question answering",
+   "Structured records",
+   4,
+   0.25
+  ],
+  [
+   "Question answering",
+   "Sensor signals",
+   1,
+   0.0625
+  ],
+  [
+   "Question answering",
+   "Images and video",
+   1,
+   0.0625
+  ],
+  [
+   "Question answering",
+   "Patient reports",
+   2,
+   0.125
+  ],
+  [
+   "Question answering",
+   "Web pages",
+   1,
+   0.0625
+  ],
+  [
+   "Patient engagement",
+   "Clinical text",
+   21,
+   0.9545
+  ],
+  [
+   "Patient engagement",
+   "Structured records",
+   4,
+   0.1818
+  ],
+  [
+   "Patient engagement",
+   "Patient reports",
+   16,
+   0.7273
+  ],
+  [
+   "Patient engagement",
+   "Audio",
+   7,
+   0.3182
+  ],
+  [
+   "Patient engagement",
+   "Web pages",
+   1,
+   0.0455
+  ],
+  [
+   "Patient engagement",
+   "Images and video",
+   1,
+   0.0455
+  ],
+  [
+   "Patient engagement",
+   "Sensor signals",
+   2,
+   0.0909
+  ],
+  [
+   "Workflow",
+   "Clinical text",
+   14,
+   0.875
+  ],
+  [
+   "Workflow",
+   "Patient reports",
+   4,
+   0.25
+  ],
+  [
+   "Workflow",
+   "Web pages",
+   1,
+   0.0625
+  ],
+  [
+   "Workflow",
+   "Structured records",
+   10,
+   0.625
+  ],
+  [
+   "Workflow",
+   "Images and video",
+   3,
+   0.1875
+  ],
+  [
+   "Workflow",
+   "Audio",
+   1,
+   0.0625
+  ],
+  [
+   "Research",
+   "Structured records",
+   6,
+   0.6
+  ],
+  [
+   "Research",
+   "Images and video",
+   2,
+   0.2
+  ],
+  [
+   "Research",
+   "Clinical text",
+   6,
+   0.6
+  ],
+  [
+   "Research",
+   "Web pages",
+   3,
+   0.3
+  ],
+  [
+   "Research",
+   "Patient reports",
+   1,
+   0.1
+  ],
+  [
+   "Research",
+   "Sensor signals",
+   1,
+   0.1
+  ]
+ ]
+}

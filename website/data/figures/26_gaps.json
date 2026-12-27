@@ -1,0 +1,162 @@
+[
+ {
+  "gap": "Acts without escalation",
+  "studiesWithGap": {
+   "k": 24,
+   "n": 45,
+   "share": 0.5333,
+   "lo": 0.3908,
+   "hi": 0.6706
+  },
+  "noMatchInNotes": [
+   0.9167,
+   0.7415,
+   0.9768
+  ],
+  "noMatchInText": [
+   0.8333,
+   0.6415,
+   0.9332
+  ]
+ },
+ {
+  "gap": "Code or prompts not released",
+  "studiesWithGap": {
+   "k": 88,
+   "n": 147,
+   "share": 0.5986,
+   "lo": 0.5179,
+   "hi": 0.6744
+  },
+  "noMatchInNotes": [
+   0.9205,
+   0.8448,
+   0.9609
+  ],
+  "noMatchInText": [
+   0.7045,
+   0.6023,
+   0.7897
+  ]
+ },
+ {
+  "gap": "No agentic baseline",
+  "studiesWithGap": {
+   "k": 85,
+   "n": 147,
+   "share": 0.5782,
+   "lo": 0.4974,
+   "hi": 0.6551
+  },
+  "noMatchInNotes": [
+   0.8941,
+   0.8109,
+   0.9433
+  ],
+  "noMatchInText": [
+   0.4118,
+   0.3132,
+   0.518
+  ]
+ },
+ {
+  "gap": "No expert review",
+  "studiesWithGap": {
+   "k": 87,
+   "n": 147,
+   "share": 0.5918,
+   "lo": 0.511,
+   "hi": 0.668
+  },
+  "noMatchInNotes": [
+   0.6897,
+   0.5862,
+   0.7771
+  ],
+  "noMatchInText": [
+   0.4828,
+   0.3807,
+   0.5862
+  ]
+ },
+ {
+  "gap": "No non-agentic baseline",
+  "studiesWithGap": {
+   "k": 50,
+   "n": 147,
+   "share": 0.3401,
+   "lo": 0.2685,
+   "hi": 0.4199
+  },
+  "noMatchInNotes": [
+   0.84,
+   0.7149,
+   0.9166
+  ],
+  "noMatchInText": [
+   0.58,
+   0.4423,
+   0.7062
+  ]
+ },
+ {
+  "gap": "No prospective data",
+  "studiesWithGap": {
+   "k": 74,
+   "n": 91,
+   "share": 0.8132,
+   "lo": 0.721,
+   "hi": 0.88
+  },
+  "noMatchInNotes": [
+   0.5541,
+   0.4409,
+   0.6618
+  ],
+  "noMatchInText": [
+   0.4054,
+   0.3009,
+   0.5192
+  ]
+ },
+ {
+  "gap": "No real-world data",
+  "studiesWithGap": {
+   "k": 28,
+   "n": 105,
+   "share": 0.2667,
+   "lo": 0.1914,
+   "hi": 0.3584
+  },
+  "noMatchInNotes": [
+   0.3214,
+   0.1793,
+   0.5066
+  ],
+  "noMatchInText": [
+   0.25,
+   0.1268,
+   0.4336
+  ]
+ },
+ {
+  "gap": "No regulation or standard named",
+  "studiesWithGap": {
+   "k": 122,
+   "n": 147,
+   "share": 0.8299,
+   "lo": 0.761,
+   "hi": 0.8821
+  },
+  "noMatchInNotes": [
+   0.8607,
+   0.7881,
+   0.9111
+  ],
+  "noMatchInText": [
+   0.582,
+   0.4933,
+   0.6657
+  ]
+ }
+]

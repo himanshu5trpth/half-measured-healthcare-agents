@@ -1,0 +1,114 @@
+---
+import prompt from '../../content-in/ask_prompt.txt?raw';
+import { withBase } from '../../lib/base';
+
+const home = new URL(withBase(''), Astro.site).href;
+const text = prompt.trim().replaceAll('{SITE}', home);
+const examples = [
+  'Which studies on mental health were tested with real patients?',
+  'How many agents that act name a person who can stop them?',
+  'Which countries work on radiology agents, and with which models?',
+];
+---
+
+<div class="hm-card hm-ask" data-testid="ask-prompt">
+  <ol class="hm-ask-steps">
+    <li>Copy the prompt.</li>
+    <li>Paste it into Claude, ChatGPT, or another assistant, and write your question at the top.</li>
+    <li>If the assistant cannot open links, attach the CSV file from the <a href={`${withBase('data/')}#downloads`}>downloads</a>.</li>
+  </ol>
+  <p>
+    The answer should come with a link that opens exactly the studies behind it on this site. Open it and check, because
+    an assistant can make mistakes.
+  </p>
+  <div class="hm-ask-examples">
+    <span>For example</span>
+    <ul>
+      {examples.map((q) => <li>{q}</li>)}
+    </ul>
+  </div>
+  <div class="hm-ask-actions">
+    <button type="button" class="hm-btn hm-btn-primary" id="ask-copy">Copy prompt</button>
+    <span id="ask-status" role="status"></span>
+  </div>
+  <details>
+    <summary>Read the prompt</summary>
+    <pre id="ask-text" tabindex="0" data-home={home}>{text}</pre>
+  </details>
+</div>
+
+<style>
+  .hm-ask {
+    display: grid;
+    gap: 14px;
+    padding: 20px 22px;
+  }
+
+  .hm-ask p,
+  .hm-ask-steps {
+    max-width: 68ch;
+  }
+
+  .hm-ask-steps {
+    margin: 0;
+    padding-left: 20px;
+  }
+
+  .hm-ask-steps li + li {
+    margin-top: 4px;
+  }
+
+  .hm-ask-examples {
+    color: var(--ink-muted);
+    font-size: 0.9rem;
+  }
+
+  .hm-ask-examples ul {
+    margin: 4px 0 0;
+    padding-left: 20px;
+  }
+
+  .hm-ask-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .hm-ask summary {
+    cursor: pointer;
+    font-weight: 600;
+  }
+
+  .hm-ask pre {
+    margin: 10px 0 0;
+    max-height: 420px;
+    overflow: auto;
+    padding: 14px 16px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius-xs);
+    background: var(--well);
+    font-size: 0.8rem;
+    line-height: 1.55;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+  }
+</style>
+
+<script>
+  const pre = document.getElementById('ask-text')!;
+  // The links in the prompt follow the address where the site is open
+  const built = pre.dataset.home!;
+  pre.textContent = pre.textContent!.replaceAll(built, location.origin + new URL(built).pathname);
+  document.getElementById('ask-copy')!.addEventListener('click', async () => {
+    const status = document.getElementById('ask-status')!;
+    try {
+      await navigator.clipboard.writeText(pre.textContent!);
+      status.textContent = 'Copied. Now paste it and write your question.';
+    } catch {
+      pre.closest('details')!.open = true;
+      getSelection()!.selectAllChildren(pre);
+      status.textContent = 'Press Ctrl+C to copy the marked text.';
+    }
+  });
+</script>

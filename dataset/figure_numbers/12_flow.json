@@ -1,0 +1,248 @@
+[
+ [
+  "Diagnosis",
+  "Acts after approval",
+  "Real-world data, retrospective",
+  1
+ ],
+ [
+  "Diagnosis",
+  "Acts on its own",
+  "No real-world data",
+  3
+ ],
+ [
+  "Diagnosis",
+  "Acts on its own",
+  "Real-world data, retrospective",
+  8
+ ],
+ [
+  "Diagnosis",
+  "Only advises",
+  "No real-world data",
+  7
+ ],
+ [
+  "Diagnosis",
+  "Only advises",
+  "Pilot",
+  2
+ ],
+ [
+  "Diagnosis",
+  "Only advises",
+  "Prospective data",
+  1
+ ],
+ [
+  "Diagnosis",
+  "Only advises",
+  "Real-world data, retrospective",
+  19
+ ],
+ [
+  "Documentation",
+  "Acts on its own",
+  "No real-world data",
+  1
+ ],
+ [
+  "Documentation",
+  "Acts on its own",
+  "Real-world data, retrospective",
+  2
+ ],
+ [
+  "Documentation",
+  "Only advises",
+  "No real-world data",
+  2
+ ],
+ [
+  "Documentation",
+  "Only advises",
+  "Pilot",
+  1
+ ],
+ [
+  "Documentation",
+  "Only advises",
+  "Prospective data",
+  1
+ ],
+ [
+  "Documentation",
+  "Only advises",
+  "Real-world data, retrospective",
+  7
+ ],
+ [
+  "Patient engagement",
+  "Acts after approval",
+  "No real-world data",
+  1
+ ],
+ [
+  "Patient engagement",
+  "Acts after approval",
+  "Prospective data",
+  1
+ ],
+ [
+  "Patient engagement",
+  "Acts on its own",
+  "No real-world data",
+  3
+ ],
+ [
+  "Patient engagement",
+  "Acts on its own",
+  "Pilot",
+  2
+ ],
+ [
+  "Patient engagement",
+  "Only advises",
+  "No real-world data",
+  3
+ ],
+ [
+  "Patient engagement",
+  "Only advises",
+  "Pilot",
+  8
+ ],
+ [
+  "Patient engagement",
+  "Only advises",
+  "Prospective data",
+  2
+ ],
+ [
+  "Patient engagement",
+  "Only advises",
+  "Real-world data, retrospective",
+  1
+ ],
+ [
+  "Question answering",
+  "Acts after approval",
+  "No real-world data",
+  1
+ ],
+ [
+  "Question answering",
+  "Acts on its own",
+  "No real-world data",
+  2
+ ],
+ [
+  "Question answering",
+  "Only advises",
+  "No real-world data",
+  9
+ ],
+ [
+  "Question answering",
+  "Only advises",
+  "Real-world data, retrospective",
+  4
+ ],
+ [
+  "Research",
+  "Acts after approval",
+  "Real-world data, retrospective",
+  1
+ ],
+ [
+  "Research",
+  "Acts on its own",
+  "No real-world data",
+  1
+ ],
+ [
+  "Research",
+  "Acts on its own",
+  "Real-world data, retrospective",
+  4
+ ],
+ [
+  "Research",
+  "Only advises",
+  "Real-world data, retrospective",
+  4
+ ],
+ [
+  "Risk prediction",
+  "Acts after approval",
+  "No real-world data",
+  1
+ ],
+ [
+  "Risk prediction",
+  "Acts on its own",
+  "Real-world data, retrospective",
+  5
+ ],
+ [
+  "Risk prediction",
+  "Only advises",
+  "Pilot",
+  1
+ ],
+ [
+  "Risk prediction",
+  "Only advises",
+  "Real-world data, retrospective",
+  8
+ ],
+ [
+  "Treatment planning",
+  "Acts on its own",
+  "Real-world data, retrospective",
+  1
+ ],
+ [
+  "Treatment planning",
+  "Only advises",
+  "No real-world data",
+  3
+ ],
+ [
+  "Treatment planning",
+  "Only advises",
+  "Prospective data",
+  1
+ ],
+ [
+  "Treatment planning",
+  "Only advises",
+  "Real-world data, retrospective",
+  8
+ ],
+ [
+  "Workflow",
+  "Acts on its own",
+  "No real-world data",
+  9
+ ],
+ [
+  "Workflow",
+  "Acts on its own",
+  "Real-world data, retrospective",
+  4
+ ],
+ [
+  "Workflow",
+  "Only advises",
+  "No real-world data",
+  1
+ ],
+ [
+  "Workflow",
+  "Only advises",
+  "Real-world data, retrospective",
+  2
+ ]
+]

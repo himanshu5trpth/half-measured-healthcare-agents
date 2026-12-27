@@ -1,0 +1,148 @@
+S. No.,Domain Category,Task Category
+1,Mental & Behavioural Health,Risk Prediction & Monitoring
+2,Other Specialties,"Medical QA, Reasoning & Education"
+3,General & Multi-specialty Medicine,"Medical QA, Reasoning & Education"
+4,Critical & Emergency Care,Risk Prediction & Monitoring
+5,Medical Imaging & Radiology,"Documentation, Extraction & Coding"
+7,Chronic & Preventive Care,"Workflow, Administration & Governance"
+8,Health Informatics & Administration,"Workflow, Administration & Governance"
+9,Chronic & Preventive Care,Patient Engagement & Support
+10,Other Specialties,Diagnosis & Decision Support
+11,General & Multi-specialty Medicine,Diagnosis & Decision Support
+12,General & Multi-specialty Medicine,"Medical QA, Reasoning & Education"
+14,Health Informatics & Administration,Clinical Research & Data Analysis
+15,Medical Imaging & Radiology,Diagnosis & Decision Support
+16,General & Multi-specialty Medicine,Diagnosis & Decision Support
+17,General & Multi-specialty Medicine,"Medical QA, Reasoning & Education"
+18,General & Multi-specialty Medicine,"Medical QA, Reasoning & Education"
+19,Other Specialties,Clinical Research & Data Analysis
+20,Medical Imaging & Radiology,Diagnosis & Decision Support
+21,General & Multi-specialty Medicine,"Medical QA, Reasoning & Education"
+22,General & Multi-specialty Medicine,"Medical QA, Reasoning & Education"
+23,General & Multi-specialty Medicine,"Medical QA, Reasoning & Education"
+24,Oncology,"Documentation, Extraction & Coding"
+25,Health Informatics & Administration,"Workflow, Administration & Governance"
+26,General & Multi-specialty Medicine,Diagnosis & Decision Support
+27,Other Specialties,Patient Engagement & Support
+29,Rare Diseases & Genetics,Treatment & Medication Planning
+30,Chronic & Preventive Care,Patient Engagement & Support
+31,Health Informatics & Administration,"Documentation, Extraction & Coding"
+33,General & Multi-specialty Medicine,"Workflow, Administration & Governance"
+34,Neurology & Dementia,Diagnosis & Decision Support
+35,Mental & Behavioural Health,Patient Engagement & Support
+36,Rare Diseases & Genetics,Diagnosis & Decision Support
+37,Neurology & Dementia,Treatment & Medication Planning
+39,Other Specialties,"Documentation, Extraction & Coding"
+40,Critical & Emergency Care,Treatment & Medication Planning
+41,Chronic & Preventive Care,Diagnosis & Decision Support
+42,Oncology,Patient Engagement & Support
+43,Medical Imaging & Radiology,"Documentation, Extraction & Coding"
+44,Neurology & Dementia,Risk Prediction & Monitoring
+45,General & Multi-specialty Medicine,Diagnosis & Decision Support
+46,Neurology & Dementia,Diagnosis & Decision Support
+48,General & Multi-specialty Medicine,"Workflow, Administration & Governance"
+49,General & Multi-specialty Medicine,Diagnosis & Decision Support
+50,Neurology & Dementia,Treatment & Medication Planning
+51,Mental & Behavioural Health,Diagnosis & Decision Support
+52,Health Informatics & Administration,Clinical Research & Data Analysis
+53,Rare Diseases & Genetics,Diagnosis & Decision Support
+54,Rare Diseases & Genetics,Diagnosis & Decision Support
+55,General & Multi-specialty Medicine,"Medical QA, Reasoning & Education"
+56,General & Multi-specialty Medicine,Risk Prediction & Monitoring
+57,General & Multi-specialty Medicine,Diagnosis & Decision Support
+58,General & Multi-specialty Medicine,"Medical QA, Reasoning & Education"
+59,General & Multi-specialty Medicine,Diagnosis & Decision Support
+60,General & Multi-specialty Medicine,"Medical QA, Reasoning & Education"
+61,General & Multi-specialty Medicine,Diagnosis & Decision Support
+62,General & Multi-specialty Medicine,"Medical QA, Reasoning & Education"
+63,General & Multi-specialty Medicine,Diagnosis & Decision Support
+64,Neurology & Dementia,Diagnosis & Decision Support
+67,General & Multi-specialty Medicine,Treatment & Medication Planning
+68,Neurology & Dementia,"Documentation, Extraction & Coding"
+69,Medical Imaging & Radiology,Diagnosis & Decision Support
+71,General & Multi-specialty Medicine,Diagnosis & Decision Support
+72,Other Specialties,Diagnosis & Decision Support
+74,General & Multi-specialty Medicine,"Workflow, Administration & Governance"
+75,Oncology,Clinical Research & Data Analysis
+76,Neurology & Dementia,Treatment & Medication Planning
+77,Other Specialties,Diagnosis & Decision Support
+78,Oncology,Treatment & Medication Planning
+79,Health Informatics & Administration,"Workflow, Administration & Governance"
+80,General & Multi-specialty Medicine,Patient Engagement & Support
+81,Oncology,"Documentation, Extraction & Coding"
+82,Chronic & Preventive Care,Clinical Research & Data Analysis
+83,Mental & Behavioural Health,Patient Engagement & Support
+84,Medical Imaging & Radiology,"Documentation, Extraction & Coding"
+86,Oncology,Clinical Research & Data Analysis
+87,Rare Diseases & Genetics,Diagnosis & Decision Support
+90,Health Informatics & Administration,"Workflow, Administration & Governance"
+91,Mental & Behavioural Health,Patient Engagement & Support
+95,Health Informatics & Administration,Risk Prediction & Monitoring
+97,General & Multi-specialty Medicine,Patient Engagement & Support
+101,Chronic & Preventive Care,"Medical QA, Reasoning & Education"
+106,Critical & Emergency Care,Risk Prediction & Monitoring
+107,Critical & Emergency Care,Risk Prediction & Monitoring
+108,General & Multi-specialty Medicine,Diagnosis & Decision Support
+109,Medical Imaging & Radiology,Diagnosis & Decision Support
+113,General & Multi-specialty Medicine,"Medical QA, Reasoning & Education"
+114,Other Specialties,"Medical QA, Reasoning & Education"
+115,Mental & Behavioural Health,Diagnosis & Decision Support
+116,Mental & Behavioural Health,Patient Engagement & Support
+117,Mental & Behavioural Health,Patient Engagement & Support
+118,Health Informatics & Administration,"Documentation, Extraction & Coding"
+119,General & Multi-specialty Medicine,Treatment & Medication Planning
+125,Health Informatics & Administration,"Documentation, Extraction & Coding"
+126,Chronic & Preventive Care,Risk Prediction & Monitoring
+127,General & Multi-specialty Medicine,"Medical QA, Reasoning & Education"
+128,Rare Diseases & Genetics,Diagnosis & Decision Support
+136,Mental & Behavioural Health,Patient Engagement & Support
+138,Oncology,Treatment & Medication Planning
+139,Neurology & Dementia,Diagnosis & Decision Support
+140,General & Multi-specialty Medicine,"Workflow, Administration & Governance"
+141,General & Multi-specialty Medicine,Diagnosis & Decision Support
+142,General & Multi-specialty Medicine,"Workflow, Administration & Governance"
+143,Oncology,Patient Engagement & Support
+147,General & Multi-specialty Medicine,"Workflow, Administration & Governance"
+148,Critical & Emergency Care,Risk Prediction & Monitoring
+149,General & Multi-specialty Medicine,Treatment & Medication Planning
+151,General & Multi-specialty Medicine,Diagnosis & Decision Support
+152,General & Multi-specialty Medicine,Diagnosis & Decision Support
+153,Health Informatics & Administration,"Workflow, Administration & Governance"
+154,General & Multi-specialty Medicine,Diagnosis & Decision Support
+155,Medical Imaging & Radiology,Diagnosis & Decision Support
+158,Other Specialties,Patient Engagement & Support
+159,Medical Imaging & Radiology,Diagnosis & Decision Support
+161,General & Multi-specialty Medicine,"Workflow, Administration & Governance"
+166,Other Specialties,Treatment & Medication Planning
+167,Oncology,Treatment & Medication Planning
+168,Neurology & Dementia,Risk Prediction & Monitoring
+169,Health Informatics & Administration,"Workflow, Administration & Governance"
+170,Health Informatics & Administration,"Workflow, Administration & Governance"
+173,Mental & Behavioural Health,Patient Engagement & Support
+174,Mental & Behavioural Health,Patient Engagement & Support
+175,Mental & Behavioural Health,Patient Engagement & Support
+176,Chronic & Preventive Care,Patient Engagement & Support
+177,Chronic & Preventive Care,Risk Prediction & Monitoring
+178,Oncology,"Documentation, Extraction & Coding"
+179,General & Multi-specialty Medicine,Diagnosis & Decision Support
+180,Mental & Behavioural Health,Patient Engagement & Support
+181,Neurology & Dementia,Patient Engagement & Support
+187,Chronic & Preventive Care,Patient Engagement & Support
+190,Neurology & Dementia,Patient Engagement & Support
+191,Rare Diseases & Genetics,"Documentation, Extraction & Coding"
+192,Critical & Emergency Care,Risk Prediction & Monitoring
+193,General & Multi-specialty Medicine,Treatment & Medication Planning
+194,Critical & Emergency Care,Risk Prediction & Monitoring
+195,Critical & Emergency Care,Clinical Research & Data Analysis
+196,Mental & Behavioural Health,Diagnosis & Decision Support
+197,Oncology,Clinical Research & Data Analysis
+198,General & Multi-specialty Medicine,Diagnosis & Decision Support
+199,General & Multi-specialty Medicine,Diagnosis & Decision Support
+200,General & Multi-specialty Medicine,Diagnosis & Decision Support
+201,Oncology,Risk Prediction & Monitoring
+202,Health Informatics & Administration,"Workflow, Administration & Governance"
+203,Chronic & Preventive Care,Clinical Research & Data Analysis
+204,Health Informatics & Administration,"Documentation, Extraction & Coding"
+205,Critical & Emergency Care,Risk Prediction & Monitoring
+206,General & Multi-specialty Medicine,Clinical Research & Data Analysis
+207,Critical & Emergency Care,"Documentation, Extraction & Coding"

@@ -1,0 +1,115 @@
+---
+import Base from '../layouts/Base.astro';
+import resultsContent from '../content-in/results.json';
+import '../components/results/results.css';
+import Findings from '../components/results/Findings';
+import Break from '../components/results/Break';
+import Gallery from '../components/results/Gallery';
+import GraphBuilder from '../components/results/builder/GraphBuilder';
+import ModeSwitch from '../components/ModeSwitch';
+
+const findingBadges: Record<string, string> = {
+  gap: '71% | 40% | 25%',
+  choices: '684 of 700',
+  human: '24 of 45 | 1 prospective',
+  link: 'r = 0.12 [-0.04, 0.27]',
+  thin: '83 of 97 -> 18',
+  upkeep: '6 built | 23 named',
+  teams: '5/90 vs 10/39',
+  shadow: '0 completed',
+  five: '5 of 147',
+};
+---
+
+<Base title="Results" description={resultsContent.intro} activeTab="results">
+  <div class="res-subnav-wrap">
+    <nav class="res-subnav" aria-label="Results sections">
+      <a class="res-subnav-link" href="#findings">Findings (9)</a>
+      <a class="res-subnav-link" href="#break">Try to break it</a>
+      <a class="res-subnav-link" href="#figures">All 28 figures</a>
+      <a class="res-subnav-link" href="#builder">Make your own graph</a>
+    </nav>
+  </div>
+
+  <div class="hm-container" style="padding-block: 36px 48px; display: grid; gap: 56px;">
+    {/* Section 1: Intro + Signature Sculpture + All 9 SSR Findings */}
+    <section id="findings" style="display: grid; gap: 28px; scroll-margin-top: calc(var(--header-h) + 64px);">
+      <div style="display: grid; gap: 10px;">
+        <h1 style="font-size: var(--text-3xl);">Results</h1>
+        <p style="color: var(--ink-muted); font-size: var(--text-lg); max-width: 62ch;">
+          {resultsContent.intro}
+        </p>
+      </div>
+
+      <Findings client:load />
+
+      <div style="display: flex; justify-content: flex-end; margin-bottom: -12px;">
+        <ModeSwitch client:load place="findings" />
+      </div>
+
+      <div class="res-findings-grid">
+        {resultsContent.findings.map((finding, idx) => (
+          <article class="res-finding-card" id={`finding-${finding.id}`}>
+            <div style="display: grid; gap: 8px; min-width: 0;">
+              <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px;">
+                <span class="res-finding-index">{String(idx + 1).padStart(2, '0')}</span>
+                <h2 style="font-size: clamp(1.2rem, 2.2vw, 1.48rem); line-height: 1.2;">
+                  {finding.title}
+                </h2>
+              </div>
+              <p style="font-size: 0.98rem; color: var(--ink); max-width: 64ch;">
+                {finding.simple}
+              </p>
+              <p
+                class="hm-only-verbose"
+                style="font-size: 0.88rem; color: var(--ink-muted); max-width: 64ch;"
+              >
+                {finding.expert}
+              </p>
+              <noscript>
+                <p style="font-size: 0.86rem; color: var(--ink-muted); max-width: 64ch;">
+                  {finding.expert}
+                </p>
+              </noscript>
+            </div>
+
+            <div style="display: grid; gap: 8px; justify-items: start;">
+              <span class="res-finding-badge">{findingBadges[finding.id] ?? ''}</span>
+              {finding.figure ? (
+                <a class="hm-btn hm-btn-sm" href={`#fig-${finding.figure}`}>
+                  View figure
+                </a>
+              ) : (
+                <a class="hm-btn hm-btn-sm" href="#break">
+                  Try it below
+                </a>
+              )}
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+
+    {/* Section 2: Try to break this result */}
+    <section id="break" style="display: grid; gap: 16px; scroll-margin-top: calc(var(--header-h) + 64px);">
+      <Break client:visible />
+    </section>
+
+    {/* Section 3: All 28 paper figures */}
+    <section id="figures" style="display: grid; gap: 18px; scroll-margin-top: calc(var(--header-h) + 64px);">
+      <div style="display: grid; gap: 6px;">
+        <h2 style="font-size: var(--text-2xl);">All 28 figures of the paper</h2>
+        <p style="color: var(--ink-muted); font-size: 0.95rem; max-width: 64ch;">
+          Explore every interactive chart below, click marks to inspect the underlying studies,
+          or open the original figure from the manuscript.
+        </p>
+      </div>
+      <Gallery client:visible />
+    </section>
+
+    {/* Section 4: Graph Builder (single heading inside GraphBuilder prevents duplicate copy) */}
+    <section id="builder" style="display: grid; gap: 18px; scroll-margin-top: calc(var(--header-h) + 64px);">
+      <GraphBuilder client:visible />
+    </section>
+  </div>
+</Base>

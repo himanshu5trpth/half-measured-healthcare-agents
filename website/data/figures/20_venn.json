@@ -1,0 +1,638 @@
+[
+ {
+  "canDo": true,
+  "tested": true,
+  "safe": true,
+  "studies": [
+   {
+    "id": 8,
+    "cite": "Tripathi et al. (2026)"
+   },
+   {
+    "id": 14,
+    "cite": "Shimgekar et al. (2025)"
+   },
+   {
+    "id": 15,
+    "cite": "Liu et al. (2025)"
+   },
+   {
+    "id": 29,
+    "cite": "Zack et al. (2026)"
+   },
+   {
+    "id": 30,
+    "cite": "Goh et al. (2026)"
+   },
+   {
+    "id": 33,
+    "cite": "Raza et al. (2026)"
+   },
+   {
+    "id": 36,
+    "cite": "Zhao et al. (2026)"
+   },
+   {
+    "id": 37,
+    "cite": "Kochuiev et al. (2026)"
+   },
+   {
+    "id": 40,
+    "cite": "Li et al. (2026a)"
+   },
+   {
+    "id": 42,
+    "cite": "Hao et al. (2025)"
+   },
+   {
+    "id": 45,
+    "cite": "Almansoori et al. (2025)"
+   },
+   {
+    "id": 50,
+    "cite": "Yan et al. (2026)"
+   },
+   {
+    "id": 51,
+    "cite": "Kamaleddin et al. (2026)"
+   },
+   {
+    "id": 52,
+    "cite": "Zhu et al. (2026)"
+   },
+   {
+    "id": 56,
+    "cite": "Jin et al. (2025)"
+   },
+   {
+    "id": 59,
+    "cite": "da Silva et al. (2026)"
+   },
+   {
+    "id": 63,
+    "cite": "Xu et al. (2026c)"
+   },
+   {
+    "id": 69,
+    "cite": "Raza et al. (2025)"
+   },
+   {
+    "id": 75,
+    "cite": "Yuan (2026)"
+   },
+   {
+    "id": 76,
+    "cite": "Mukhtar et al. (2026)"
+   },
+   {
+    "id": 77,
+    "cite": "Sharma et al. (2026)"
+   },
+   {
+    "id": 78,
+    "cite": "Lyu et al. (2026)"
+   },
+   {
+    "id": 80,
+    "cite": "Vatanparvar et al. (2026)"
+   },
+   {
+    "id": 81,
+    "cite": "Li et al. (2026d)"
+   },
+   {
+    "id": 82,
+    "cite": "Xu et al. (2026b)"
+   },
+   {
+    "id": 83,
+    "cite": "Wu et al. (2026b)"
+   },
+   {
+    "id": 101,
+    "cite": "Nananukul and Kejriwal (2026)"
+   },
+   {
+    "id": 115,
+    "cite": "Zhou et al. (2025)"
+   },
+   {
+    "id": 143,
+    "cite": "Nouraei et al. (2025)"
+   },
+   {
+    "id": 148,
+    "cite": "Chandrasekaran (2025)"
+   },
+   {
+    "id": 149,
+    "cite": "Kumar (2024)"
+   },
+   {
+    "id": 151,
+    "cite": "Thaiprayoon and Songthung (2026)"
+   },
+   {
+    "id": 153,
+    "cite": "Tippani et al. (2025)"
+   },
+   {
+    "id": 158,
+    "cite": "Ratchakom et al. (2026)"
+   },
+   {
+    "id": 159,
+    "cite": "Jamal et al. (2026)"
+   },
+   {
+    "id": 166,
+    "cite": "Dou et al. (2024)"
+   },
+   {
+    "id": 176,
+    "cite": "Jo et al. (2024)"
+   },
+   {
+    "id": 177,
+    "cite": "Yang et al. (2024b)"
+   },
+   {
+    "id": 178,
+    "cite": "Cuadra et al. (2024)"
+   },
+   {
+    "id": 179,
+    "cite": "Yang et al. (2024a)"
+   },
+   {
+    "id": 181,
+    "cite": "Xygkou et al. (2024)"
+   },
+   {
+    "id": 187,
+    "cite": "Steenstra et al. (2024a)"
+   },
+   {
+    "id": 191,
+    "cite": "Wu et al. (2026a)"
+   },
+   {
+    "id": 192,
+    "cite": "Feng et al. (2026a)"
+   },
+   {
+    "id": 193,
+    "cite": "Liévin et al. (2026)"
+   },
+   {
+    "id": 195,
+    "cite": "Li et al. (2026c)"
+   },
+   {
+    "id": 196,
+    "cite": "Wu et al. (2026c)"
+   },
+   {
+    "id": 197,
+    "cite": "Trost et al. (2026)"
+   },
+   {
+    "id": 198,
+    "cite": "Chen et al. (2026)"
+   },
+   {
+    "id": 199,
+    "cite": "Zhang et al. (2026)"
+   },
+   {
+    "id": 200,
+    "cite": "Ferber et al. (2026)"
+   },
+   {
+    "id": 203,
+    "cite": "Dhingra et al. (2026)"
+   },
+   {
+    "id": 207,
+    "cite": "Amagai et al. (2026)"
+   }
+  ]
+ },
+ {
+  "canDo": true,
+  "tested": true,
+  "safe": false,
+  "studies": [
+   {
+    "id": 1,
+    "cite": "Iqbal et al. (2026)"
+   },
+   {
+    "id": 4,
+    "cite": "Chen et al. (2025c)"
+   },
+   {
+    "id": 20,
+    "cite": "Huang et al. (2026)"
+   },
+   {
+    "id": 23,
+    "cite": "Bhoyar et al. (2026)"
+   },
+   {
+    "id": 26,
+    "cite": "Feng et al. (2026b)"
+   },
+   {
+    "id": 34,
+    "cite": "Tian et al. (2026)"
+   },
+   {
+    "id": 39,
+    "cite": "Fumi et al. (2026)"
+   },
+   {
+    "id": 41,
+    "cite": "Deng et al. (2025)"
+   },
+   {
+    "id": 43,
+    "cite": "Mao et al. (2026)"
+   },
+   {
+    "id": 46,
+    "cite": "Hou et al. (2025)"
+   },
+   {
+    "id": 48,
+    "cite": "Klang et al. (2026)"
+   },
+   {
+    "id": 54,
+    "cite": "Chen et al. (2025b)"
+   },
+   {
+    "id": 57,
+    "cite": "Schmidgall et al. (2026)"
+   },
+   {
+    "id": 58,
+    "cite": "Wang et al. (2025b)"
+   },
+   {
+    "id": 62,
+    "cite": "Liu et al. (2026c)"
+   },
+   {
+    "id": 67,
+    "cite": "Nguyen et al. (2026)"
+   },
+   {
+    "id": 74,
+    "cite": "Mishra et al. (2026)"
+   },
+   {
+    "id": 84,
+    "cite": "Li et al. (2026e)"
+   },
+   {
+    "id": 86,
+    "cite": "Shi et al. (2026b)"
+   },
+   {
+    "id": 106,
+    "cite": "Wang et al. (2025c)"
+   },
+   {
+    "id": 107,
+    "cite": "Zhong et al. (2025)"
+   },
+   {
+    "id": 108,
+    "cite": "Peng et al. (2025)"
+   },
+   {
+    "id": 109,
+    "cite": "Zhuang et al. (2025)"
+   },
+   {
+    "id": 116,
+    "cite": "Guo et al. (2025)"
+   },
+   {
+    "id": 117,
+    "cite": "Kumar et al. (2025)"
+   },
+   {
+    "id": 118,
+    "cite": "Li et al. (2025c)"
+   },
+   {
+    "id": 119,
+    "cite": "Zheng et al. (2025)"
+   },
+   {
+    "id": 125,
+    "cite": "Murali et al. (2025)"
+   },
+   {
+    "id": 126,
+    "cite": "Li et al. (2025a)"
+   },
+   {
+    "id": 128,
+    "cite": "Yang et al. (2025b)"
+   },
+   {
+    "id": 136,
+    "cite": "Lithoxoidou et al. (2025)"
+   },
+   {
+    "id": 138,
+    "cite": "Cammarota et al. (2025)"
+   },
+   {
+    "id": 139,
+    "cite": "Huang et al. (2025)"
+   },
+   {
+    "id": 140,
+    "cite": "Liu et al. (2026a)"
+   },
+   {
+    "id": 152,
+    "cite": "Zhang et al. (2025)"
+   },
+   {
+    "id": 155,
+    "cite": "Kim et al. (2026)"
+   },
+   {
+    "id": 168,
+    "cite": "Cardenas et al. (2024)"
+   },
+   {
+    "id": 173,
+    "cite": "Steenstra et al. (2024b)"
+   },
+   {
+    "id": 174,
+    "cite": "Seo et al. (2024)"
+   },
+   {
+    "id": 175,
+    "cite": "Kim et al. (2024)"
+   },
+   {
+    "id": 180,
+    "cite": "Sun et al. (2024)"
+   },
+   {
+    "id": 190,
+    "cite": "Retevoi et al. (2024)"
+   },
+   {
+    "id": 194,
+    "cite": "Lai et al. (2026)"
+   },
+   {
+    "id": 201,
+    "cite": "Lee et al. (2026)"
+   },
+   {
+    "id": 204,
+    "cite": "Klang et al. (2025)"
+   },
+   {
+    "id": 205,
+    "cite": "Shi et al. (2026a)"
+   },
+   {
+    "id": 206,
+    "cite": "Lu et al. (2026a)"
+   }
+  ]
+ },
+ {
+  "canDo": true,
+  "tested": false,
+  "safe": true,
+  "studies": [
+   {
+    "id": 2,
+    "cite": "Barra et al. (2025)"
+   },
+   {
+    "id": 7,
+    "cite": "Obeng et al. (2025)"
+   },
+   {
+    "id": 9,
+    "cite": "Bellard et al. (2025)"
+   },
+   {
+    "id": 11,
+    "cite": "Öğdü et al. (2025)"
+   },
+   {
+    "id": 12,
+    "cite": "Khan et al. (2025)"
+   },
+   {
+    "id": 16,
+    "cite": "Chen et al. (2025a)"
+   },
+   {
+    "id": 21,
+    "cite": "Liu et al. (2026b)"
+   },
+   {
+    "id": 24,
+    "cite": "de Urries et al. (2026)"
+   },
+   {
+    "id": 25,
+    "cite": "Ilapaka and Ghosh (2026)"
+   },
+   {
+    "id": 27,
+    "cite": "Balloli et al. (2026)"
+   },
+   {
+    "id": 31,
+    "cite": "Xu and Babaian (2026)"
+   },
+   {
+    "id": 61,
+    "cite": "Torquato et al. (2026)"
+   },
+   {
+    "id": 71,
+    "cite": "Jabbar et al. (2026)"
+   },
+   {
+    "id": 72,
+    "cite": "Hanfi et al. (2026)"
+   },
+   {
+    "id": 79,
+    "cite": "Dhar et al. (2026)"
+   },
+   {
+    "id": 87,
+    "cite": "Woldesenbet and Behrens (2026)"
+   },
+   {
+    "id": 90,
+    "cite": "Karim et al. (2026)"
+   },
+   {
+    "id": 95,
+    "cite": "Li et al. (2026b)"
+   },
+   {
+    "id": 113,
+    "cite": "Yadav et al. (2025)"
+   },
+   {
+    "id": 142,
+    "cite": "Zhu and Wu (2025)"
+   },
+   {
+    "id": 147,
+    "cite": "Panaro and Maresca (2026)"
+   },
+   {
+    "id": 154,
+    "cite": "Ehtesham et al. (2025)"
+   },
+   {
+    "id": 161,
+    "cite": "Chandrasekaran (2026)"
+   },
+   {
+    "id": 202,
+    "cite": "Schwoebel et al. (2026)"
+   }
+  ]
+ },
+ {
+  "canDo": true,
+  "tested": false,
+  "safe": false,
+  "studies": [
+   {
+    "id": 3,
+    "cite": "Hong et al. (2024)"
+   },
+   {
+    "id": 17,
+    "cite": "Hassan et al. (2025)"
+   },
+   {
+    "id": 18,
+    "cite": "Yang et al. (2025a)"
+   },
+   {
+    "id": 19,
+    "cite": "Yue et al. (2024)"
+   },
+   {
+    "id": 22,
+    "cite": "Wang and Yang (2026)"
+   },
+   {
+    "id": 49,
+    "cite": "Liu et al. (2026d)"
+   },
+   {
+    "id": 55,
+    "cite": "Lu et al. (2026b)"
+   },
+   {
+    "id": 91,
+    "cite": "Chen and Chen (2026)"
+   },
+   {
+    "id": 97,
+    "cite": "Trikha et al. (2026)"
+   },
+   {
+    "id": 114,
+    "cite": "Khandwaha and Law (2025)"
+   },
+   {
+    "id": 127,
+    "cite": "Shang et al. (2025)"
+   },
+   {
+    "id": 141,
+    "cite": "Srivastava et al. (2026)"
+   },
+   {
+    "id": 167,
+    "cite": "Liu et al. (2024)"
+   },
+   {
+    "id": 169,
+    "cite": "De Maio et al. (2024)"
+   },
+   {
+    "id": 170,
+    "cite": "Gebreab et al. (2024)"
+   }
+  ]
+ },
+ {
+  "canDo": false,
+  "tested": true,
+  "safe": true,
+  "studies": [
+   {
+    "id": 35,
+    "cite": "Santa Cruz et al. (2025)"
+   }
+  ]
+ },
+ {
+  "canDo": false,
+  "tested": true,
+  "safe": false,
+  "studies": [
+   {
+    "id": 5,
+    "cite": "Wang et al. (2025a)"
+   },
+   {
+    "id": 10,
+    "cite": "Low et al. (2026)"
+   },
+   {
+    "id": 44,
+    "cite": "Li et al. (2025b)"
+   },
+   {
+    "id": 53,
+    "cite": "Nguyen and Wang (2026)"
+   },
+   {
+    "id": 60,
+    "cite": "Shi et al. (2026c)"
+   },
+   {
+    "id": 64,
+    "cite": "Machado Reyes and Yan (2026)"
+   },
+   {
+    "id": 68,
+    "cite": "Belghiti et al. (2025)"
+   }
+  ]
+ },
+ {
+  "canDo": false,
+  "tested": false,
+  "safe": true,
+  "studies": []
+ }
+]

@@ -1,0 +1,196 @@
+{
+ "ladder": [
+  [
+   "Both compared",
+   "No real-world data",
+   3
+  ],
+  [
+   "Both compared",
+   "Pilot",
+   2
+  ],
+  [
+   "Both compared",
+   "Prospective data",
+   2
+  ],
+  [
+   "Both compared",
+   "Real-world data, retrospective",
+   10
+  ],
+  [
+   "Multi-agent",
+   "No real-world data",
+   35
+  ],
+  [
+   "Multi-agent",
+   "Pilot",
+   2
+  ],
+  [
+   "Multi-agent",
+   "Prospective data",
+   3
+  ],
+  [
+   "Multi-agent",
+   "Real-world data, retrospective",
+   50
+  ],
+  [
+   "Single-agent",
+   "No real-world data",
+   9
+  ],
+  [
+   "Single-agent",
+   "Pilot",
+   10
+  ],
+  [
+   "Single-agent",
+   "Prospective data",
+   1
+  ],
+  [
+   "Single-agent",
+   "Real-world data, retrospective",
+   19
+  ]
+ ],
+ "prospective": {
+  "all": [
+   [
+    2024,
+    {
+     "k": 9,
+     "n": 19,
+     "share": 0.4737,
+     "lo": 0.2733,
+     "hi": 0.6829
+    }
+   ],
+   [
+    2025,
+    {
+     "k": 4,
+     "n": 48,
+     "share": 0.0833,
+     "lo": 0.0329,
+     "hi": 0.1955
+    }
+   ],
+   [
+    2026,
+    {
+     "k": 6,
+     "n": 80,
+     "share": 0.075,
+     "lo": 0.0348,
+     "hi": 0.1541
+    }
+   ]
+  ],
+  "withoutACM": [
+   [
+    2024,
+    {
+     "k": 0,
+     "n": 7,
+     "share": 0.0,
+     "lo": 0.0,
+     "hi": 0.3543
+    }
+   ],
+   [
+    2025,
+    {
+     "k": 2,
+     "n": 38,
+     "share": 0.0526,
+     "lo": 0.0146,
+     "hi": 0.1729
+    }
+   ],
+   [
+    2026,
+    {
+     "k": 4,
+     "n": 73,
+     "share": 0.0548,
+     "lo": 0.0215,
+     "hi": 0.1326
+    }
+   ]
+  ]
+ },
+ "multi": {
+  "all": [
+   [
+    2024,
+    {
+     "k": 7,
+     "n": 19,
+     "share": 0.3684,
+     "lo": 0.1915,
+     "hi": 0.5896
+    }
+   ],
+   [
+    2025,
+    {
+     "k": 37,
+     "n": 48,
+     "share": 0.7708,
+     "lo": 0.6346,
+     "hi": 0.8669
+    }
+   ],
+   [
+    2026,
+    {
+     "k": 63,
+     "n": 80,
+     "share": 0.7875,
+     "lo": 0.6858,
+     "hi": 0.8629
+    }
+   ]
+  ],
+  "withoutACM": [
+   [
+    2024,
+    {
+     "k": 5,
+     "n": 7,
+     "share": 0.7143,
+     "lo": 0.3589,
+     "hi": 0.9178
+    }
+   ],
+   [
+    2025,
+    {
+     "k": 28,
+     "n": 38,
+     "share": 0.7368,
+     "lo": 0.5799,
+     "hi": 0.8503
+    }
+   ],
+   [
+    2026,
+    {
+     "k": 57,
+     "n": 73,
+     "share": 0.7808,
+     "lo": 0.6732,
+     "hi": 0.8603
+    }
+   ]
+  ]
+ }
+}

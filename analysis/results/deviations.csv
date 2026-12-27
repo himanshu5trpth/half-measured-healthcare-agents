@@ -1,0 +1,14 @@
+item,plan,done,reason
+Data version,"Version 3, recoded by two blind people","Sheet of the author team with later corrections, and the sheet before 28 Sept as a second run",The team decided not to code the papers again
+Registration,Public record on OSF before analysis,"Local hash of the plan and code (plan_freeze.json), made before the first full run",No public registration was made before the analysis
+"Wave 2 replication (F01, F02, F04)",75 new studies per arm,Not run,Needs human screening and coding
+Risk of bias (R01),Two raters,"Words found in the text, called text signals",A word search cannot rate bias
+Weakness acknowledged (G),Human coding,"Two rule-based readings, a strict one on the Limitations field and a generous one on the paper text",The two nonnested searches yield different match rates
+Paired logistic model (G02 to G04),Mixed model,Generalized estimating equations,More stable with this number of clusters
+Model size contrast (D09),Planned,Dropped,Size is stated in 61 studies only and as free text
+Study 144 and codes of 97 and 115,Not in the plan,Changed on 25 December after the first results were seen,Reasons are in the sheet. No main result depends on them
+"Codes of 21 studies (173 to 181, 187, 190 to 200)",Not in the plan,"127 cells corrected on 26 December after the results were seen, because they did not match the papers","The gap in real-world data rose from 25 to 34 points, expert review fell from 25 to 14, prospective data from 29 to 22"
+Blank cells,Not fixed in the plan,"Counted as no in the main run, as missing in A06",Same rule as the draft
+"ACM checks (E05, H02), B06, D10, H12",Not in the plan,Added and labelled X or sensitivity,Found while implementing
+Second review of 126 studies,Not in the plan,62 entries corrected in 45 studies after results were known. Public patient records count as real-world data.,"Absolute gaps in percentage points changed from 34 to 14 for real-world data, 14 to 17 for expert review and 22 to 20 for prospective data."
+Countries of 14 studies,Not in the plan,"Countries of the authors corrected in 14 studies after results were known, from the affiliations printed in the papers",Only the counts and tests on countries changed

@@ -1,0 +1,7 @@
+* text=auto
+*.xlsx binary
+*.zip binary
+*.png binary
+*.ipynb linguist-documentation
+website/data/** linguist-generated
+website/assets/** linguist-generated

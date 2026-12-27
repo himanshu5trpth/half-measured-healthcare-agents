@@ -1,0 +1,218 @@
+{
+ "families": [
+  [
+   "GPT",
+   "Multi-agent",
+   56
+  ],
+  [
+   "GPT",
+   "Single-agent",
+   28
+  ],
+  [
+   "GPT",
+   "Both compared",
+   15
+  ],
+  [
+   "Llama",
+   "Multi-agent",
+   26
+  ],
+  [
+   "Llama",
+   "Single-agent",
+   6
+  ],
+  [
+   "Llama",
+   "Both compared",
+   7
+  ],
+  [
+   "Gemini or PaLM",
+   "Multi-agent",
+   19
+  ],
+  [
+   "Gemini or PaLM",
+   "Single-agent",
+   4
+  ],
+  [
+   "Gemini or PaLM",
+   "Both compared",
+   2
+  ],
+  [
+   "Qwen",
+   "Multi-agent",
+   25
+  ],
+  [
+   "Qwen",
+   "Single-agent",
+   5
+  ],
+  [
+   "Qwen",
+   "Both compared",
+   5
+  ],
+  [
+   "Claude",
+   "Multi-agent",
+   16
+  ],
+  [
+   "Claude",
+   "Single-agent",
+   3
+  ],
+  [
+   "Claude",
+   "Both compared",
+   3
+  ],
+  [
+   "DeepSeek",
+   "Multi-agent",
+   11
+  ],
+  [
+   "DeepSeek",
+   "Single-agent",
+   4
+  ],
+  [
+   "DeepSeek",
+   "Both compared",
+   4
+  ],
+  [
+   "Mistral",
+   "Multi-agent",
+   10
+  ],
+  [
+   "Mistral",
+   "Single-agent",
+   1
+  ],
+  [
+   "Mistral",
+   "Both compared",
+   1
+  ],
+  [
+   "Gemma or MedGemma",
+   "Multi-agent",
+   11
+  ],
+  [
+   "Gemma or MedGemma",
+   "Single-agent",
+   3
+  ],
+  [
+   "Gemma or MedGemma",
+   "Both compared",
+   2
+  ],
+  [
+   "GPT-OSS",
+   "Multi-agent",
+   5
+  ],
+  [
+   "GPT-OSS",
+   "Single-agent",
+   2
+  ],
+  [
+   "GPT-OSS",
+   "Both compared",
+   0
+  ]
+ ],
+ "access": [
+  [
+   "Both compared",
+   "Both",
+   8
+  ],
+  [
+   "Both compared",
+   "Closed",
+   7
+  ],
+  [
+   "Both compared",
+   "Open",
+   2
+  ],
+  [
+   "Multi-agent",
+   "Both",
+   38
+  ],
+  [
+   "Multi-agent",
+   "Closed",
+   28
+  ],
+  [
+   "Multi-agent",
+   "Not stated",
+   4
+  ],
+  [
+   "Multi-agent",
+   "Open",
+   20
+  ],
+  [
+   "Single-agent",
+   "Both",
+   14
+  ],
+  [
+   "Single-agent",
+   "Closed",
+   19
+  ],
+  [
+   "Single-agent",
+   "Not stated",
+   2
+  ],
+  [
+   "Single-agent",
+   "Open",
+   4
+  ]
+ ],
+ "sizes": [
+  [
+   "Under 10B",
+   36
+  ],
+  [
+   "70B to 100B",
+   25
+  ],
+  [
+   "10B to 30B",
+   16
+  ],
+  [
+   "100B or more",
+   10
+  ],
+  [
+   "30B to 70B",
+   8
+  ]
+ ]
+}

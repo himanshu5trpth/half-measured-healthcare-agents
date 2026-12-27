@@ -1,0 +1,43 @@
+Item,Topic,Reported,Place in the paper or note
+1,Title,Partly,The title names no review type. The first page (abstract and keywords) identifies the paper as a systematic review
+2,Abstract,Partly,"Abstract. It gives the question, period, counts and main results. Sources and risk of bias are in the text"
+3,Rationale,Yes,"Section 1.1, Section 1.2, Section 1.3, Table 1"
+4,Objectives,Yes,Section 1.4
+5,Eligibility criteria,Yes,"Section 3.2, Listing 2"
+6,Information sources,Yes,"Section 3.1, Table 2"
+7,Search strategy,Yes,"Appendix B, Table B2"
+8,Selection process,"Yes, with limits","Section 3.3, Section 9.5. Selection by discussion, without separate double screening"
+9,Data collection process,"Yes, with limits","Section 3.4, Section 9.5, Declarations. AI tools are described"
+10a,"Data items, outcomes",Yes,"Table 3, Listing 3, Listing 4"
+10b,"Data items, other variables",Yes,"Table 3, supplement"
+11,Risk of bias assessment,Not done,Section 9.5 states that no formal tool was applied
+12,Effect measures,Yes,"Section 3.5, Equation 1, Equation 2"
+13a,"Synthesis, eligibility for each synthesis",Yes,Section 3.5
+13b,"Synthesis, data preparation",Yes,"Section 3.4, Section 3.5"
+13c,"Synthesis, tabulation and display",Yes,"Section 8.1, Table 5"
+13d,Synthesis methods,"Yes, without meta-analysis","Section 3.5, Algorithm 1"
+13e,Heterogeneity,Yes,"Section 8.3, Section 8.4"
+13f,Sensitivity analyses,Yes,"Section 3.5, Section 8.3, Figure 24"
+14,Reporting bias assessment,Not done,No formal assessment. Section 9.5
+15,Certainty assessment,Not done,Section 9.5
+16a,"Study selection, results",Yes,"Section 3.3, Figure 4"
+16b,Excluded studies,Yes,"Listing 2, excluded_records.csv"
+17,Study characteristics,Yes,"Table 5, study_table.csv"
+18,Risk of bias in studies,Not done,Section 9.5
+19,Results of individual studies,"Yes, as codes","Table 5, study_table.csv"
+20a,"Results of syntheses, characteristics",Yes,"Section 4, Section 5"
+20b,Results of statistical syntheses,Yes,"Section 8.2, Section 8.3, Table 6"
+20c,Causes of heterogeneity,Yes,"Section 8.3, Section 8.4"
+20d,Results of sensitivity analyses,Yes,"Figure 23, Figure 24"
+21,Reporting biases,Not done,Section 9.5
+22,Certainty of evidence,Not done,Section 9.5
+23a,"Discussion, interpretation",Yes,Section 9.1
+23b,"Discussion, limits of the evidence",Yes,"Section 9.1, Section 9.5"
+23c,"Discussion, limits of the review process",Yes,Section 9.5
+23d,"Discussion, implications",Yes,"Section 9.2, Section 9.3, Section 9.4"
+24a,Registration,Not registered,Section 9.5
+24b,Protocol,Local plan,Section 3.4. The analysis plan preceded the main run
+24c,Amendments,Yes,deviations.csv
+25,Support,Yes,Declarations
+26,Competing interests,Yes,Declarations
+27,Availability of data and code,Yes,"Declarations, supplement"

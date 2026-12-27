@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper and dataset."
+title: "The Half-Measured Healthcare Agent"
+type: software
+authors:
+  - family-names: Tripathi
+    given-names: Himanshu
+  - family-names: Neupane
+    given-names: Sagar
+  - family-names: Akinrele
+    given-names: Taye
+  - family-names: Boadi
+    given-names: Joseph
+  - family-names: Mittal
+    given-names: Sudip
+  - family-names: Neupane
+    given-names: Subash
+  - family-names: Rahimi
+    given-names: Shahram
+repository-code: "https://github.com/himanshu5trpth/half-measured-healthcare-agents"
+license: Apache-2.0
+preferred-citation:
+  type: unpublished
+  title: "The Half-Measured Healthcare Agent"
+  authors:
+    - family-names: Tripathi
+      given-names: Himanshu
+    - family-names: Neupane
+      given-names: Sagar
+    - family-names: Akinrele
+      given-names: Taye
+    - family-names: Boadi
+      given-names: Joseph
+    - family-names: Mittal
+      given-names: Sudip
+    - family-names: Neupane
+      given-names: Subash
+    - family-names: Rahimi
+      given-names: Shahram
+  year: 2026

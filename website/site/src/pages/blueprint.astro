@@ -1,0 +1,39 @@
+---
+import Base from '../layouts/Base.astro';
+import BlueprintApp from '../components/blueprint/BlueprintApp';
+import siteContent from '../content-in/site.json';
+import { withBase } from '../lib/base';
+---
+
+<Base title="Blueprint" description={siteContent.blueprint.intro} activeTab="blueprint">
+  <section class="hm-container bp-page">
+    <header class="bp-header">
+      <div class="bp-header-top">
+        <div style="display: grid; gap: 8px;">
+          <h1 class="bp-title">{siteContent.blueprint.title}</h1>
+          <p class="bp-intro">{siteContent.blueprint.intro}</p>
+        </div>
+        <span class="bp-meta-pill">
+          <span class="bp-meta-dot" aria-hidden="true"></span>
+          <span class="hm-mono">35 parts</span>
+        </span>
+      </div>
+    </header>
+
+    <BlueprintApp client:load />
+
+    <noscript>
+      <div class="hm-diagram-frame">
+        <img
+          src={withBase('architecture.svg')}
+          alt="Reference architecture diagram with 35 parts"
+          width="778"
+          height="462"
+        />
+      </div>
+      <p style="color: var(--ink-muted); font-size: 0.9rem; margin-top: 8px;">
+        Enable JavaScript to inspect individual parts, walk the guided tour, and filter parts for your system.
+      </p>
+    </noscript>
+  </section>
+</Base>

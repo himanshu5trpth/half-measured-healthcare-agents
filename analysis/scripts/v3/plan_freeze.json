@@ -1,0 +1,11 @@
+{
+ "frozen_utc": "2026-12-25T19:35:10",
+ "note": "Local record made before the first run on real outcomes. It is not a public registration.",
+ "files": {
+  "tasks/plan.md": "019fb11d89cdc00557c5d847276d2e1e1961fc52b90c0b31485e22e4645443ae",
+  "Analysis/v3/common.py": "b05cf3509ee6ab99b0472bf1ac0e77ac120ea2584fa28c9cbdc517fc7a909f1c",
+  "Analysis/v3/analysis.py": "7f195ecc1c6ea2944e99dfb22052ce31d7caa9c460d442e0792fdd8015dfb3b6",
+  "Agentic_Healthcare_Papers.xlsx": "2e09c68721c322996c5e4eb17ea9fbd745ebfafa02984aeeae120e4e81a1817a",
+  "Agentic_Healthcare_Papers.backup-2026-09-28.xlsx": "3bf6f7ead124936fdb6d9f9fa01da0857a61c625d7fed3d67af3280f22f33980"
+ }
+}

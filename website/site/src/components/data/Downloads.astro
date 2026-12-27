@@ -1,0 +1,107 @@
+---
+import { statSync } from 'node:fs';
+import siteContent from '../../content-in/site.json';
+import { withBase } from '../../lib/base';
+
+// The addresses stand in content/site.json. An empty one shows "Not yet linked"
+const places = [
+  { id: 'github', title: 'GitHub', url: siteContent.release.github, desc: 'The code of this website and of the analysis.' },
+  { id: 'huggingface', title: 'Hugging Face', url: siteContent.release.huggingface, desc: 'The data as a dataset for programs.' },
+];
+
+const files = [
+  {
+    id: 'everything',
+    title: 'Everything in one file',
+    names: ['everything.zip'],
+    desc: 'All files of this list in one folder, with a short guide.',
+  },
+  {
+    id: 'all-records',
+    title: 'All 206 records',
+    names: ['healthcare_agents_all_206_records.xlsx'],
+    desc: 'The full study sheet. Green rows were accepted, red rows were not, and one column gives the reason. It also holds the search query of each record.',
+  },
+  {
+    id: 'studies',
+    title: 'The 147 studies',
+    names: ['healthcare_agents_147.xlsx', 'healthcare_agents_147.csv', 'studies.json'],
+    desc: 'The clean table behind this site, one row for each accepted study. A second sheet in the Excel file explains each column.',
+  },
+  {
+    id: 'notebook',
+    title: 'Notebook for the graphs',
+    names: ['graphs_notebook.zip'],
+    desc: 'A Jupyter notebook with its data. Run it, and it draws 22 graphs of the paper again as PDF and PNG.',
+  },
+  {
+    id: 'results',
+    title: 'Statistical results',
+    names: ['statistical_results.xlsx'],
+    desc: 'Each estimate with its interval and method, the 253 links between features, and the 288 versions of the main comparison.',
+  },
+  {
+    id: 'figures',
+    title: 'Numbers behind the figures',
+    names: ['figure_numbers.zip'],
+    desc: 'One small JSON file for each figure.',
+  },
+  {
+    id: 'codebook',
+    title: 'What each column means',
+    names: ['codebook_fields.json'],
+    desc: 'Name, group, type, and meaning of the columns, for programs and assistants.',
+  },
+];
+
+// Sizes are read when the site is built
+const size = (name: string) => {
+  const kb = statSync(`public/download/${name}`).size / 1024;
+  return kb < 1000 ? `${Math.round(kb)} KB` : `${(kb / 1024).toFixed(1)} MB`;
+};
+const ext = (name: string) => ({ xlsx: 'Excel' })[name.split('.').pop()!] ?? name.split('.').pop()!.toUpperCase();
+---
+
+<div class="hm-downloads-grid" data-testid="downloads-grid">
+  {files.map((item) => (
+    <article class="hm-download-card">
+      <div>
+        <h3 class="hm-download-title">{item.title}</h3>
+        <p class="hm-download-desc">{item.desc}</p>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+        {item.names.map((name) => (
+          <a
+            class="hm-btn hm-btn-sm"
+            href={withBase(`download/${name}`)}
+            download={name}
+            data-testid={`download-${item.id}`}
+          >
+            {ext(name)}, {size(name)}
+          </a>
+        ))}
+      </div>
+    </article>
+  ))}
+
+  {places.map((p) => (
+    <article class="hm-download-card is-info" data-testid={`info-${p.id}`}>
+      <div>
+        <h3 class="hm-download-title">{p.title}</h3>
+        <p class="hm-download-desc">{p.desc}</p>
+      </div>
+      {p.url ? (
+        <a class="hm-btn hm-btn-sm" href={p.url} target="_blank" rel="noopener">Open {p.title}</a>
+      ) : (
+        <span class="hm-kbd">Not yet linked</span>
+      )}
+    </article>
+  ))}
+</div>
+
+<p style="color: var(--ink-muted); margin-top: 14px;" data-testid="license-note">
+  Data, texts, and figures are under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, so you may use
+  them if you name the authors and this work. The code is under{' '}
+  <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>. The papers of the 147 studies belong to their authors
+  and publishers.
+</p>

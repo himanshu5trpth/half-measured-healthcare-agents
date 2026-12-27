@@ -1,0 +1,170 @@
+{
+ "byTask": [
+  [
+   "Diagnosis",
+   "Acts after approval",
+   1
+  ],
+  [
+   "Diagnosis",
+   "Bounded action",
+   11
+  ],
+  [
+   "Diagnosis",
+   "Only advises",
+   29
+  ],
+  [
+   "Documentation",
+   "Bounded action",
+   3
+  ],
+  [
+   "Documentation",
+   "Only advises",
+   11
+  ],
+  [
+   "Patient engagement",
+   "Acts after approval",
+   2
+  ],
+  [
+   "Patient engagement",
+   "Bounded action",
+   5
+  ],
+  [
+   "Patient engagement",
+   "Only advises",
+   14
+  ],
+  [
+   "Question answering",
+   "Acts after approval",
+   1
+  ],
+  [
+   "Question answering",
+   "Bounded action",
+   2
+  ],
+  [
+   "Question answering",
+   "Only advises",
+   13
+  ],
+  [
+   "Research",
+   "Acts after approval",
+   1
+  ],
+  [
+   "Research",
+   "Bounded action",
+   3
+  ],
+  [
+   "Research",
+   "Fully autonomous",
+   2
+  ],
+  [
+   "Research",
+   "Only advises",
+   4
+  ],
+  [
+   "Risk prediction",
+   "Acts after approval",
+   1
+  ],
+  [
+   "Risk prediction",
+   "Bounded action",
+   5
+  ],
+  [
+   "Risk prediction",
+   "Only advises",
+   9
+  ],
+  [
+   "Treatment planning",
+   "Bounded action",
+   1
+  ],
+  [
+   "Treatment planning",
+   "Only advises",
+   12
+  ],
+  [
+   "Workflow",
+   "Bounded action",
+   13
+  ],
+  [
+   "Workflow",
+   "Only advises",
+   3
+  ]
+ ],
+ "rights": [
+  [
+   "Calls outside systems",
+   119
+  ],
+  [
+   "Needs permissions",
+   47
+  ],
+  [
+   "Can take a step that cannot be undone",
+   6
+  ]
+ ],
+ "pathToHuman": [
+  [
+   "Only advises",
+   {
+    "k": 30,
+    "n": 95,
+    "share": 0.3158,
+    "lo": 0.231,
+    "hi": 0.4149
+   }
+  ],
+  [
+   "Acts after approval",
+   {
+    "k": 6,
+    "n": 6,
+    "share": 1.0,
+    "lo": 0.6097,
+    "hi": 1.0
+   }
+  ],
+  [
+   "Bounded action",
+   {
+    "k": 20,
+    "n": 43,
+    "share": 0.4651,
+    "lo": 0.3251,
+    "hi": 0.6108
+   }
+  ],
+  [
+   "Fully autonomous",
+   {
+    "k": 1,
+    "n": 2,
+    "share": 0.5,
+    "lo": 0.0945,
+    "hi": 0.9055
+   }
+  ]
+ ]
+}

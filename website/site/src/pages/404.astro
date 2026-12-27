@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import { withBase } from '../lib/base';
+import '../components/data/data.css';
+---
+
+<Base title="Page not found" description="This page does not exist on this site.">
+  <div class="hm-container hm-404">
+    <span class="hm-kbd">404</span>
+    <h1 style="font-size: var(--text-3xl);">Page not found</h1>
+    <p style="color: var(--ink-muted); font-size: 1.02rem;">
+      That address does not match any page in this review. Open one of the five main sections below, or press <span class="hm-kbd">Ctrl K</span> to search studies, blueprint parts, and figures.
+    </p>
+    <div class="hm-404-links">
+      <a class="hm-btn hm-btn-primary" href={withBase('')} data-tab-link="true">Play</a>
+      <a class="hm-btn" href={withBase('blueprint/')} data-tab-link="true">Blueprint</a>
+      <a class="hm-btn" href={withBase('results/')} data-tab-link="true">Results</a>
+      <a class="hm-btn" href={withBase('data/')} data-tab-link="true">Data</a>
+      <a class="hm-btn" href={withBase('about/')} data-tab-link="true">About</a>
+      <button type="button" class="hm-btn" data-open-search="true">Search</button>
+    </div>
+  </div>
+</Base>

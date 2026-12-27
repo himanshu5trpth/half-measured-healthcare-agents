@@ -1,0 +1,37 @@
+parts,studies with both
+Memory + Planning,71
+Memory + Tools and API,79
+Memory + Real Patient Data,59
+Memory + Expert Review,38
+Memory + Prospective Data,15
+Memory + Path to a Human,42
+Memory + Named Rule,14
+Memory + Maintenance,18
+Planning + Tools and API,85
+Planning + Real Patient Data,72
+Planning + Expert Review,47
+Planning + Prospective Data,16
+Planning + Path to a Human,47
+Planning + Named Rule,16
+Planning + Maintenance,19
+Tools and API + Real Patient Data,75
+Tools and API + Expert Review,47
+Tools and API + Prospective Data,19
+Tools and API + Path to a Human,48
+Tools and API + Named Rule,16
+Tools and API + Maintenance,23
+Real Patient Data + Expert Review,48
+Real Patient Data + Prospective Data,16
+Real Patient Data + Path to a Human,36
+Real Patient Data + Named Rule,16
+Real Patient Data + Maintenance,12
+Expert Review + Prospective Data,16
+Expert Review + Path to a Human,32
+Expert Review + Named Rule,12
+Expert Review + Maintenance,12
+Prospective Data + Path to a Human,11
+Prospective Data + Named Rule,3
+Prospective Data + Maintenance,2
+Path to a Human + Named Rule,16
+Path to a Human + Maintenance,14
+Named Rule + Maintenance,9

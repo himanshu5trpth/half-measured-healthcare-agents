@@ -1,0 +1,69 @@
+{
+ "groups": [
+  [
+   "All studies",
+   147,
+   118,
+   23,
+   6
+  ],
+  [
+   "Acts on its own",
+   45,
+   31,
+   11,
+   3
+  ],
+  [
+   "Advises or asks for approval",
+   101,
+   87,
+   11,
+   3
+  ],
+  [
+   "Prospective data or pilot",
+   20,
+   18,
+   1,
+   1
+  ]
+ ],
+ "levels": [
+  "No mention found",
+  "Names the need",
+  "Built, measured, or specified"
+ ],
+ "parts": [
+  [
+   "Watch performance or drift",
+   3,
+   9
+  ],
+  [
+   "Update knowledge",
+   2,
+   7
+  ],
+  [
+   "Update model or software",
+   1,
+   10
+  ],
+  [
+   "Version and change control",
+   1,
+   5
+  ],
+  [
+   "Handle incidents",
+   0,
+   1
+  ],
+  [
+   "Retire the system",
+   0,
+   1
+  ]
+ ]
+}

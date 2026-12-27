@@ -1,0 +1,51 @@
+---
+import Base from '../layouts/Base.astro';
+import siteContent from '../content-in/site.json';
+import '../components/data/data.css';
+import DataExplorer from '../components/data/DataExplorer';
+import Checklist from '../components/data/Checklist';
+import AskPrompt from '../components/data/AskPrompt.astro';
+import Downloads from '../components/data/Downloads.astro';
+---
+
+<Base
+  title="Data"
+  description={siteContent.data.intro}
+  activeTab="data"
+>
+  <div class="hm-container">
+    <section class="hm-data-hero">
+      <h1>{siteContent.data.title}</h1>
+      <p class="hm-data-lead">{siteContent.data.intro}</p>
+      <p class="hm-data-caveat">{siteContent.data.caveat}</p>
+
+      <nav class="hm-subnav" aria-label="Data sections">
+        <a href="#table">Table (147 studies)</a>
+        <a href="#checklist">15-question checklist</a>
+        <a href="#ask">Ask an assistant</a>
+        <a href="#downloads">Downloads</a>
+      </nav>
+    </section>
+
+    <section id="table" class="hm-data-section" aria-label="Study table">
+      <DataExplorer client:load />
+    </section>
+
+    <section id="checklist" class="hm-data-section" aria-label="15-question checklist">
+      <Checklist client:visible />
+    </section>
+
+    <section id="ask" class="hm-data-section" aria-labelledby="ask-title">
+      <h2 id="ask-title" style="font-size: var(--text-2xl); margin-bottom: 8px;">Ask Claude or ChatGPT or other agents about these studies</h2>
+      <AskPrompt />
+    </section>
+
+    <section id="downloads" class="hm-data-section" aria-label="Downloads">
+      <h2 style="font-size: var(--text-2xl); margin-bottom: 8px;">Downloads</h2>
+      <p style="color: var(--ink-muted);">
+        The data, the results, and the graphs of this review, so that you can check our work.
+      </p>
+      <Downloads />
+    </section>
+  </div>
+</Base>

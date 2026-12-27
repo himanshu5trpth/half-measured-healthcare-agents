@@ -1,0 +1,111 @@
+{
+ "title": "15 questions for any healthcare agent",
+ "intro": "Use it for a paper, a product, or your own system.",
+ "options": [
+  "Reported",
+  "Not reported",
+  "Does not apply",
+  "Unsure"
+ ],
+ "caveat": "The list shows what is reported. It gives no score and no certificate.",
+ "noteOnMaintenance": "The last question counts 29 studies that address maintenance. Six of them built, measured, or specified a part.",
+ "items": [
+  {
+   "position": 0,
+   "question": "Does it name a standard link to hospital data?",
+   "group": "Data and context",
+   "studies": 15
+  },
+  {
+   "position": 1,
+   "question": "Does the system itself check consent?",
+   "group": "Data and context",
+   "studies": 1
+  },
+  {
+   "position": 2,
+   "question": "Is information kept beyond one call?",
+   "group": "Agent core",
+   "studies": 95
+  },
+  {
+   "position": 3,
+   "question": "Does a separate step check the output?",
+   "group": "Agent core",
+   "studies": 42
+  },
+  {
+   "position": 4,
+   "question": "Are system permissions required?",
+   "group": "Action gate",
+   "studies": 47
+  },
+  {
+   "position": 5,
+   "question": "Does a person approve before the system acts?",
+   "group": "Action gate",
+   "studies": 6
+  },
+  {
+   "position": 6,
+   "question": "Can a case reach a person who decides?",
+   "group": "Human review",
+   "studies": 57
+  },
+  {
+   "position": 7,
+   "question": "Did experts judge the output?",
+   "group": "Human review",
+   "studies": 60
+  },
+  {
+   "position": 8,
+   "question": "Is a rule built into the system or its setting?",
+   "group": "Governance",
+   "studies": 11
+  },
+  {
+   "position": 9,
+   "question": "Is there a log to follow a decision?",
+   "group": "Governance",
+   "studies": 15
+  },
+  {
+   "position": 10,
+   "question": "Was it tested on a benchmark or simulation?",
+   "group": "Assurance loop",
+   "studies": 87
+  },
+  {
+   "position": 11,
+   "question": "Did it run in shadow mode?",
+   "group": "Assurance loop",
+   "studies": 0
+  },
+  {
+   "position": 12,
+   "question": "Was it tested on prospective data?",
+   "group": "Assurance loop",
+   "studies": 19
+  },
+  {
+   "position": 13,
+   "question": "Was there a pilot?",
+   "group": "Assurance loop",
+   "studies": 14
+  },
+  {
+   "position": 14,
+   "question": "Does the study address maintenance?",
+   "group": "Maintenance",
+   "studies": 29
+  }
+ ],
+ "examples": [
+  30,
+  82,
+  149,
+  151,
+  207
+ ]
+}

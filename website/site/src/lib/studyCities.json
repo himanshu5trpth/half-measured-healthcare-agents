@@ -1,0 +1,950 @@
+{
+"note": "City of the first author, one for each study. List of the authors (Paper_Locations.xlsx), checked against the addresses in the papers.",
+"cities": [
+{
+"city": "Beijing",
+"country": "China",
+"lat": 39.91,
+"lon": 116.4,
+"studies": [
+52,
+55,
+58,
+62,
+63,
+106,
+116
+]
+},
+{
+"city": "Boston",
+"country": "USA",
+"lat": 42.36,
+"lon": -71.06,
+"studies": [
+34,
+81,
+143,
+173,
+187
+]
+},
+{
+"city": "New York",
+"country": "USA",
+"lat": 40.71,
+"lon": -74.01,
+"studies": [
+48,
+83,
+195,
+201,
+204
+]
+},
+{
+"city": "Shanghai",
+"country": "China",
+"lat": 31.22,
+"lon": 121.46,
+"studies": [
+20,
+36,
+50,
+119,
+196
+]
+},
+{
+"city": "Guangzhou",
+"country": "China",
+"lat": 23.12,
+"lon": 113.25,
+"studies": [
+26,
+40,
+108,
+194
+]
+},
+{
+"city": "Philadelphia",
+"country": "USA",
+"lat": 39.95,
+"lon": -75.16,
+"studies": [
+22,
+53,
+77,
+127
+]
+},
+{
+"city": "Ann Arbor",
+"country": "USA",
+"lat": 42.28,
+"lon": -83.74,
+"studies": [
+27,
+174,
+177
+]
+},
+{
+"city": "Chengdu",
+"country": "China",
+"lat": 30.67,
+"lon": 104.07,
+"studies": [
+18,
+54,
+198
+]
+},
+{
+"city": "Gainesville",
+"country": "USA",
+"lat": 29.65,
+"lon": -82.32,
+"studies": [
+78,
+95,
+205
+]
+},
+{
+"city": "Hangzhou",
+"country": "China",
+"lat": 30.29,
+"lon": 120.16,
+"studies": [
+43,
+109,
+128
+]
+},
+{
+"city": "Urbana-Champaign",
+"country": "USA",
+"lat": 40.11,
+"lon": -88.21,
+"studies": [
+14,
+97,
+191
+]
+},
+{
+"city": "Abu Dhabi",
+"country": "UAE",
+"lat": 24.45,
+"lon": 54.4,
+"studies": [
+45,
+170
+]
+},
+{
+"city": "Atlanta",
+"country": "USA",
+"lat": 33.75,
+"lon": -84.39,
+"studies": [
+4,
+107
+]
+},
+{
+"city": "Dallas",
+"country": "USA",
+"lat": 32.78,
+"lon": -96.8,
+"studies": [
+90,
+148
+]
+},
+{
+"city": "Hong Kong",
+"country": "Hong Kong",
+"lat": 22.27,
+"lon": 114.13,
+"studies": [
+46,
+179
+]
+},
+{
+"city": "Hyderabad",
+"country": "India",
+"lat": 17.38,
+"lon": 78.46,
+"studies": [
+79,
+153
+]
+},
+{
+"city": "Nanjing",
+"country": "China",
+"lat": 32.06,
+"lon": 118.78,
+"studies": [
+16,
+60
+]
+},
+{
+"city": "Seattle",
+"country": "USA",
+"lat": 47.61,
+"lon": -122.33,
+"studies": [
+202,
+206
+]
+},
+{
+"city": "Singapore",
+"country": "Singapore",
+"lat": 1.29,
+"lon": 103.85,
+"studies": [
+10,
+30
+]
+},
+{
+"city": "Toronto",
+"country": "Canada",
+"lat": 43.71,
+"lon": -79.4,
+"studies": [
+51,
+117
+]
+},
+{
+"city": "Troy",
+"country": "USA",
+"lat": 42.73,
+"lon": -73.69,
+"studies": [
+19,
+64
+]
+},
+{
+"city": "Wuhan",
+"country": "China",
+"lat": 30.58,
+"lon": 114.27,
+"studies": [
+3,
+167
+]
+},
+{
+"city": "Amherst",
+"country": "USA",
+"lat": 42.38,
+"lon": -72.52,
+"studies": [
+118
+]
+},
+{
+"city": "Amritapuri",
+"country": "India",
+"lat": 9.09,
+"lon": 76.49,
+"studies": [
+74
+]
+},
+{
+"city": "Amsterdam",
+"country": "Netherlands",
+"lat": 52.37,
+"lon": 4.89,
+"studies": [
+180
+]
+},
+{
+"city": "Ariana",
+"country": "Tunisia",
+"lat": 36.86,
+"lon": 10.19,
+"studies": [
+72
+]
+},
+{
+"city": "Austin",
+"country": "USA",
+"lat": 30.27,
+"lon": -97.74,
+"studies": [
+82
+]
+},
+{
+"city": "Baltimore",
+"country": "USA",
+"lat": 39.29,
+"lon": -76.61,
+"studies": [
+57
+]
+},
+{
+"city": "Bedford",
+"country": "USA",
+"lat": 32.84,
+"lon": -97.14,
+"studies": [
+44
+]
+},
+{
+"city": "Bethesda",
+"country": "USA",
+"lat": 38.98,
+"lon": -77.1,
+"studies": [
+56
+]
+},
+{
+"city": "Canterbury",
+"country": "UK",
+"lat": 51.28,
+"lon": 1.08,
+"studies": [
+181
+]
+},
+{
+"city": "Carmel",
+"country": "USA",
+"lat": 39.98,
+"lon": -86.12,
+"studies": [
+91
+]
+},
+{
+"city": "Changsha",
+"country": "China",
+"lat": 28.23,
+"lon": 112.94,
+"studies": [
+166
+]
+},
+{
+"city": "Chicago",
+"country": "USA",
+"lat": 41.85,
+"lon": -87.65,
+"studies": [
+207
+]
+},
+{
+"city": "College Park",
+"country": "USA",
+"lat": 38.98,
+"lon": -76.94,
+"studies": [
+86
+]
+},
+{
+"city": "Cologne",
+"country": "Germany",
+"lat": 50.93,
+"lon": 6.95,
+"studies": [
+197
+]
+},
+{
+"city": "Daejeon",
+"country": "South Korea",
+"lat": 36.35,
+"lon": 127.38,
+"studies": [
+175
+]
+},
+{
+"city": "Dijon",
+"country": "France",
+"lat": 47.31,
+"lon": 5.01,
+"studies": [
+71
+]
+},
+{
+"city": "Dresden",
+"country": "Germany",
+"lat": 51.05,
+"lon": 13.74,
+"studies": [
+199
+]
+},
+{
+"city": "Dublin",
+"country": "Ireland",
+"lat": 53.35,
+"lon": -6.26,
+"studies": [
+61
+]
+},
+{
+"city": "Elâzığ",
+"country": "Turkiye",
+"lat": 38.67,
+"lon": 39.22,
+"studies": [
+11
+]
+},
+{
+"city": "Esch-sur-Alzette",
+"country": "Luxembourg",
+"lat": 49.5,
+"lon": 5.98,
+"studies": [
+35
+]
+},
+{
+"city": "Fargo",
+"country": "USA",
+"lat": 46.88,
+"lon": -96.79,
+"studies": [
+126
+]
+},
+{
+"city": "Galway",
+"country": "Ireland",
+"lat": 53.27,
+"lon": -9.05,
+"studies": [
+1
+]
+},
+{
+"city": "Gharaun",
+"country": "India",
+"lat": 30.77,
+"lon": 76.58,
+"studies": [
+113
+]
+},
+{
+"city": "Grand Forks",
+"country": "USA",
+"lat": 47.93,
+"lon": -97.03,
+"studies": [
+7
+]
+},
+{
+"city": "Hefei",
+"country": "China",
+"lat": 31.86,
+"lon": 117.28,
+"studies": [
+115
+]
+},
+{
+"city": "Heidelberg",
+"country": "Germany",
+"lat": 49.41,
+"lon": 8.69,
+"studies": [
+200
+]
+},
+{
+"city": "Henderson",
+"country": "USA",
+"lat": 36.06,
+"lon": -115.05,
+"studies": [
+21
+]
+},
+{
+"city": "Ho Chi Minh City",
+"country": "Vietnam",
+"lat": 10.82,
+"lon": 106.63,
+"studies": [
+67
+]
+},
+{
+"city": "Hoboken",
+"country": "USA",
+"lat": 40.74,
+"lon": -74.03,
+"studies": [
+84
+]
+},
+{
+"city": "Huzhou",
+"country": "China",
+"lat": 30.87,
+"lon": 120.1,
+"studies": [
+41
+]
+},
+{
+"city": "Irvine",
+"country": "USA",
+"lat": 33.68,
+"lon": -117.83,
+"studies": [
+176
+]
+},
+{
+"city": "Ithaca",
+"country": "USA",
+"lat": 42.44,
+"lon": -76.5,
+"studies": [
+42
+]
+},
+{
+"city": "Kent",
+"country": "USA",
+"lat": 41.15,
+"lon": -81.36,
+"studies": [
+154
+]
+},
+{
+"city": "Kharkiv",
+"country": "Ukraine",
+"lat": 49.98,
+"lon": 36.25,
+"studies": [
+37
+]
+},
+{
+"city": "Khon Kaen",
+"country": "Thailand",
+"lat": 16.45,
+"lon": 102.83,
+"studies": [
+158
+]
+},
+{
+"city": "Kochi",
+"country": "India",
+"lat": 9.93,
+"lon": 76.27,
+"studies": [
+125
+]
+},
+{
+"city": "Lahore",
+"country": "Pakistan",
+"lat": 31.56,
+"lon": 74.35,
+"studies": [
+76
+]
+},
+{
+"city": "Las Vegas",
+"country": "USA",
+"lat": 36.17,
+"lon": -115.14,
+"studies": [
+168
+]
+},
+{
+"city": "Los Angeles",
+"country": "USA",
+"lat": 34.05,
+"lon": -118.24,
+"studies": [
+101
+]
+},
+{
+"city": "Macau",
+"country": "China",
+"lat": 22.2,
+"lon": 113.55,
+"studies": [
+75
+]
+},
+{
+"city": "Madison",
+"country": "USA",
+"lat": 44.01,
+"lon": -97.11,
+"studies": [
+87
+]
+},
+{
+"city": "Madrid",
+"country": "Spain",
+"lat": 40.42,
+"lon": -3.7,
+"studies": [
+24
+]
+},
+{
+"city": "Melbourne",
+"country": "Australia",
+"lat": -37.81,
+"lon": 144.96,
+"studies": [
+141
+]
+},
+{
+"city": "Mountain View",
+"country": "USA",
+"lat": 37.39,
+"lon": -122.08,
+"studies": [
+193
+]
+},
+{
+"city": "Munich",
+"country": "Germany",
+"lat": 48.14,
+"lon": 11.58,
+"studies": [
+155
+]
+},
+{
+"city": "Naples",
+"country": "Italy",
+"lat": 40.85,
+"lon": 14.27,
+"studies": [
+147
+]
+},
+{
+"city": "Nashville",
+"country": "USA",
+"lat": 36.17,
+"lon": -86.78,
+"studies": [
+9
+]
+},
+{
+"city": "New Haven",
+"country": "USA",
+"lat": 41.31,
+"lon": -72.93,
+"studies": [
+203
+]
+},
+{
+"city": "Newcastle-under-Lyme",
+"country": "UK",
+"lat": 53.0,
+"lon": -2.23,
+"studies": [
+33
+]
+},
+{
+"city": "Novara",
+"country": "Italy",
+"lat": 45.45,
+"lon": 8.62,
+"studies": [
+2
+]
+},
+{
+"city": "Oxford",
+"country": "UK",
+"lat": 51.75,
+"lon": -1.26,
+"studies": [
+142
+]
+},
+{
+"city": "Palo Alto",
+"country": "USA",
+"lat": 37.44,
+"lon": -122.14,
+"studies": [
+29
+]
+},
+{
+"city": "Pathum Thani",
+"country": "Thailand",
+"lat": 14.01,
+"lon": 100.53,
+"studies": [
+151
+]
+},
+{
+"city": "Pilāni",
+"country": "India",
+"lat": 28.37,
+"lon": 75.6,
+"studies": [
+149
+]
+},
+{
+"city": "Rabat",
+"country": "Morocco",
+"lat": 33.98,
+"lon": -6.87,
+"studies": [
+68
+]
+},
+{
+"city": "Rome",
+"country": "Italy",
+"lat": 41.89,
+"lon": 12.51,
+"studies": [
+138
+]
+},
+{
+"city": "Russellville",
+"country": "USA",
+"lat": 35.3,
+"lon": -93.14,
+"studies": [
+25
+]
+},
+{
+"city": "Safi",
+"country": "Morocco",
+"lat": 32.3,
+"lon": -9.24,
+"studies": [
+159
+]
+},
+{
+"city": "Salerno",
+"country": "Italy",
+"lat": 40.68,
+"lon": 14.77,
+"studies": [
+169
+]
+},
+{
+"city": "San Diego",
+"country": "USA",
+"lat": 32.72,
+"lon": -117.16,
+"studies": [
+49
+]
+},
+{
+"city": "San Francisco",
+"country": "USA",
+"lat": 37.77,
+"lon": -122.42,
+"studies": [
+192
+]
+},
+{
+"city": "San Jose",
+"country": "USA",
+"lat": 37.34,
+"lon": -121.89,
+"studies": [
+23
+]
+},
+{
+"city": "Seoul",
+"country": "South Korea",
+"lat": 37.57,
+"lon": 126.98,
+"studies": [
+69
+]
+},
+{
+"city": "Sheffield",
+"country": "UK",
+"lat": 53.38,
+"lon": -1.47,
+"studies": [
+136
+]
+},
+{
+"city": "Shenyang",
+"country": "China",
+"lat": 41.79,
+"lon": 123.43,
+"studies": [
+152
+]
+},
+{
+"city": "Stanford",
+"country": "USA",
+"lat": 37.42,
+"lon": -122.17,
+"studies": [
+178
+]
+},
+{
+"city": "Sydney",
+"country": "Australia",
+"lat": -33.87,
+"lon": 151.21,
+"studies": [
+5
+]
+},
+{
+"city": "Tampere",
+"country": "Finland",
+"lat": 61.5,
+"lon": 23.79,
+"studies": [
+12
+]
+},
+{
+"city": "Trento",
+"country": "Italy",
+"lat": 46.07,
+"lon": 11.12,
+"studies": [
+39
+]
+},
+{
+"city": "Tuscaloosa",
+"country": "USA",
+"lat": 33.21,
+"lon": -87.57,
+"studies": [
+8
+]
+},
+{
+"city": "Viana do Castelo",
+"country": "Portugal",
+"lat": 41.9,
+"lon": -8.51,
+"studies": [
+59
+]
+},
+{
+"city": "Waltham",
+"country": "USA",
+"lat": 42.38,
+"lon": -71.24,
+"studies": [
+31
+]
+},
+{
+"city": "Waterloo",
+"country": "Canada",
+"lat": 43.47,
+"lon": -80.52,
+"studies": [
+114
+]
+},
+{
+"city": "West Lafayette",
+"country": "USA",
+"lat": 40.43,
+"lon": -86.91,
+"studies": [
+15
+]
+},
+{
+"city": "Worcester",
+"country": "USA",
+"lat": 42.26,
+"lon": -71.8,
+"studies": [
+139
+]
+},
+{
+"city": "Zurich",
+"country": "Switzerland",
+"lat": 47.37,
+"lon": 8.55,
+"studies": [
+190
+]
+}
+],
+"countryOnly": [
+{
+"study": 17,
+"country": "USA"
+},
+{
+"study": 80,
+"country": "USA"
+},
+{
+"study": 140,
+"country": "USA"
+},
+{
+"study": 161,
+"country": "USA"
+}
+]
+}

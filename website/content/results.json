@@ -1,0 +1,328 @@
+{
+ "intro": "We read 147 studies of AI agents in healthcare. Here is what we found.",
+ "findings": [
+  {
+   "id": "gap",
+   "title": "They can do more than they can prove",
+   "simple": "On average, a study reports 71% of the abilities, 40% of the tests, and 25% of the safeguards that we count.",
+   "expert": "The means are unweighted shares of three parts each. The 95% intervals are 66 to 76, 34 to 46, and 21 to 30.",
+   "figure": "20_venn"
+  },
+  {
+   "id": "choices",
+   "title": "Try to break this result",
+   "simple": "Choose which parts count. The abilities stay ahead of the tests in 684 of 700 ways.",
+   "expert": "Three of seven abilities against three of six forms of testing give 35 times 20 choices.",
+   "figure": null
+  },
+  {
+   "id": "human",
+   "title": "Who can stop the agent?",
+   "simple": "Of 45 studies of agents that act, 24 describe no route to a person who decides. Only one describes a route and also has prospective data.",
+   "expert": "A described route is not a tested route.",
+   "figure": "15_oversight"
+  },
+  {
+   "id": "link",
+   "title": "More ability is not more safety",
+   "simple": "Studies with more abilities do not clearly report more tests and safety.",
+   "expert": "The exploratory rank correlation is 0.12 with a 95% interval from -0.04 to 0.27.",
+   "figure": "21_capability"
+  },
+  {
+   "id": "thin",
+   "title": "Good news on thin ice",
+   "simple": "Agents win 83 of 97 comparisons. Only 18 of these wins rest on real-world data, expert review, and a measure of uncertainty.",
+   "expert": "The comparison is with a system that is not an agent.",
+   "figure": "13_gains"
+  },
+  {
+   "id": "upkeep",
+   "title": "Hardly anyone waters the plant",
+   "simple": "Six studies built, measured, or specified a part of maintenance. Another 23 name the need, and in 118 we found no mention.",
+   "expert": "No study covers all six parts. Incident handling and retirement were never built.",
+   "figure": "17_maintenance"
+  },
+  {
+   "id": "teams",
+   "title": "One agent or many?",
+   "simple": "Prospective data appear in 5 of 90 studies with many agents and in 10 of 39 studies with one. But the two groups differ in year, use, and clinical partners. Once we account for that, the gap shrinks from 20 to 4 points and is no longer clear. So this does not show that one agent is better tested.",
+   "expert": "The raw gap is 20 points. After adjustment for year, use, and clinical affiliation it is 4 points with an interval from -15 to 5, so the difference is unclear.",
+   "figure": "23_primary"
+  },
+  {
+   "id": "shadow",
+   "title": "The missing step",
+   "simple": "We found no study that completed a shadow test, where the agent works beside the staff and nobody acts on it.",
+   "expert": "One study names it as future work.",
+   "figure": "28_wheel"
+  },
+  {
+   "id": "five",
+   "title": "Five studies come closest",
+   "simple": "Five of 147 studies have real-world data, expert review, a path to a human, and a named rule at the same time.",
+   "expert": "They are studies 30, 82, 149, 151, and 207. They have 3 to 7 of the 15 parts of the blueprint.",
+   "figure": "28_wheel"
+  }
+ ],
+ "figures": [
+  {
+   "id": "01_period",
+   "number": "Fig. 1",
+   "title": "A young and fast field",
+   "caption": "Search results by year and the 147 studies by design",
+   "suggestedForm": "bars",
+   "data": "data/figures/01_period.json",
+   "original": "assets/figures/01_period.svg"
+  },
+  {
+   "id": "02_lotus",
+   "number": "Fig. 2",
+   "title": "The whole survey in one flower",
+   "caption": "Nine parts in three groups",
+   "suggestedForm": "flower or petals, own svg",
+   "data": "data/figures/02_lotus.json",
+   "original": "assets/figures/02_lotus.svg"
+  },
+  {
+   "id": "03_agents",
+   "number": "Fig. 3",
+   "title": "How agents work together",
+   "caption": "Four ways of cooperating",
+   "suggestedForm": "animated diagram, own svg",
+   "data": "data/figures/03_agents.json",
+   "original": "assets/figures/03_agents.svg"
+  },
+  {
+   "id": "04_prisma",
+   "number": "Fig. 4",
+   "title": "From 206 papers to 147",
+   "caption": "Selection of the studies",
+   "suggestedForm": "flow or sankey",
+   "data": "data/figures/04_prisma.json",
+   "original": "assets/figures/04_prisma.svg"
+  },
+  {
+   "id": "05_taxonomy",
+   "number": "Fig. 5",
+   "title": "A map of the field",
+   "caption": "Five branches and 19 dimensions",
+   "suggestedForm": "collapsible tree or sunburst",
+   "data": "data/figures/05_taxonomy.json",
+   "original": "assets/figures/05_taxonomy.svg"
+  },
+  {
+   "id": "06_landscape",
+   "number": "Fig. 6",
+   "title": "Where agents are built and for what",
+   "caption": "Countries, medical domains, and tasks",
+   "suggestedForm": "map and bars",
+   "data": "data/figures/06_landscape.json",
+   "original": "assets/figures/06_landscape.svg"
+  },
+  {
+   "id": "07_inputs",
+   "number": "Fig. 7",
+   "title": "What agents read",
+   "caption": "Input data by type and by task",
+   "suggestedForm": "circular bars and bubble table",
+   "data": "data/figures/07_inputs.json",
+   "original": "assets/figures/07_inputs.svg"
+  },
+  {
+   "id": "08_models",
+   "number": "Fig. 8",
+   "title": "Which AI is inside",
+   "caption": "Model families, access, and size",
+   "suggestedForm": "heatmap and bars",
+   "data": "data/figures/08_models.json",
+   "original": "assets/figures/08_models.svg"
+  },
+  {
+   "id": "09_sets",
+   "number": "Fig. 9",
+   "title": "Abilities that travel together",
+   "caption": "Combinations of five abilities",
+   "suggestedForm": "overlaps plot",
+   "data": "data/figures/09_sets.json",
+   "original": "assets/figures/09_sets.svg"
+  },
+  {
+   "id": "10_autonomy",
+   "number": "Fig. 10",
+   "title": "How free are they?",
+   "caption": "Levels of autonomy by task, rights, and path to a human",
+   "suggestedForm": "heatmap and bars",
+   "data": "data/figures/10_autonomy.json",
+   "original": "assets/figures/10_autonomy.svg"
+  },
+  {
+   "id": "11_readiness",
+   "number": "Fig. 11",
+   "title": "How far did they get?",
+   "caption": "Stage, openness, and oversight",
+   "suggestedForm": "bars",
+   "data": "data/figures/11_readiness.json",
+   "original": "assets/figures/11_readiness.svg"
+  },
+  {
+   "id": "12_flow",
+   "number": "Fig. 12",
+   "title": "From the task to the proof",
+   "caption": "Task, freedom to act, and highest evidence",
+   "suggestedForm": "flow",
+   "data": "data/figures/12_flow.json",
+   "original": "assets/figures/12_flow.svg"
+  },
+  {
+   "id": "13_gains",
+   "number": "Fig. 13",
+   "title": "What stands behind a win",
+   "caption": "97 comparisons with a simpler system",
+   "suggestedForm": "sunburst and funnel",
+   "data": "data/figures/13_gains.json",
+   "original": "assets/figures/13_gains.svg"
+  },
+  {
+   "id": "14_failures",
+   "number": "Fig. 14",
+   "title": "What goes wrong",
+   "caption": "Types of failure and the effect of expert review",
+   "suggestedForm": "bars with intervals",
+   "data": "data/figures/14_failures.json",
+   "original": "assets/figures/14_failures.svg"
+  },
+  {
+   "id": "15_oversight",
+   "number": "Fig. 15",
+   "title": "Can a person step in?",
+   "caption": "45 agents that act, by path to a human and prospective data",
+   "suggestedForm": "four boxes, each study is a tile",
+   "data": "data/figures/15_oversight.json",
+   "original": "assets/figures/15_oversight.svg"
+  },
+  {
+   "id": "16_governance",
+   "number": "Fig. 16",
+   "title": "Laws and standards",
+   "caption": "Who names a rule",
+   "suggestedForm": "bars",
+   "data": "data/figures/16_governance.json",
+   "original": "assets/figures/16_governance.svg"
+  },
+  {
+   "id": "17_maintenance",
+   "number": "Fig. 17",
+   "title": "After the first day",
+   "caption": "Maintenance by group and by part",
+   "suggestedForm": "stacked bars",
+   "data": "data/figures/17_maintenance.json",
+   "original": "assets/figures/17_maintenance.svg"
+  },
+  {
+   "id": "18_ring",
+   "number": "Fig. 18",
+   "title": "147 studies in one ring",
+   "caption": "Each ray is a study and each ring is a part",
+   "suggestedForm": "own svg",
+   "data": "data/figures/18_ring.json",
+   "original": "assets/figures/18_ring.svg"
+  },
+  {
+   "id": "19_radar",
+   "number": "Fig. 19",
+   "title": "Eight tasks, eight fingerprints",
+   "caption": "Nine parts for each task",
+   "suggestedForm": "radar",
+   "data": "data/figures/19_radar.json",
+   "original": "assets/figures/19_radar.svg"
+  },
+  {
+   "id": "20_venn",
+   "number": "Fig. 20",
+   "title": "Can do, tested, and safe",
+   "caption": "Where the three groups meet, with all 147 names",
+   "suggestedForm": "own svg, three shapes",
+   "data": "data/figures/20_venn.json",
+   "original": "assets/figures/20_venn.svg"
+  },
+  {
+   "id": "21_capability",
+   "number": "Fig. 21",
+   "title": "Ability against safety",
+   "caption": "Two scores and four levels of risk",
+   "suggestedForm": "heatmap and lines",
+   "data": "data/figures/21_capability.json",
+   "original": "assets/figures/21_capability.svg"
+  },
+  {
+   "id": "22_atlas",
+   "number": "Fig. 22",
+   "title": "What goes with what",
+   "caption": "Links between 23 features",
+   "suggestedForm": "matrix",
+   "data": "data/figures/22_atlas.json",
+   "original": "assets/figures/22_atlas.svg"
+  },
+  {
+   "id": "23_primary",
+   "number": "Fig. 23",
+   "title": "One agent against many",
+   "caption": "The planned comparison under several conditions",
+   "suggestedForm": "bars and interval plot",
+   "data": "data/figures/23_primary.json",
+   "original": "assets/figures/23_primary.svg"
+  },
+  {
+   "id": "24_specification",
+   "number": "Fig. 24",
+   "title": "The same question, 288 times",
+   "caption": "The planned comparison under other choices",
+   "suggestedForm": "sorted intervals",
+   "data": "data/figures/24_specification.json",
+   "original": "assets/figures/24_specification.svg"
+  },
+  {
+   "id": "25_evidence",
+   "number": "Fig. 25",
+   "title": "Change over time",
+   "caption": "Highest evidence and trends with and without the ACM papers",
+   "suggestedForm": "stacked bars and lines",
+   "data": "data/figures/25_evidence.json",
+   "original": "assets/figures/25_evidence.svg"
+  },
+  {
+   "id": "26_gaps",
+   "number": "Fig. 26",
+   "title": "Do they talk about it?",
+   "caption": "Eight gaps and the search for a passage",
+   "suggestedForm": "bars and interval plot",
+   "data": "data/figures/26_gaps.json",
+   "original": "assets/figures/26_gaps.svg"
+  },
+  {
+   "id": "27_architecture",
+   "number": "Fig. 27",
+   "title": "The blueprint",
+   "caption": "Link to the Blueprint tab",
+   "suggestedForm": "link",
+   "data": null,
+   "original": "assets/figures/27_architecture.svg"
+  },
+  {
+   "id": "28_wheel",
+   "number": "Fig. 28",
+   "title": "How much of the blueprint exists",
+   "caption": "Studies for each of the 15 parts",
+   "suggestedForm": "wheel",
+   "data": "data/figures/28_wheel.json",
+   "original": "assets/figures/28_wheel.svg"
+  }
+ ],
+ "trendNote": "Trends are always shown with and without the ACM papers, since the ACM papers supply most studies from 2024.",
+ "builder": {
+  "title": "Make your own graph",
+  "intro": "Pick a question or choose your own columns.",
+  "caveat": "Small groups can mislead. Each graph shows the number of studies."
+ }
+}

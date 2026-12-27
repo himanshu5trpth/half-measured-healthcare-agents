@@ -1,0 +1,5 @@
+jupyterlab
+matplotlib>=3.8
+numpy
+pandas>=2.0
+openpyxl

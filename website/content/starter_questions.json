@@ -1,0 +1,72 @@
+[
+ {
+  "question": "Which tasks reach real patients?",
+  "chart": "stacked100",
+  "x": "task",
+  "y": null,
+  "z": "evidence"
+ },
+ {
+  "question": "Who can be stopped by a person?",
+  "chart": "grouped",
+  "x": "autonomy",
+  "y": null,
+  "z": "pathToHuman"
+ },
+ {
+  "question": "Do more abilities bring more safety?",
+  "chart": "scatter",
+  "x": "capabilityScore",
+  "y": "assuranceScore",
+  "z": "task"
+ },
+ {
+  "question": "Where do agents come from?",
+  "chart": "map",
+  "x": "countries",
+  "y": null,
+  "z": null
+ },
+ {
+  "question": "Which AI models do they use?",
+  "chart": "barh",
+  "x": "models",
+  "y": null,
+  "z": "modelAccess"
+ },
+ {
+  "question": "What goes wrong?",
+  "chart": "barh",
+  "x": "failureTypes",
+  "y": null,
+  "z": "design"
+ },
+ {
+  "question": "How did the field grow?",
+  "chart": "stacked",
+  "x": "year",
+  "y": null,
+  "z": "design"
+ },
+ {
+  "question": "Can do, tested, and safe in one triangle",
+  "chart": "ternary",
+  "x": "canDoShare",
+  "y": "testedShare",
+  "z": "safeShare"
+ },
+ {
+  "question": "How large are the tests?",
+  "chart": "strip",
+  "x": "evalUnit",
+  "y": "evalSize",
+  "z": "design"
+ },
+ {
+  "question": "Three scores in space",
+  "chart": "scatter3d",
+  "x": "capabilityScore",
+  "y": "assuranceScore",
+  "z": "blueprintParts"
+ }
+]

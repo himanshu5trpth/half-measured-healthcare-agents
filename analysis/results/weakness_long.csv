@@ -1,0 +1,1177 @@
+sno,weakness,applies,present,notes,text,multi,year,preprint,journal,clin,limsec
+1,No real patient data,True,False,True,True,1.0,2026,False,True,False,True
+2,No real patient data,False,True,False,True,1.0,2025,False,True,True,False
+3,No real patient data,False,True,False,False,1.0,2024,False,False,False,False
+4,No real patient data,True,False,False,False,,2025,False,False,False,False
+5,No real patient data,True,False,False,False,1.0,2025,False,False,False,False
+7,No real patient data,False,True,False,False,1.0,2025,False,False,False,False
+8,No real patient data,False,False,False,True,1.0,2026,False,False,True,False
+9,No real patient data,True,True,True,True,1.0,2025,False,False,True,False
+10,No real patient data,True,False,False,True,1.0,2026,False,True,False,False
+11,No real patient data,True,True,True,True,1.0,2025,False,True,False,True
+12,No real patient data,False,True,True,True,1.0,2025,False,False,False,False
+14,No real patient data,False,False,True,True,1.0,2025,False,False,False,True
+15,No real patient data,True,False,False,False,1.0,2025,False,False,False,False
+16,No real patient data,True,True,False,False,,2025,False,False,False,False
+17,No real patient data,False,True,True,True,1.0,2025,False,False,False,False
+18,No real patient data,False,True,True,False,,2025,False,False,False,False
+19,No real patient data,False,True,False,False,1.0,2024,False,False,False,True
+20,No real patient data,True,False,True,True,1.0,2026,False,True,False,False
+21,No real patient data,False,True,True,True,1.0,2026,False,False,False,False
+22,No real patient data,False,True,True,False,1.0,2026,False,False,False,False
+23,No real patient data,False,False,False,True,1.0,2026,False,False,False,False
+24,No real patient data,True,True,True,True,1.0,2026,False,False,False,False
+25,No real patient data,False,True,False,True,0.0,2026,False,False,False,False
+26,No real patient data,True,False,False,True,1.0,2026,False,False,False,False
+27,No real patient data,True,True,True,False,0.0,2026,False,False,False,False
+29,No real patient data,True,True,False,True,0.0,2026,False,True,False,False
+30,No real patient data,True,False,False,True,1.0,2026,False,True,True,False
+31,No real patient data,True,True,True,False,1.0,2026,False,False,False,False
+33,No real patient data,False,False,False,True,1.0,2026,False,False,True,True
+34,No real patient data,True,False,False,True,1.0,2026,False,True,True,False
+35,No real patient data,True,True,False,True,,2025,False,False,False,True
+36,No real patient data,True,False,False,True,1.0,2026,False,True,True,True
+37,No real patient data,True,False,True,True,1.0,2026,False,True,True,True
+39,No real patient data,True,True,True,True,1.0,2026,False,False,True,True
+40,No real patient data,True,False,False,True,0.0,2026,False,True,True,False
+41,No real patient data,True,False,False,True,1.0,2025,False,True,True,False
+42,No real patient data,True,False,True,True,0.0,2025,False,True,True,False
+43,No real patient data,True,False,False,True,0.0,2026,False,True,False,True
+44,No real patient data,True,False,True,True,1.0,2025,False,True,True,False
+45,No real patient data,True,False,False,True,1.0,2025,False,False,True,False
+46,No real patient data,True,False,False,False,0.0,2025,False,False,True,False
+48,No real patient data,False,False,True,True,1.0,2026,False,True,True,False
+49,No real patient data,True,True,True,True,1.0,2026,False,True,True,False
+50,No real patient data,True,False,True,True,1.0,2026,False,True,True,False
+51,No real patient data,True,True,True,True,1.0,2026,False,True,True,False
+52,No real patient data,False,False,False,True,1.0,2026,False,True,False,False
+53,No real patient data,True,False,True,True,1.0,2026,False,False,True,True
+54,No real patient data,True,False,True,True,1.0,2025,False,True,True,False
+55,No real patient data,False,True,True,True,1.0,2026,False,True,True,False
+56,No real patient data,True,False,True,False,0.0,2025,False,True,True,False
+57,No real patient data,True,False,True,True,1.0,2026,False,True,True,False
+58,No real patient data,False,False,False,True,1.0,2025,False,True,True,False
+59,No real patient data,True,False,False,True,0.0,2026,False,True,True,True
+60,No real patient data,False,True,True,True,1.0,2026,False,True,False,False
+61,No real patient data,True,True,True,True,1.0,2026,False,False,False,True
+62,No real patient data,False,False,True,True,1.0,2026,False,True,True,False
+63,No real patient data,True,False,False,True,0.0,2026,False,True,True,True
+64,No real patient data,True,False,False,True,0.0,2026,False,True,False,False
+67,No real patient data,True,False,False,True,1.0,2026,False,False,False,False
+68,No real patient data,True,False,False,False,0.0,2025,False,False,False,False
+69,No real patient data,True,False,False,False,1.0,2025,False,False,False,False
+71,No real patient data,True,True,True,True,1.0,2026,False,False,False,True
+72,No real patient data,True,True,False,True,0.0,2026,False,False,False,False
+74,No real patient data,False,False,True,True,1.0,2026,False,False,False,False
+75,No real patient data,False,False,True,True,,2026,False,True,False,True
+76,No real patient data,True,True,False,True,1.0,2026,False,True,False,True
+77,No real patient data,True,False,False,False,1.0,2026,True,False,True,False
+78,No real patient data,True,False,False,True,0.0,2026,True,False,True,False
+79,No real patient data,False,True,True,False,1.0,2026,True,False,True,False
+80,No real patient data,True,True,True,True,1.0,2026,True,False,False,True
+81,No real patient data,True,False,False,True,,2026,False,False,True,True
+82,No real patient data,False,False,False,True,,2026,False,True,True,True
+83,No real patient data,True,False,False,True,1.0,2026,False,False,False,True
+84,No real patient data,True,False,True,True,,2026,False,True,True,True
+86,No real patient data,False,False,False,True,,2026,False,False,False,False
+87,No real patient data,True,True,False,False,,2026,False,False,False,False
+90,No real patient data,False,True,True,True,1.0,2026,False,False,False,False
+91,No real patient data,True,True,True,False,1.0,2026,False,False,False,False
+95,No real patient data,True,True,True,True,0.0,2026,False,False,False,False
+97,No real patient data,True,True,True,True,1.0,2026,False,False,False,False
+101,No real patient data,False,False,False,False,1.0,2026,False,False,False,False
+106,No real patient data,True,False,False,True,1.0,2025,False,False,False,False
+107,No real patient data,True,False,True,True,,2025,False,False,True,True
+108,No real patient data,True,False,False,True,1.0,2025,False,False,False,False
+109,No real patient data,True,False,True,False,,2025,False,False,True,False
+113,No real patient data,False,True,False,True,1.0,2025,False,False,False,False
+114,No real patient data,False,True,False,True,1.0,2025,False,False,False,False
+115,No real patient data,True,False,True,True,1.0,2025,False,False,False,False
+116,No real patient data,True,False,False,False,1.0,2025,False,False,False,True
+117,No real patient data,True,False,False,True,,2025,False,True,False,True
+118,No real patient data,True,False,True,True,1.0,2025,False,False,False,False
+119,No real patient data,True,False,False,True,1.0,2025,False,False,False,False
+125,No real patient data,True,False,False,True,1.0,2025,False,False,False,False
+126,No real patient data,True,False,True,True,1.0,2025,False,False,False,False
+127,No real patient data,False,True,False,True,1.0,2025,False,False,False,False
+128,No real patient data,True,False,True,True,0.0,2025,False,True,True,False
+136,No real patient data,True,False,True,True,0.0,2025,False,False,False,False
+138,No real patient data,True,False,False,False,0.0,2025,False,False,False,False
+139,No real patient data,True,False,False,True,1.0,2025,False,True,True,False
+140,No real patient data,False,False,True,True,,2026,True,False,False,False
+141,No real patient data,True,True,True,True,1.0,2026,True,False,False,False
+142,No real patient data,False,True,False,False,0.0,2025,True,False,True,False
+143,No real patient data,True,False,True,True,1.0,2025,True,False,True,True
+147,No real patient data,False,True,True,True,1.0,2026,False,False,False,False
+148,No real patient data,True,False,True,True,1.0,2025,False,False,False,False
+149,No real patient data,True,False,False,True,0.0,2024,False,False,False,True
+151,No real patient data,True,False,True,True,1.0,2026,False,False,False,True
+152,No real patient data,True,False,False,True,1.0,2025,False,False,True,False
+153,No real patient data,False,False,False,True,1.0,2025,False,False,False,False
+154,No real patient data,True,True,True,False,0.0,2025,False,False,False,False
+155,No real patient data,True,False,False,True,1.0,2026,False,False,False,False
+158,No real patient data,True,True,True,True,1.0,2026,False,True,True,False
+159,No real patient data,True,False,True,True,1.0,2026,False,False,False,True
+161,No real patient data,False,True,True,True,1.0,2026,False,False,True,False
+166,No real patient data,True,False,False,False,1.0,2024,False,False,True,False
+167,No real patient data,True,True,True,False,1.0,2024,False,False,False,False
+168,No real patient data,True,False,False,False,0.0,2024,False,False,False,False
+169,No real patient data,False,True,True,True,1.0,2024,False,False,False,False
+170,No real patient data,False,True,True,True,1.0,2024,False,False,True,False
+173,No real patient data,True,True,False,True,0.0,2024,False,False,False,False
+174,No real patient data,True,False,False,True,0.0,2024,False,False,True,True
+175,No real patient data,True,False,False,True,0.0,2024,False,False,True,True
+176,No real patient data,True,False,False,True,0.0,2024,False,False,False,True
+177,No real patient data,True,False,False,True,,2024,False,True,False,True
+178,No real patient data,True,False,False,False,0.0,2024,False,True,True,True
+179,No real patient data,True,False,False,True,0.0,2024,False,True,True,False
+180,No real patient data,True,False,False,False,0.0,2024,False,False,False,False
+181,No real patient data,True,False,False,True,0.0,2024,False,False,False,True
+187,No real patient data,True,False,False,False,0.0,2024,False,False,True,False
+190,No real patient data,True,True,False,True,0.0,2024,False,False,False,False
+191,No real patient data,True,False,False,True,0.0,2026,False,True,True,False
+192,No real patient data,True,False,False,True,0.0,2026,False,True,False,False
+193,No real patient data,True,True,True,True,1.0,2026,False,True,False,False
+194,No real patient data,True,False,False,True,0.0,2026,False,True,True,False
+195,No real patient data,False,False,True,True,1.0,2026,False,True,False,False
+196,No real patient data,True,True,False,True,,2026,False,True,True,False
+197,No real patient data,False,False,False,False,1.0,2026,False,True,False,False
+198,No real patient data,True,False,True,True,,2026,False,True,True,True
+199,No real patient data,True,False,False,True,0.0,2026,False,True,True,False
+200,No real patient data,True,False,True,True,,2026,False,True,True,False
+201,No real patient data,True,False,False,False,1.0,2026,False,True,True,False
+202,No real patient data,False,True,False,True,0.0,2026,True,False,False,True
+203,No real patient data,False,False,False,False,0.0,2026,True,False,True,False
+204,No real patient data,True,False,True,True,0.0,2025,True,False,True,False
+205,No real patient data,True,False,False,True,1.0,2026,True,False,True,False
+206,No real patient data,False,False,True,True,1.0,2026,True,False,True,False
+207,No real patient data,True,False,False,True,1.0,2026,True,False,True,False
+1,No expert evaluation,True,True,False,True,1.0,2026,False,True,False,True
+2,No expert evaluation,True,True,True,False,1.0,2025,False,True,True,False
+3,No expert evaluation,True,True,True,True,1.0,2024,False,False,False,False
+4,No expert evaluation,True,True,True,True,,2025,False,False,False,False
+5,No expert evaluation,True,True,False,False,1.0,2025,False,False,False,False
+7,No expert evaluation,True,True,False,False,1.0,2025,False,False,False,False
+8,No expert evaluation,True,True,False,False,1.0,2026,False,False,True,False
+9,No expert evaluation,True,True,True,True,1.0,2025,False,False,True,False
+10,No expert evaluation,True,True,False,False,1.0,2026,False,True,False,False
+11,No expert evaluation,True,True,False,True,1.0,2025,False,True,False,True
+12,No expert evaluation,True,True,False,True,1.0,2025,False,False,False,False
+14,No expert evaluation,True,True,False,False,1.0,2025,False,False,False,True
+15,No expert evaluation,True,True,True,True,1.0,2025,False,False,False,False
+16,No expert evaluation,True,True,False,False,,2025,False,False,False,False
+17,No expert evaluation,True,True,False,True,1.0,2025,False,False,False,False
+18,No expert evaluation,True,True,False,True,,2025,False,False,False,False
+19,No expert evaluation,True,True,False,False,1.0,2024,False,False,False,True
+20,No expert evaluation,True,True,True,True,1.0,2026,False,True,False,False
+21,No expert evaluation,True,True,False,True,1.0,2026,False,False,False,False
+22,No expert evaluation,True,True,False,False,1.0,2026,False,False,False,False
+23,No expert evaluation,True,True,False,False,1.0,2026,False,False,False,False
+24,No expert evaluation,True,True,False,False,1.0,2026,False,False,False,False
+25,No expert evaluation,True,True,False,False,0.0,2026,False,False,False,False
+26,No expert evaluation,True,True,False,True,1.0,2026,False,False,False,False
+27,No expert evaluation,True,True,True,False,0.0,2026,False,False,False,False
+29,No expert evaluation,True,False,False,True,0.0,2026,False,True,False,False
+30,No expert evaluation,True,False,True,True,1.0,2026,False,True,True,False
+31,No expert evaluation,True,True,False,False,1.0,2026,False,False,False,False
+33,No expert evaluation,True,True,True,True,1.0,2026,False,False,True,True
+34,No expert evaluation,True,False,False,True,1.0,2026,False,True,True,False
+35,No expert evaluation,True,False,True,True,,2025,False,False,False,True
+36,No expert evaluation,True,False,False,True,1.0,2026,False,True,True,True
+37,No expert evaluation,True,False,False,True,1.0,2026,False,True,True,True
+39,No expert evaluation,True,False,True,True,1.0,2026,False,False,True,True
+40,No expert evaluation,True,False,False,True,0.0,2026,False,True,True,False
+41,No expert evaluation,True,False,False,False,1.0,2025,False,True,True,False
+42,No expert evaluation,True,False,True,False,0.0,2025,False,True,True,False
+43,No expert evaluation,True,False,True,True,0.0,2026,False,True,False,True
+44,No expert evaluation,True,True,False,True,1.0,2025,False,True,True,False
+45,No expert evaluation,True,False,False,False,1.0,2025,False,False,True,False
+46,No expert evaluation,True,True,False,False,0.0,2025,False,False,True,False
+48,No expert evaluation,True,True,True,True,1.0,2026,False,True,True,False
+49,No expert evaluation,True,True,True,True,1.0,2026,False,True,True,False
+50,No expert evaluation,True,False,False,True,1.0,2026,False,True,True,False
+51,No expert evaluation,True,False,True,True,1.0,2026,False,True,True,False
+52,No expert evaluation,True,False,False,True,1.0,2026,False,True,False,False
+53,No expert evaluation,True,True,False,False,1.0,2026,False,False,True,True
+54,No expert evaluation,True,False,False,True,1.0,2025,False,True,True,False
+55,No expert evaluation,True,True,False,False,1.0,2026,False,True,True,False
+56,No expert evaluation,True,False,False,False,0.0,2025,False,True,True,False
+57,No expert evaluation,True,False,True,True,1.0,2026,False,True,True,False
+58,No expert evaluation,True,False,True,True,1.0,2025,False,True,True,False
+59,No expert evaluation,True,False,False,True,0.0,2026,False,True,True,True
+60,No expert evaluation,True,False,False,True,1.0,2026,False,True,False,False
+61,No expert evaluation,True,True,True,True,1.0,2026,False,False,False,True
+62,No expert evaluation,True,True,False,False,1.0,2026,False,True,True,False
+63,No expert evaluation,True,False,True,True,0.0,2026,False,True,True,True
+64,No expert evaluation,True,True,False,True,0.0,2026,False,True,False,False
+67,No expert evaluation,True,False,True,True,1.0,2026,False,False,False,False
+68,No expert evaluation,True,False,False,True,0.0,2025,False,False,False,False
+69,No expert evaluation,True,True,False,True,1.0,2025,False,False,False,False
+71,No expert evaluation,True,True,True,True,1.0,2026,False,False,False,True
+72,No expert evaluation,True,True,False,True,0.0,2026,False,False,False,False
+74,No expert evaluation,True,True,False,True,1.0,2026,False,False,False,False
+75,No expert evaluation,True,True,False,True,,2026,False,True,False,True
+76,No expert evaluation,True,False,True,True,1.0,2026,False,True,False,True
+77,No expert evaluation,True,True,True,True,1.0,2026,True,False,True,False
+78,No expert evaluation,True,False,True,True,0.0,2026,True,False,True,False
+79,No expert evaluation,True,True,False,False,1.0,2026,True,False,True,False
+80,No expert evaluation,True,False,False,True,1.0,2026,True,False,False,True
+81,No expert evaluation,True,False,False,True,,2026,False,False,True,True
+82,No expert evaluation,True,False,False,True,,2026,False,True,True,True
+83,No expert evaluation,True,False,False,True,1.0,2026,False,False,False,True
+84,No expert evaluation,True,False,False,True,,2026,False,True,True,True
+86,No expert evaluation,True,False,False,False,,2026,False,False,False,False
+87,No expert evaluation,True,True,True,True,,2026,False,False,False,False
+90,No expert evaluation,True,True,False,True,1.0,2026,False,False,False,False
+91,No expert evaluation,True,True,False,False,1.0,2026,False,False,False,False
+95,No expert evaluation,True,True,False,True,0.0,2026,False,False,False,False
+97,No expert evaluation,True,True,True,True,1.0,2026,False,False,False,False
+101,No expert evaluation,True,True,True,False,1.0,2026,False,False,False,False
+106,No expert evaluation,True,False,True,True,1.0,2025,False,False,False,False
+107,No expert evaluation,True,True,False,True,,2025,False,False,True,True
+108,No expert evaluation,True,False,False,True,1.0,2025,False,False,False,False
+109,No expert evaluation,True,True,True,True,,2025,False,False,True,False
+113,No expert evaluation,True,True,True,True,1.0,2025,False,False,False,False
+114,No expert evaluation,True,True,False,False,1.0,2025,False,False,False,False
+115,No expert evaluation,True,False,False,True,1.0,2025,False,False,False,False
+116,No expert evaluation,True,False,False,False,1.0,2025,False,False,False,True
+117,No expert evaluation,True,True,False,False,,2025,False,True,False,True
+118,No expert evaluation,True,True,True,True,1.0,2025,False,False,False,False
+119,No expert evaluation,True,True,False,False,1.0,2025,False,False,False,False
+125,No expert evaluation,True,True,False,True,1.0,2025,False,False,False,False
+126,No expert evaluation,True,True,True,True,1.0,2025,False,False,False,False
+127,No expert evaluation,True,True,False,False,1.0,2025,False,False,False,False
+128,No expert evaluation,True,True,True,True,0.0,2025,False,True,True,False
+136,No expert evaluation,True,True,False,False,0.0,2025,False,False,False,False
+138,No expert evaluation,True,True,False,False,0.0,2025,False,False,False,False
+139,No expert evaluation,True,True,False,False,1.0,2025,False,True,True,False
+140,No expert evaluation,True,True,False,False,,2026,True,False,False,False
+141,No expert evaluation,True,True,True,True,1.0,2026,True,False,False,False
+142,No expert evaluation,True,True,False,False,0.0,2025,True,False,True,False
+143,No expert evaluation,True,False,False,True,1.0,2025,True,False,True,True
+147,No expert evaluation,True,True,True,True,1.0,2026,False,False,False,False
+148,No expert evaluation,True,True,True,True,1.0,2025,False,False,False,False
+149,No expert evaluation,True,False,False,False,0.0,2024,False,False,False,True
+151,No expert evaluation,True,False,False,True,1.0,2026,False,False,False,True
+152,No expert evaluation,True,True,True,False,1.0,2025,False,False,True,False
+153,No expert evaluation,True,True,False,False,1.0,2025,False,False,False,False
+154,No expert evaluation,True,True,False,True,0.0,2025,False,False,False,False
+155,No expert evaluation,True,True,False,False,1.0,2026,False,False,False,False
+158,No expert evaluation,True,False,True,True,1.0,2026,False,True,True,False
+159,No expert evaluation,True,False,True,True,1.0,2026,False,False,False,True
+161,No expert evaluation,True,True,False,True,1.0,2026,False,False,True,False
+166,No expert evaluation,True,False,True,True,1.0,2024,False,False,True,False
+167,No expert evaluation,True,True,True,True,1.0,2024,False,False,False,False
+168,No expert evaluation,True,True,True,True,0.0,2024,False,False,False,False
+169,No expert evaluation,True,True,False,False,1.0,2024,False,False,False,False
+170,No expert evaluation,True,True,False,False,1.0,2024,False,False,True,False
+173,No expert evaluation,True,False,True,True,0.0,2024,False,False,False,False
+174,No expert evaluation,True,False,False,True,0.0,2024,False,False,True,True
+175,No expert evaluation,True,False,False,True,0.0,2024,False,False,True,True
+176,No expert evaluation,True,True,False,False,0.0,2024,False,False,False,True
+177,No expert evaluation,True,False,True,True,,2024,False,True,False,True
+178,No expert evaluation,True,False,False,True,0.0,2024,False,True,True,True
+179,No expert evaluation,True,False,False,True,0.0,2024,False,True,True,False
+180,No expert evaluation,True,True,False,False,0.0,2024,False,False,False,False
+181,No expert evaluation,True,True,False,False,0.0,2024,False,False,False,True
+187,No expert evaluation,True,False,False,True,0.0,2024,False,False,True,False
+190,No expert evaluation,True,False,False,True,0.0,2024,False,False,False,False
+191,No expert evaluation,True,False,False,True,0.0,2026,False,True,True,False
+192,No expert evaluation,True,False,True,True,0.0,2026,False,True,False,False
+193,No expert evaluation,True,False,False,True,1.0,2026,False,True,False,False
+194,No expert evaluation,True,True,False,True,0.0,2026,False,True,True,False
+195,No expert evaluation,True,False,False,True,1.0,2026,False,True,False,False
+196,No expert evaluation,True,False,True,True,,2026,False,True,True,False
+197,No expert evaluation,True,True,False,False,1.0,2026,False,True,False,False
+198,No expert evaluation,True,False,True,True,,2026,False,True,True,True
+199,No expert evaluation,True,False,False,True,0.0,2026,False,True,True,False
+200,No expert evaluation,True,False,False,True,,2026,False,True,True,False
+201,No expert evaluation,True,True,False,False,1.0,2026,False,True,True,False
+202,No expert evaluation,True,True,False,True,0.0,2026,True,False,False,True
+203,No expert evaluation,True,True,False,False,0.0,2026,True,False,True,False
+204,No expert evaluation,True,True,False,False,0.0,2025,True,False,True,False
+205,No expert evaluation,True,True,False,True,1.0,2026,True,False,True,False
+206,No expert evaluation,True,False,True,True,1.0,2026,True,False,True,False
+207,No expert evaluation,True,False,True,True,1.0,2026,True,False,True,False
+1,No prospective data,True,True,False,True,1.0,2026,False,True,False,True
+2,No prospective data,False,True,False,False,1.0,2025,False,True,True,False
+3,No prospective data,False,True,False,False,1.0,2024,False,False,False,False
+4,No prospective data,True,True,False,True,,2025,False,False,False,False
+5,No prospective data,False,True,False,False,1.0,2025,False,False,False,False
+7,No prospective data,False,True,True,True,1.0,2025,False,False,False,False
+8,No prospective data,False,True,True,True,1.0,2026,False,False,True,False
+9,No prospective data,True,True,False,True,1.0,2025,False,False,True,False
+10,No prospective data,True,True,False,False,1.0,2026,False,True,False,False
+11,No prospective data,True,True,False,True,1.0,2025,False,True,False,True
+12,No prospective data,False,True,True,False,1.0,2025,False,False,False,False
+14,No prospective data,False,True,False,True,1.0,2025,False,False,False,True
+15,No prospective data,True,True,False,True,1.0,2025,False,False,False,False
+16,No prospective data,True,True,False,False,,2025,False,False,False,False
+17,No prospective data,False,True,False,False,1.0,2025,False,False,False,False
+18,No prospective data,False,True,True,False,,2025,False,False,False,False
+19,No prospective data,False,True,False,True,1.0,2024,False,False,False,True
+20,No prospective data,True,True,False,True,1.0,2026,False,True,False,False
+21,No prospective data,False,True,True,True,1.0,2026,False,False,False,False
+22,No prospective data,False,True,False,False,1.0,2026,False,False,False,False
+23,No prospective data,False,True,False,False,1.0,2026,False,False,False,False
+24,No prospective data,False,True,False,False,1.0,2026,False,False,False,False
+25,No prospective data,False,True,False,False,0.0,2026,False,False,False,False
+26,No prospective data,True,True,False,False,1.0,2026,False,False,False,False
+27,No prospective data,True,True,True,False,0.0,2026,False,False,False,False
+29,No prospective data,True,True,False,True,0.0,2026,False,True,False,False
+30,No prospective data,True,False,False,True,1.0,2026,False,True,True,False
+31,No prospective data,False,True,False,True,1.0,2026,False,False,False,False
+33,No prospective data,False,True,False,True,1.0,2026,False,False,True,True
+34,No prospective data,True,True,False,True,1.0,2026,False,True,True,False
+35,No prospective data,True,True,False,True,,2025,False,False,False,True
+36,No prospective data,True,True,False,True,1.0,2026,False,True,True,True
+37,No prospective data,True,True,True,True,1.0,2026,False,True,True,True
+39,No prospective data,False,True,True,True,1.0,2026,False,False,True,True
+40,No prospective data,True,True,True,True,0.0,2026,False,True,True,False
+41,No prospective data,True,True,True,True,1.0,2025,False,True,True,False
+42,No prospective data,True,False,True,True,0.0,2025,False,True,True,False
+43,No prospective data,False,True,False,False,0.0,2026,False,True,False,True
+44,No prospective data,True,True,False,True,1.0,2025,False,True,True,False
+45,No prospective data,True,True,False,False,1.0,2025,False,False,True,False
+46,No prospective data,True,True,False,False,0.0,2025,False,False,True,False
+48,No prospective data,False,True,True,False,1.0,2026,False,True,True,False
+49,No prospective data,True,True,False,True,1.0,2026,False,True,True,False
+50,No prospective data,True,True,True,True,1.0,2026,False,True,True,False
+51,No prospective data,True,True,True,True,1.0,2026,False,True,True,False
+52,No prospective data,False,True,True,True,1.0,2026,False,True,False,False
+53,No prospective data,True,True,True,True,1.0,2026,False,False,True,True
+54,No prospective data,True,True,False,True,1.0,2025,False,True,True,False
+55,No prospective data,False,True,False,False,1.0,2026,False,True,True,False
+56,No prospective data,True,True,True,True,0.0,2025,False,True,True,False
+57,No prospective data,True,True,False,True,1.0,2026,False,True,True,False
+58,No prospective data,False,True,True,True,1.0,2025,False,True,True,False
+59,No prospective data,True,False,True,True,0.0,2026,False,True,True,True
+60,No prospective data,False,True,True,True,1.0,2026,False,True,False,False
+61,No prospective data,True,True,True,True,1.0,2026,False,False,False,True
+62,No prospective data,False,True,True,True,1.0,2026,False,True,True,False
+63,No prospective data,True,True,False,True,0.0,2026,False,True,True,True
+64,No prospective data,True,True,False,False,0.0,2026,False,True,False,False
+67,No prospective data,True,True,False,True,1.0,2026,False,False,False,False
+68,No prospective data,False,True,False,False,0.0,2025,False,False,False,False
+69,No prospective data,True,True,False,False,1.0,2025,False,False,False,False
+71,No prospective data,True,True,False,False,1.0,2026,False,False,False,True
+72,No prospective data,True,True,False,False,0.0,2026,False,False,False,False
+74,No prospective data,False,True,True,True,1.0,2026,False,False,False,False
+75,No prospective data,False,True,True,True,,2026,False,True,False,True
+76,No prospective data,True,True,True,True,1.0,2026,False,True,False,True
+77,No prospective data,True,True,False,False,1.0,2026,True,False,True,False
+78,No prospective data,True,True,True,True,0.0,2026,True,False,True,False
+79,No prospective data,False,True,True,True,1.0,2026,True,False,True,False
+80,No prospective data,True,True,False,True,1.0,2026,True,False,False,True
+81,No prospective data,False,False,False,True,,2026,False,False,True,True
+82,No prospective data,False,True,True,True,,2026,False,True,True,True
+83,No prospective data,True,False,True,True,1.0,2026,False,False,False,True
+84,No prospective data,False,True,False,True,,2026,False,True,True,True
+86,No prospective data,False,True,False,True,,2026,False,False,False,False
+87,No prospective data,True,True,True,True,,2026,False,False,False,False
+90,No prospective data,False,True,True,True,1.0,2026,False,False,False,False
+91,No prospective data,True,True,False,False,1.0,2026,False,False,False,False
+95,No prospective data,True,True,False,False,0.0,2026,False,False,False,False
+97,No prospective data,True,True,True,True,1.0,2026,False,False,False,False
+101,No prospective data,False,True,False,False,1.0,2026,False,False,False,False
+106,No prospective data,True,True,False,False,1.0,2025,False,False,False,False
+107,No prospective data,True,True,False,False,,2025,False,False,True,True
+108,No prospective data,True,True,True,False,1.0,2025,False,False,False,False
+109,No prospective data,True,True,False,False,,2025,False,False,True,False
+113,No prospective data,False,True,False,False,1.0,2025,False,False,False,False
+114,No prospective data,False,True,True,False,1.0,2025,False,False,False,False
+115,No prospective data,True,True,True,False,1.0,2025,False,False,False,False
+116,No prospective data,True,False,False,False,1.0,2025,False,False,False,True
+117,No prospective data,True,False,True,True,,2025,False,True,False,True
+118,No prospective data,False,True,False,False,1.0,2025,False,False,False,False
+119,No prospective data,True,True,False,False,1.0,2025,False,False,False,False
+125,No prospective data,False,True,False,False,1.0,2025,False,False,False,False
+126,No prospective data,True,True,True,True,1.0,2025,False,False,False,False
+127,No prospective data,False,True,False,False,1.0,2025,False,False,False,False
+128,No prospective data,True,True,True,False,0.0,2025,False,True,True,False
+136,No prospective data,True,True,False,False,0.0,2025,False,False,False,False
+138,No prospective data,True,True,False,True,0.0,2025,False,False,False,False
+139,No prospective data,True,True,True,False,1.0,2025,False,True,True,False
+140,No prospective data,False,True,True,False,,2026,True,False,False,False
+141,No prospective data,True,True,False,False,1.0,2026,True,False,False,False
+142,No prospective data,False,True,False,False,0.0,2025,True,False,True,False
+143,No prospective data,True,False,True,True,1.0,2025,True,False,True,True
+147,No prospective data,False,True,True,True,1.0,2026,False,False,False,False
+148,No prospective data,True,True,True,True,1.0,2025,False,False,False,False
+149,No prospective data,True,True,False,True,0.0,2024,False,False,False,True
+151,No prospective data,True,True,True,True,1.0,2026,False,False,False,True
+152,No prospective data,True,True,True,False,1.0,2025,False,False,True,False
+153,No prospective data,False,True,False,False,1.0,2025,False,False,False,False
+154,No prospective data,True,True,False,False,0.0,2025,False,False,False,False
+155,No prospective data,True,True,False,False,1.0,2026,False,False,False,False
+158,No prospective data,True,True,True,True,1.0,2026,False,True,True,False
+159,No prospective data,True,True,True,True,1.0,2026,False,False,False,True
+161,No prospective data,False,True,True,True,1.0,2026,False,False,True,False
+166,No prospective data,True,True,True,False,1.0,2024,False,False,True,False
+167,No prospective data,True,True,True,False,1.0,2024,False,False,False,False
+168,No prospective data,True,True,True,True,0.0,2024,False,False,False,False
+169,No prospective data,False,True,False,False,1.0,2024,False,False,False,False
+170,No prospective data,False,True,True,False,1.0,2024,False,False,True,False
+173,No prospective data,True,False,False,False,0.0,2024,False,False,False,False
+174,No prospective data,True,False,False,False,0.0,2024,False,False,True,True
+175,No prospective data,True,False,True,True,0.0,2024,False,False,True,True
+176,No prospective data,True,True,True,True,0.0,2024,False,False,False,True
+177,No prospective data,True,False,True,True,,2024,False,True,False,True
+178,No prospective data,False,False,True,False,0.0,2024,False,True,True,True
+179,No prospective data,True,False,False,False,0.0,2024,False,True,True,False
+180,No prospective data,True,False,True,True,0.0,2024,False,False,False,False
+181,No prospective data,True,False,False,True,0.0,2024,False,False,False,True
+187,No prospective data,True,False,True,False,0.0,2024,False,False,True,False
+190,No prospective data,True,True,True,False,0.0,2024,False,False,False,False
+191,No prospective data,False,True,False,True,0.0,2026,False,True,True,False
+192,No prospective data,True,True,True,True,0.0,2026,False,True,False,False
+193,No prospective data,True,False,True,True,1.0,2026,False,True,False,False
+194,No prospective data,True,True,False,False,0.0,2026,False,True,True,False
+195,No prospective data,False,True,True,True,1.0,2026,False,True,False,False
+196,No prospective data,True,False,True,True,,2026,False,True,True,False
+197,No prospective data,False,True,False,False,1.0,2026,False,True,False,False
+198,No prospective data,True,True,True,True,,2026,False,True,True,True
+199,No prospective data,True,True,True,True,0.0,2026,False,True,True,False
+200,No prospective data,True,True,True,True,,2026,False,True,True,False
+201,No prospective data,True,True,False,True,1.0,2026,False,True,True,False
+202,No prospective data,False,True,False,True,0.0,2026,True,False,False,True
+203,No prospective data,False,True,True,True,0.0,2026,True,False,True,False
+204,No prospective data,False,True,False,True,0.0,2025,True,False,True,False
+205,No prospective data,True,True,True,True,1.0,2026,True,False,True,False
+206,No prospective data,False,True,True,True,1.0,2026,True,False,True,False
+207,No prospective data,False,True,True,True,1.0,2026,True,False,True,False
+1,No non-agentic baseline,True,True,False,True,1.0,2026,False,True,False,True
+2,No non-agentic baseline,True,True,False,False,1.0,2025,False,True,True,False
+3,No non-agentic baseline,True,False,False,False,1.0,2024,False,False,False,False
+4,No non-agentic baseline,True,False,False,False,,2025,False,False,False,False
+5,No non-agentic baseline,True,False,False,True,1.0,2025,False,False,False,False
+7,No non-agentic baseline,True,True,False,False,1.0,2025,False,False,False,False
+8,No non-agentic baseline,True,False,False,True,1.0,2026,False,False,True,False
+9,No non-agentic baseline,True,False,False,False,1.0,2025,False,False,True,False
+10,No non-agentic baseline,True,False,True,False,1.0,2026,False,True,False,False
+11,No non-agentic baseline,True,False,False,True,1.0,2025,False,True,False,True
+12,No non-agentic baseline,True,True,False,False,1.0,2025,False,False,False,False
+14,No non-agentic baseline,True,True,False,False,1.0,2025,False,False,False,True
+15,No non-agentic baseline,True,True,False,False,1.0,2025,False,False,False,False
+16,No non-agentic baseline,True,False,False,False,,2025,False,False,False,False
+17,No non-agentic baseline,True,True,False,True,1.0,2025,False,False,False,False
+18,No non-agentic baseline,True,False,False,False,,2025,False,False,False,False
+19,No non-agentic baseline,True,False,False,False,1.0,2024,False,False,False,True
+20,No non-agentic baseline,True,False,False,True,1.0,2026,False,True,False,False
+21,No non-agentic baseline,True,False,False,True,1.0,2026,False,False,False,False
+22,No non-agentic baseline,True,False,False,False,1.0,2026,False,False,False,False
+23,No non-agentic baseline,True,False,False,True,1.0,2026,False,False,False,False
+24,No non-agentic baseline,True,True,False,False,1.0,2026,False,False,False,False
+25,No non-agentic baseline,True,False,False,True,0.0,2026,False,False,False,False
+26,No non-agentic baseline,True,False,False,False,1.0,2026,False,False,False,False
+27,No non-agentic baseline,True,True,False,False,0.0,2026,False,False,False,False
+29,No non-agentic baseline,True,False,False,True,0.0,2026,False,True,False,False
+30,No non-agentic baseline,True,True,False,False,1.0,2026,False,True,True,False
+31,No non-agentic baseline,True,True,False,False,1.0,2026,False,False,False,False
+33,No non-agentic baseline,True,True,True,True,1.0,2026,False,False,True,True
+34,No non-agentic baseline,True,False,False,True,1.0,2026,False,True,True,False
+35,No non-agentic baseline,True,True,False,False,,2025,False,False,False,True
+36,No non-agentic baseline,True,False,False,True,1.0,2026,False,True,True,True
+37,No non-agentic baseline,True,True,False,False,1.0,2026,False,True,True,True
+39,No non-agentic baseline,True,True,False,True,1.0,2026,False,False,True,True
+40,No non-agentic baseline,True,True,False,True,0.0,2026,False,True,True,False
+41,No non-agentic baseline,True,False,False,True,1.0,2025,False,True,True,False
+42,No non-agentic baseline,True,True,False,True,0.0,2025,False,True,True,False
+43,No non-agentic baseline,True,False,False,False,0.0,2026,False,True,False,True
+44,No non-agentic baseline,True,False,False,True,1.0,2025,False,True,True,False
+45,No non-agentic baseline,True,True,False,False,1.0,2025,False,False,True,False
+46,No non-agentic baseline,True,False,False,False,0.0,2025,False,False,True,False
+48,No non-agentic baseline,True,True,False,False,1.0,2026,False,True,True,False
+49,No non-agentic baseline,True,True,False,False,1.0,2026,False,True,True,False
+50,No non-agentic baseline,True,False,False,False,1.0,2026,False,True,True,False
+51,No non-agentic baseline,True,False,False,True,1.0,2026,False,True,True,False
+52,No non-agentic baseline,True,False,False,False,1.0,2026,False,True,False,False
+53,No non-agentic baseline,True,False,False,False,1.0,2026,False,False,True,True
+54,No non-agentic baseline,True,False,False,True,1.0,2025,False,True,True,False
+55,No non-agentic baseline,True,False,False,True,1.0,2026,False,True,True,False
+56,No non-agentic baseline,True,False,False,False,0.0,2025,False,True,True,False
+57,No non-agentic baseline,True,True,True,True,1.0,2026,False,True,True,False
+58,No non-agentic baseline,True,False,False,True,1.0,2025,False,True,True,False
+59,No non-agentic baseline,True,True,False,True,0.0,2026,False,True,True,True
+60,No non-agentic baseline,True,False,False,True,1.0,2026,False,True,False,False
+61,No non-agentic baseline,True,False,False,False,1.0,2026,False,False,False,True
+62,No non-agentic baseline,True,False,False,False,1.0,2026,False,True,True,False
+63,No non-agentic baseline,True,False,False,True,0.0,2026,False,True,True,True
+64,No non-agentic baseline,True,False,False,True,0.0,2026,False,True,False,False
+67,No non-agentic baseline,True,True,False,False,1.0,2026,False,False,False,False
+68,No non-agentic baseline,True,True,False,False,0.0,2025,False,False,False,False
+69,No non-agentic baseline,True,True,True,True,1.0,2025,False,False,False,False
+71,No non-agentic baseline,True,False,True,True,1.0,2026,False,False,False,True
+72,No non-agentic baseline,True,True,False,True,0.0,2026,False,False,False,False
+74,No non-agentic baseline,True,True,True,True,1.0,2026,False,False,False,False
+75,No non-agentic baseline,True,False,False,True,,2026,False,True,False,True
+76,No non-agentic baseline,True,True,False,True,1.0,2026,False,True,False,True
+77,No non-agentic baseline,True,True,False,False,1.0,2026,True,False,True,False
+78,No non-agentic baseline,True,False,False,False,0.0,2026,True,False,True,False
+79,No non-agentic baseline,True,False,False,False,1.0,2026,True,False,True,False
+80,No non-agentic baseline,True,True,False,False,1.0,2026,True,False,False,True
+81,No non-agentic baseline,True,False,False,True,,2026,False,False,True,True
+82,No non-agentic baseline,True,False,False,True,,2026,False,True,True,True
+83,No non-agentic baseline,True,True,False,True,1.0,2026,False,False,False,True
+84,No non-agentic baseline,True,False,False,True,,2026,False,True,True,True
+86,No non-agentic baseline,True,False,False,True,,2026,False,False,False,False
+87,No non-agentic baseline,True,False,False,True,,2026,False,False,False,False
+90,No non-agentic baseline,True,False,False,True,1.0,2026,False,False,False,False
+91,No non-agentic baseline,True,True,True,True,1.0,2026,False,False,False,False
+95,No non-agentic baseline,True,False,False,False,0.0,2026,False,False,False,False
+97,No non-agentic baseline,True,False,False,True,1.0,2026,False,False,False,False
+101,No non-agentic baseline,True,True,False,False,1.0,2026,False,False,False,False
+106,No non-agentic baseline,True,False,False,True,1.0,2025,False,False,False,False
+107,No non-agentic baseline,True,False,False,True,,2025,False,False,True,True
+108,No non-agentic baseline,True,False,False,False,1.0,2025,False,False,False,False
+109,No non-agentic baseline,True,False,False,True,,2025,False,False,True,False
+113,No non-agentic baseline,True,False,False,False,1.0,2025,False,False,False,False
+114,No non-agentic baseline,True,True,False,False,1.0,2025,False,False,False,False
+115,No non-agentic baseline,True,False,False,True,1.0,2025,False,False,False,False
+116,No non-agentic baseline,True,False,False,False,1.0,2025,False,False,False,True
+117,No non-agentic baseline,True,False,False,True,,2025,False,True,False,True
+118,No non-agentic baseline,True,False,False,True,1.0,2025,False,False,False,False
+119,No non-agentic baseline,True,False,False,True,1.0,2025,False,False,False,False
+125,No non-agentic baseline,True,False,False,True,1.0,2025,False,False,False,False
+126,No non-agentic baseline,True,True,False,True,1.0,2025,False,False,False,False
+127,No non-agentic baseline,True,False,False,True,1.0,2025,False,False,False,False
+128,No non-agentic baseline,True,False,False,True,0.0,2025,False,True,True,False
+136,No non-agentic baseline,True,False,True,False,0.0,2025,False,False,False,False
+138,No non-agentic baseline,True,False,False,True,0.0,2025,False,False,False,False
+139,No non-agentic baseline,True,False,False,True,1.0,2025,False,True,True,False
+140,No non-agentic baseline,True,True,False,False,,2026,True,False,False,False
+141,No non-agentic baseline,True,False,False,True,1.0,2026,True,False,False,False
+142,No non-agentic baseline,True,False,False,True,0.0,2025,True,False,True,False
+143,No non-agentic baseline,True,True,True,False,1.0,2025,True,False,True,True
+147,No non-agentic baseline,True,True,False,True,1.0,2026,False,False,False,False
+148,No non-agentic baseline,True,False,False,False,1.0,2025,False,False,False,False
+149,No non-agentic baseline,True,False,False,True,0.0,2024,False,False,False,True
+151,No non-agentic baseline,True,False,False,True,1.0,2026,False,False,False,True
+152,No non-agentic baseline,True,False,False,False,1.0,2025,False,False,True,False
+153,No non-agentic baseline,True,False,False,False,1.0,2025,False,False,False,False
+154,No non-agentic baseline,True,True,False,False,0.0,2025,False,False,False,False
+155,No non-agentic baseline,True,False,False,False,1.0,2026,False,False,False,False
+158,No non-agentic baseline,True,False,False,True,1.0,2026,False,True,True,False
+159,No non-agentic baseline,True,True,True,True,1.0,2026,False,False,False,True
+161,No non-agentic baseline,True,False,False,True,1.0,2026,False,False,True,False
+166,No non-agentic baseline,True,True,False,False,1.0,2024,False,False,True,False
+167,No non-agentic baseline,True,True,False,True,1.0,2024,False,False,False,False
+168,No non-agentic baseline,True,True,False,False,0.0,2024,False,False,False,False
+169,No non-agentic baseline,True,False,False,True,1.0,2024,False,False,False,False
+170,No non-agentic baseline,True,False,False,False,1.0,2024,False,False,True,False
+173,No non-agentic baseline,True,False,True,True,0.0,2024,False,False,False,False
+174,No non-agentic baseline,True,True,False,False,0.0,2024,False,False,True,True
+175,No non-agentic baseline,True,True,False,True,0.0,2024,False,False,True,True
+176,No non-agentic baseline,True,False,False,True,0.0,2024,False,False,False,True
+177,No non-agentic baseline,True,False,False,True,,2024,False,True,False,True
+178,No non-agentic baseline,True,False,False,False,0.0,2024,False,True,True,True
+179,No non-agentic baseline,True,False,False,False,0.0,2024,False,True,True,False
+180,No non-agentic baseline,True,False,False,True,0.0,2024,False,False,False,False
+181,No non-agentic baseline,True,True,False,False,0.0,2024,False,False,False,True
+187,No non-agentic baseline,True,True,False,True,0.0,2024,False,False,True,False
+190,No non-agentic baseline,True,True,False,False,0.0,2024,False,False,False,False
+191,No non-agentic baseline,True,False,False,True,0.0,2026,False,True,True,False
+192,No non-agentic baseline,True,False,False,True,0.0,2026,False,True,False,False
+193,No non-agentic baseline,True,False,False,True,1.0,2026,False,True,False,False
+194,No non-agentic baseline,True,False,False,True,0.0,2026,False,True,True,False
+195,No non-agentic baseline,True,False,False,True,1.0,2026,False,True,False,False
+196,No non-agentic baseline,True,False,False,True,,2026,False,True,True,False
+197,No non-agentic baseline,True,False,False,False,1.0,2026,False,True,False,False
+198,No non-agentic baseline,True,False,False,True,,2026,False,True,True,True
+199,No non-agentic baseline,True,False,False,True,0.0,2026,False,True,True,False
+200,No non-agentic baseline,True,False,False,True,,2026,False,True,True,False
+201,No non-agentic baseline,True,False,False,True,1.0,2026,False,True,True,False
+202,No non-agentic baseline,True,True,False,False,0.0,2026,True,False,False,True
+203,No non-agentic baseline,True,False,False,False,0.0,2026,True,False,True,False
+204,No non-agentic baseline,True,False,False,False,0.0,2025,True,False,True,False
+205,No non-agentic baseline,True,False,False,True,1.0,2026,True,False,True,False
+206,No non-agentic baseline,True,False,False,True,1.0,2026,True,False,True,False
+207,No non-agentic baseline,True,True,True,True,1.0,2026,True,False,True,False
+1,No agentic baseline,True,True,False,True,1.0,2026,False,True,False,True
+2,No agentic baseline,True,True,False,False,1.0,2025,False,True,True,False
+3,No agentic baseline,True,True,False,False,1.0,2024,False,False,False,False
+4,No agentic baseline,True,False,False,False,,2025,False,False,False,False
+5,No agentic baseline,True,True,False,True,1.0,2025,False,False,False,False
+7,No agentic baseline,True,True,False,False,1.0,2025,False,False,False,False
+8,No agentic baseline,True,False,False,True,1.0,2026,False,False,True,False
+9,No agentic baseline,True,True,False,False,1.0,2025,False,False,True,False
+10,No agentic baseline,True,False,True,False,1.0,2026,False,True,False,False
+11,No agentic baseline,True,False,False,True,1.0,2025,False,True,False,True
+12,No agentic baseline,True,False,False,False,1.0,2025,False,False,False,False
+14,No agentic baseline,True,True,False,False,1.0,2025,False,False,False,True
+15,No agentic baseline,True,True,False,False,1.0,2025,False,False,False,False
+16,No agentic baseline,True,False,False,False,,2025,False,False,False,False
+17,No agentic baseline,True,True,False,True,1.0,2025,False,False,False,False
+18,No agentic baseline,True,True,False,False,,2025,False,False,False,False
+19,No agentic baseline,True,True,False,False,1.0,2024,False,False,False,True
+20,No agentic baseline,True,False,False,True,1.0,2026,False,True,False,False
+21,No agentic baseline,True,True,False,True,1.0,2026,False,False,False,False
+22,No agentic baseline,True,False,False,False,1.0,2026,False,False,False,False
+23,No agentic baseline,True,True,False,True,1.0,2026,False,False,False,False
+24,No agentic baseline,True,True,False,False,1.0,2026,False,False,False,False
+25,No agentic baseline,True,True,False,True,0.0,2026,False,False,False,False
+26,No agentic baseline,True,False,False,True,1.0,2026,False,False,False,False
+27,No agentic baseline,True,True,False,False,0.0,2026,False,False,False,False
+29,No agentic baseline,True,True,False,True,0.0,2026,False,True,False,False
+30,No agentic baseline,True,False,False,False,1.0,2026,False,True,True,False
+31,No agentic baseline,True,True,False,False,1.0,2026,False,False,False,False
+33,No agentic baseline,True,True,True,True,1.0,2026,False,False,True,True
+34,No agentic baseline,True,True,False,True,1.0,2026,False,True,True,False
+35,No agentic baseline,True,True,False,False,,2025,False,False,False,True
+36,No agentic baseline,True,False,False,True,1.0,2026,False,True,True,True
+37,No agentic baseline,True,True,False,False,1.0,2026,False,True,True,True
+39,No agentic baseline,True,True,False,True,1.0,2026,False,False,True,True
+40,No agentic baseline,True,True,False,True,0.0,2026,False,True,True,False
+41,No agentic baseline,True,False,False,True,1.0,2025,False,True,True,False
+42,No agentic baseline,True,True,False,True,0.0,2025,False,True,True,False
+43,No agentic baseline,True,True,False,False,0.0,2026,False,True,False,True
+44,No agentic baseline,True,False,False,True,1.0,2025,False,True,True,False
+45,No agentic baseline,True,False,False,True,1.0,2025,False,False,True,False
+46,No agentic baseline,True,True,False,False,0.0,2025,False,False,True,False
+48,No agentic baseline,True,False,False,False,1.0,2026,False,True,True,False
+49,No agentic baseline,True,True,False,False,1.0,2026,False,True,True,False
+50,No agentic baseline,True,True,False,False,1.0,2026,False,True,True,False
+51,No agentic baseline,True,True,False,True,1.0,2026,False,True,True,False
+52,No agentic baseline,True,False,False,False,1.0,2026,False,True,False,False
+53,No agentic baseline,True,False,False,False,1.0,2026,False,False,True,True
+54,No agentic baseline,True,True,False,True,1.0,2025,False,True,True,False
+55,No agentic baseline,True,True,False,True,1.0,2026,False,True,True,False
+56,No agentic baseline,True,True,False,False,0.0,2025,False,True,True,False
+57,No agentic baseline,True,True,True,True,1.0,2026,False,True,True,False
+58,No agentic baseline,True,True,False,True,1.0,2025,False,True,True,False
+59,No agentic baseline,True,True,False,True,0.0,2026,False,True,True,True
+60,No agentic baseline,True,True,False,True,1.0,2026,False,True,False,False
+61,No agentic baseline,True,True,False,False,1.0,2026,False,False,False,True
+62,No agentic baseline,True,False,False,False,1.0,2026,False,True,True,False
+63,No agentic baseline,True,True,False,True,0.0,2026,False,True,True,True
+64,No agentic baseline,True,True,False,True,0.0,2026,False,True,False,False
+67,No agentic baseline,True,True,False,False,1.0,2026,False,False,False,False
+68,No agentic baseline,True,True,False,False,0.0,2025,False,False,False,False
+69,No agentic baseline,True,True,True,True,1.0,2025,False,False,False,False
+71,No agentic baseline,True,False,True,True,1.0,2026,False,False,False,True
+72,No agentic baseline,True,True,False,True,0.0,2026,False,False,False,False
+74,No agentic baseline,True,True,True,True,1.0,2026,False,False,False,False
+75,No agentic baseline,True,False,False,True,,2026,False,True,False,True
+76,No agentic baseline,True,True,False,True,1.0,2026,False,True,False,True
+77,No agentic baseline,True,False,False,False,1.0,2026,True,False,True,False
+78,No agentic baseline,True,True,False,False,0.0,2026,True,False,True,False
+79,No agentic baseline,True,False,False,False,1.0,2026,True,False,True,False
+80,No agentic baseline,True,False,True,False,1.0,2026,True,False,False,True
+81,No agentic baseline,True,True,False,True,,2026,False,False,True,True
+82,No agentic baseline,True,True,False,True,,2026,False,True,True,True
+83,No agentic baseline,True,False,False,True,1.0,2026,False,False,False,True
+84,No agentic baseline,True,True,False,True,,2026,False,True,True,True
+86,No agentic baseline,True,False,False,True,,2026,False,False,False,False
+87,No agentic baseline,True,False,False,True,,2026,False,False,False,False
+90,No agentic baseline,True,True,False,False,1.0,2026,False,False,False,False
+91,No agentic baseline,True,True,False,True,1.0,2026,False,False,False,False
+95,No agentic baseline,True,True,False,False,0.0,2026,False,False,False,False
+97,No agentic baseline,True,True,False,True,1.0,2026,False,False,False,False
+101,No agentic baseline,True,True,False,False,1.0,2026,False,False,False,False
+106,No agentic baseline,True,False,False,True,1.0,2025,False,False,False,False
+107,No agentic baseline,True,False,False,True,,2025,False,False,True,True
+108,No agentic baseline,True,False,False,True,1.0,2025,False,False,False,False
+109,No agentic baseline,True,False,False,False,,2025,False,False,True,False
+113,No agentic baseline,True,False,False,False,1.0,2025,False,False,False,False
+114,No agentic baseline,True,True,False,False,1.0,2025,False,False,False,False
+115,No agentic baseline,True,False,False,False,1.0,2025,False,False,False,False
+116,No agentic baseline,True,True,False,False,1.0,2025,False,False,False,True
+117,No agentic baseline,True,True,False,True,,2025,False,True,False,True
+118,No agentic baseline,True,False,False,True,1.0,2025,False,False,False,False
+119,No agentic baseline,True,False,False,True,1.0,2025,False,False,False,False
+125,No agentic baseline,True,True,False,True,1.0,2025,False,False,False,False
+126,No agentic baseline,True,True,False,True,1.0,2025,False,False,False,False
+127,No agentic baseline,True,True,False,True,1.0,2025,False,False,False,False
+128,No agentic baseline,True,False,False,False,0.0,2025,False,True,True,False
+136,No agentic baseline,True,True,True,False,0.0,2025,False,False,False,False
+138,No agentic baseline,True,False,False,True,0.0,2025,False,False,False,False
+139,No agentic baseline,True,True,False,True,1.0,2025,False,True,True,False
+140,No agentic baseline,True,False,False,False,,2026,True,False,False,False
+141,No agentic baseline,True,True,False,True,1.0,2026,True,False,False,False
+142,No agentic baseline,True,True,False,True,0.0,2025,True,False,True,False
+143,No agentic baseline,True,True,True,False,1.0,2025,True,False,True,True
+147,No agentic baseline,True,True,False,True,1.0,2026,False,False,False,False
+148,No agentic baseline,True,False,False,False,1.0,2025,False,False,False,False
+149,No agentic baseline,True,True,False,True,0.0,2024,False,False,False,True
+151,No agentic baseline,True,False,False,True,1.0,2026,False,False,False,True
+152,No agentic baseline,True,False,False,True,1.0,2025,False,False,True,False
+153,No agentic baseline,True,True,False,False,1.0,2025,False,False,False,False
+154,No agentic baseline,True,True,False,False,0.0,2025,False,False,False,False
+155,No agentic baseline,True,False,False,False,1.0,2026,False,False,False,False
+158,No agentic baseline,True,True,False,True,1.0,2026,False,True,True,False
+159,No agentic baseline,True,True,True,True,1.0,2026,False,False,False,True
+161,No agentic baseline,True,True,False,True,1.0,2026,False,False,True,False
+166,No agentic baseline,True,False,False,False,1.0,2024,False,False,True,False
+167,No agentic baseline,True,True,False,True,1.0,2024,False,False,False,False
+168,No agentic baseline,True,True,False,False,0.0,2024,False,False,False,False
+169,No agentic baseline,True,False,False,True,1.0,2024,False,False,False,False
+170,No agentic baseline,True,False,False,False,1.0,2024,False,False,True,False
+173,No agentic baseline,True,True,True,True,0.0,2024,False,False,False,False
+174,No agentic baseline,True,True,False,False,0.0,2024,False,False,True,True
+175,No agentic baseline,True,True,False,True,0.0,2024,False,False,True,True
+176,No agentic baseline,True,True,False,True,0.0,2024,False,False,False,True
+177,No agentic baseline,True,True,False,True,,2024,False,True,False,True
+178,No agentic baseline,True,True,False,True,0.0,2024,False,True,True,True
+179,No agentic baseline,True,False,False,False,0.0,2024,False,True,True,False
+180,No agentic baseline,True,False,False,True,0.0,2024,False,False,False,False
+181,No agentic baseline,True,True,False,False,0.0,2024,False,False,False,True
+187,No agentic baseline,True,True,False,True,0.0,2024,False,False,True,False
+190,No agentic baseline,True,False,False,False,0.0,2024,False,False,False,False
+191,No agentic baseline,True,False,False,True,0.0,2026,False,True,True,False
+192,No agentic baseline,True,False,False,True,0.0,2026,False,True,False,False
+193,No agentic baseline,True,False,False,True,1.0,2026,False,True,False,False
+194,No agentic baseline,True,False,False,True,0.0,2026,False,True,True,False
+195,No agentic baseline,True,False,False,True,1.0,2026,False,True,False,False
+196,No agentic baseline,True,False,False,True,,2026,False,True,True,False
+197,No agentic baseline,True,False,False,False,1.0,2026,False,True,False,False
+198,No agentic baseline,True,False,False,True,,2026,False,True,True,True
+199,No agentic baseline,True,False,False,True,0.0,2026,False,True,True,False
+200,No agentic baseline,True,False,False,True,,2026,False,True,True,False
+201,No agentic baseline,True,False,False,True,1.0,2026,False,True,True,False
+202,No agentic baseline,True,True,False,False,0.0,2026,True,False,False,True
+203,No agentic baseline,True,False,False,False,0.0,2026,True,False,True,False
+204,No agentic baseline,True,False,False,False,0.0,2025,True,False,True,False
+205,No agentic baseline,True,False,False,True,1.0,2026,True,False,True,False
+206,No agentic baseline,True,False,False,True,1.0,2026,True,False,True,False
+207,No agentic baseline,True,True,True,True,1.0,2026,True,False,True,False
+1,Acts without escalation,True,True,False,False,1.0,2026,False,True,False,True
+2,Acts without escalation,False,False,False,True,1.0,2025,False,True,True,False
+3,Acts without escalation,False,True,False,False,1.0,2024,False,False,False,False
+4,Acts without escalation,False,True,False,True,,2025,False,False,False,False
+5,Acts without escalation,False,True,False,False,1.0,2025,False,False,False,False
+7,Acts without escalation,True,True,False,False,1.0,2025,False,False,False,False
+8,Acts without escalation,True,False,False,False,1.0,2026,False,False,True,False
+9,Acts without escalation,True,False,False,True,1.0,2025,False,False,True,False
+10,Acts without escalation,False,True,False,False,1.0,2026,False,True,False,False
+11,Acts without escalation,True,False,False,False,1.0,2025,False,True,False,True
+12,Acts without escalation,True,False,True,False,1.0,2025,False,False,False,False
+14,Acts without escalation,True,False,False,False,1.0,2025,False,False,False,True
+15,Acts without escalation,True,True,True,True,1.0,2025,False,False,False,False
+16,Acts without escalation,True,True,False,False,,2025,False,False,False,False
+17,Acts without escalation,False,True,False,False,1.0,2025,False,False,False,False
+18,Acts without escalation,True,True,False,False,,2025,False,False,False,False
+19,Acts without escalation,True,True,False,True,1.0,2024,False,False,False,True
+20,Acts without escalation,True,True,False,False,1.0,2026,False,True,False,False
+21,Acts without escalation,False,True,False,False,1.0,2026,False,False,False,False
+22,Acts without escalation,False,True,False,False,1.0,2026,False,False,False,False
+23,Acts without escalation,False,True,False,False,1.0,2026,False,False,False,False
+24,Acts without escalation,True,True,False,False,1.0,2026,False,False,False,False
+25,Acts without escalation,False,True,False,False,0.0,2026,False,False,False,False
+26,Acts without escalation,False,True,False,False,1.0,2026,False,False,False,False
+27,Acts without escalation,False,False,False,False,0.0,2026,False,False,False,False
+29,Acts without escalation,False,False,False,False,0.0,2026,False,True,False,False
+30,Acts without escalation,False,False,False,True,1.0,2026,False,True,True,False
+31,Acts without escalation,False,False,False,False,1.0,2026,False,False,False,False
+33,Acts without escalation,False,False,False,False,1.0,2026,False,False,True,True
+34,Acts without escalation,False,True,False,False,1.0,2026,False,True,True,False
+35,Acts without escalation,False,False,False,True,,2025,False,False,False,True
+36,Acts without escalation,False,False,False,False,1.0,2026,False,True,True,True
+37,Acts without escalation,False,False,False,True,1.0,2026,False,True,True,True
+39,Acts without escalation,False,True,False,False,1.0,2026,False,False,True,True
+40,Acts without escalation,False,False,False,True,0.0,2026,False,True,True,False
+41,Acts without escalation,False,True,False,True,1.0,2025,False,True,True,False
+42,Acts without escalation,False,True,True,False,0.0,2025,False,True,True,False
+43,Acts without escalation,False,True,True,True,0.0,2026,False,True,False,True
+44,Acts without escalation,False,True,False,True,1.0,2025,False,True,True,False
+45,Acts without escalation,False,False,False,False,1.0,2025,False,False,True,False
+46,Acts without escalation,False,True,False,False,0.0,2025,False,False,True,False
+48,Acts without escalation,False,True,False,True,1.0,2026,False,True,True,False
+49,Acts without escalation,False,True,False,False,1.0,2026,False,True,True,False
+50,Acts without escalation,False,False,False,True,1.0,2026,False,True,True,False
+51,Acts without escalation,False,False,False,True,1.0,2026,False,True,True,False
+52,Acts without escalation,False,True,False,True,1.0,2026,False,True,False,False
+53,Acts without escalation,False,True,False,False,1.0,2026,False,False,True,True
+54,Acts without escalation,False,True,False,True,1.0,2025,False,True,True,False
+55,Acts without escalation,False,True,True,False,1.0,2026,False,True,True,False
+56,Acts without escalation,False,True,False,False,0.0,2025,False,True,True,False
+57,Acts without escalation,False,True,False,False,1.0,2026,False,True,True,False
+58,Acts without escalation,False,True,False,False,1.0,2025,False,True,True,False
+59,Acts without escalation,False,True,False,False,0.0,2026,False,True,True,True
+60,Acts without escalation,False,True,False,True,1.0,2026,False,True,False,False
+61,Acts without escalation,False,False,False,False,1.0,2026,False,False,False,True
+62,Acts without escalation,False,True,True,True,1.0,2026,False,True,True,False
+63,Acts without escalation,False,False,False,False,0.0,2026,False,True,True,True
+64,Acts without escalation,False,True,False,False,0.0,2026,False,True,False,False
+67,Acts without escalation,False,True,False,True,1.0,2026,False,False,False,False
+68,Acts without escalation,False,True,False,False,0.0,2025,False,False,False,False
+69,Acts without escalation,False,True,False,False,1.0,2025,False,False,False,False
+71,Acts without escalation,False,False,False,False,1.0,2026,False,False,False,True
+72,Acts without escalation,False,True,False,False,0.0,2026,False,False,False,False
+74,Acts without escalation,True,True,False,False,1.0,2026,False,False,False,False
+75,Acts without escalation,False,False,True,True,,2026,False,True,False,True
+76,Acts without escalation,False,True,False,True,1.0,2026,False,True,False,True
+77,Acts without escalation,False,False,False,False,1.0,2026,True,False,True,False
+78,Acts without escalation,False,True,False,False,0.0,2026,True,False,True,False
+79,Acts without escalation,True,False,False,True,1.0,2026,True,False,True,False
+80,Acts without escalation,True,False,False,False,1.0,2026,True,False,False,True
+81,Acts without escalation,False,False,False,False,,2026,False,False,True,True
+82,Acts without escalation,False,False,False,True,,2026,False,True,True,True
+83,Acts without escalation,True,False,False,False,1.0,2026,False,False,False,True
+84,Acts without escalation,False,True,False,True,,2026,False,True,True,True
+86,Acts without escalation,False,True,False,False,,2026,False,False,False,False
+87,Acts without escalation,False,False,False,False,,2026,False,False,False,False
+90,Acts without escalation,True,False,False,False,1.0,2026,False,False,False,False
+91,Acts without escalation,False,True,False,False,1.0,2026,False,False,False,False
+95,Acts without escalation,False,False,False,False,0.0,2026,False,False,False,False
+97,Acts without escalation,False,False,False,False,1.0,2026,False,False,False,False
+101,Acts without escalation,False,False,False,False,1.0,2026,False,False,False,False
+106,Acts without escalation,False,True,False,False,1.0,2025,False,False,False,False
+107,Acts without escalation,False,True,False,False,,2025,False,False,True,True
+108,Acts without escalation,False,True,False,False,1.0,2025,False,False,False,False
+109,Acts without escalation,False,True,False,False,,2025,False,False,True,False
+113,Acts without escalation,False,True,False,False,1.0,2025,False,False,False,False
+114,Acts without escalation,False,True,False,False,1.0,2025,False,False,False,False
+115,Acts without escalation,False,False,False,False,1.0,2025,False,False,False,False
+116,Acts without escalation,False,True,False,False,1.0,2025,False,False,False,True
+117,Acts without escalation,False,True,False,False,,2025,False,True,False,True
+118,Acts without escalation,False,True,False,True,1.0,2025,False,False,False,False
+119,Acts without escalation,False,True,False,False,1.0,2025,False,False,False,False
+125,Acts without escalation,False,True,False,False,1.0,2025,False,False,False,False
+126,Acts without escalation,False,True,False,False,1.0,2025,False,False,False,False
+127,Acts without escalation,False,True,False,False,1.0,2025,False,False,False,False
+128,Acts without escalation,False,True,False,False,0.0,2025,False,True,True,False
+136,Acts without escalation,False,True,False,False,0.0,2025,False,False,False,False
+138,Acts without escalation,False,True,False,False,0.0,2025,False,False,False,False
+139,Acts without escalation,False,True,False,False,1.0,2025,False,True,True,False
+140,Acts without escalation,True,True,False,False,,2026,True,False,False,False
+141,Acts without escalation,False,True,True,True,1.0,2026,True,False,False,False
+142,Acts without escalation,True,False,False,False,0.0,2025,True,False,True,False
+143,Acts without escalation,False,False,False,True,1.0,2025,True,False,True,True
+147,Acts without escalation,True,True,False,False,1.0,2026,False,False,False,False
+148,Acts without escalation,True,False,False,False,1.0,2025,False,False,False,False
+149,Acts without escalation,True,False,False,True,0.0,2024,False,False,False,True
+151,Acts without escalation,True,False,False,True,1.0,2026,False,False,False,True
+152,Acts without escalation,True,True,False,False,1.0,2025,False,False,True,False
+153,Acts without escalation,True,True,False,False,1.0,2025,False,False,False,False
+154,Acts without escalation,True,True,False,False,0.0,2025,False,False,False,False
+155,Acts without escalation,True,True,False,False,1.0,2026,False,False,False,False
+158,Acts without escalation,True,False,True,True,1.0,2026,False,True,True,False
+159,Acts without escalation,True,True,False,True,1.0,2026,False,False,False,True
+161,Acts without escalation,True,False,False,True,1.0,2026,False,False,True,False
+166,Acts without escalation,False,False,False,False,1.0,2024,False,False,True,False
+167,Acts without escalation,False,True,False,False,1.0,2024,False,False,False,False
+168,Acts without escalation,False,True,False,False,0.0,2024,False,False,False,False
+169,Acts without escalation,True,True,False,False,1.0,2024,False,False,False,False
+170,Acts without escalation,True,True,False,False,1.0,2024,False,False,True,False
+173,Acts without escalation,False,True,False,True,0.0,2024,False,False,False,False
+174,Acts without escalation,False,True,False,False,0.0,2024,False,False,True,True
+175,Acts without escalation,False,True,False,False,0.0,2024,False,False,True,True
+176,Acts without escalation,False,False,False,False,0.0,2024,False,False,False,True
+177,Acts without escalation,False,False,False,False,,2024,False,True,False,True
+178,Acts without escalation,False,False,False,False,0.0,2024,False,True,True,True
+179,Acts without escalation,False,False,False,False,0.0,2024,False,True,True,False
+180,Acts without escalation,True,True,False,False,0.0,2024,False,False,False,False
+181,Acts without escalation,False,False,False,False,0.0,2024,False,False,False,True
+187,Acts without escalation,False,False,False,False,0.0,2024,False,False,True,False
+190,Acts without escalation,False,True,False,True,0.0,2024,False,False,False,False
+191,Acts without escalation,False,False,False,True,0.0,2026,False,True,True,False
+192,Acts without escalation,False,False,False,False,0.0,2026,False,True,False,False
+193,Acts without escalation,False,False,False,True,1.0,2026,False,True,False,False
+194,Acts without escalation,True,True,False,False,0.0,2026,False,True,True,False
+195,Acts without escalation,True,False,False,True,1.0,2026,False,True,False,False
+196,Acts without escalation,False,False,False,True,,2026,False,True,True,False
+197,Acts without escalation,True,False,False,False,1.0,2026,False,True,False,False
+198,Acts without escalation,False,False,False,True,,2026,False,True,True,True
+199,Acts without escalation,True,False,False,False,0.0,2026,False,True,True,False
+200,Acts without escalation,True,False,False,True,,2026,False,True,True,False
+201,Acts without escalation,True,True,True,True,1.0,2026,False,True,True,False
+202,Acts without escalation,True,False,False,True,0.0,2026,True,False,False,True
+203,Acts without escalation,True,True,False,False,0.0,2026,True,False,True,False
+204,Acts without escalation,True,True,False,False,0.0,2025,True,False,True,False
+205,Acts without escalation,True,True,False,False,1.0,2026,True,False,True,False
+206,Acts without escalation,False,True,True,True,1.0,2026,True,False,True,False
+207,Acts without escalation,True,False,False,True,1.0,2026,True,False,True,False
+1,No regulation or standard named,True,True,True,True,1.0,2026,False,True,False,True
+2,No regulation or standard named,True,True,False,False,1.0,2025,False,True,True,False
+3,No regulation or standard named,True,True,False,False,1.0,2024,False,False,False,False
+4,No regulation or standard named,True,True,False,True,,2025,False,False,False,False
+5,No regulation or standard named,True,True,False,False,1.0,2025,False,False,False,False
+7,No regulation or standard named,True,False,True,True,1.0,2025,False,False,False,False
+8,No regulation or standard named,True,False,False,True,1.0,2026,False,False,True,False
+9,No regulation or standard named,True,True,False,True,1.0,2025,False,False,True,False
+10,No regulation or standard named,True,True,False,False,1.0,2026,False,True,False,False
+11,No regulation or standard named,True,True,True,True,1.0,2025,False,True,False,True
+12,No regulation or standard named,True,True,True,True,1.0,2025,False,False,False,False
+14,No regulation or standard named,True,False,True,True,1.0,2025,False,False,False,True
+15,No regulation or standard named,True,True,False,False,1.0,2025,False,False,False,False
+16,No regulation or standard named,True,True,False,False,,2025,False,False,False,False
+17,No regulation or standard named,True,True,False,False,1.0,2025,False,False,False,False
+18,No regulation or standard named,True,True,False,False,,2025,False,False,False,False
+19,No regulation or standard named,True,True,False,False,1.0,2024,False,False,False,True
+20,No regulation or standard named,True,True,False,True,1.0,2026,False,True,False,False
+21,No regulation or standard named,True,True,False,False,1.0,2026,False,False,False,False
+22,No regulation or standard named,True,True,False,False,1.0,2026,False,False,False,False
+23,No regulation or standard named,True,True,False,False,1.0,2026,False,False,False,False
+24,No regulation or standard named,True,False,True,True,1.0,2026,False,False,False,False
+25,No regulation or standard named,True,True,True,True,0.0,2026,False,False,False,False
+26,No regulation or standard named,True,True,False,True,1.0,2026,False,False,False,False
+27,No regulation or standard named,True,True,False,False,0.0,2026,False,False,False,False
+29,No regulation or standard named,True,True,False,True,0.0,2026,False,True,False,False
+30,No regulation or standard named,True,False,False,True,1.0,2026,False,True,True,False
+31,No regulation or standard named,True,True,False,False,1.0,2026,False,False,False,False
+33,No regulation or standard named,True,False,False,True,1.0,2026,False,False,True,True
+34,No regulation or standard named,True,True,False,False,1.0,2026,False,True,True,False
+35,No regulation or standard named,True,False,False,True,,2025,False,False,False,True
+36,No regulation or standard named,True,True,False,False,1.0,2026,False,True,True,True
+37,No regulation or standard named,True,True,True,False,1.0,2026,False,True,True,True
+39,No regulation or standard named,True,True,True,True,1.0,2026,False,False,True,True
+40,No regulation or standard named,True,True,False,False,0.0,2026,False,True,True,False
+41,No regulation or standard named,True,True,False,True,1.0,2025,False,True,True,False
+42,No regulation or standard named,True,False,False,False,0.0,2025,False,True,True,False
+43,No regulation or standard named,True,True,False,True,0.0,2026,False,True,False,True
+44,No regulation or standard named,True,True,True,True,1.0,2025,False,True,True,False
+45,No regulation or standard named,True,True,False,False,1.0,2025,False,False,True,False
+46,No regulation or standard named,True,True,False,False,0.0,2025,False,False,True,False
+48,No regulation or standard named,True,True,False,False,1.0,2026,False,True,True,False
+49,No regulation or standard named,True,True,True,True,1.0,2026,False,True,True,False
+50,No regulation or standard named,True,True,True,False,1.0,2026,False,True,True,False
+51,No regulation or standard named,True,False,True,True,1.0,2026,False,True,True,False
+52,No regulation or standard named,True,True,False,True,1.0,2026,False,True,False,False
+53,No regulation or standard named,True,True,False,False,1.0,2026,False,False,True,True
+54,No regulation or standard named,True,True,False,False,1.0,2025,False,True,True,False
+55,No regulation or standard named,True,True,False,True,1.0,2026,False,True,True,False
+56,No regulation or standard named,True,False,False,False,0.0,2025,False,True,True,False
+57,No regulation or standard named,True,True,False,False,1.0,2026,False,True,True,False
+58,No regulation or standard named,True,True,False,True,1.0,2025,False,True,True,False
+59,No regulation or standard named,True,False,False,True,0.0,2026,False,True,True,True
+60,No regulation or standard named,True,True,False,False,1.0,2026,False,True,False,False
+61,No regulation or standard named,True,False,False,True,1.0,2026,False,False,False,True
+62,No regulation or standard named,True,True,False,True,1.0,2026,False,True,True,False
+63,No regulation or standard named,True,True,False,True,0.0,2026,False,True,True,True
+64,No regulation or standard named,True,True,False,False,0.0,2026,False,True,False,False
+67,No regulation or standard named,True,True,False,True,1.0,2026,False,False,False,False
+68,No regulation or standard named,True,True,False,False,0.0,2025,False,False,False,False
+69,No regulation or standard named,True,True,False,False,1.0,2025,False,False,False,False
+71,No regulation or standard named,True,False,False,False,1.0,2026,False,False,False,True
+72,No regulation or standard named,True,True,False,False,0.0,2026,False,False,False,False
+74,No regulation or standard named,True,True,False,False,1.0,2026,False,False,False,False
+75,No regulation or standard named,True,True,True,True,,2026,False,True,False,True
+76,No regulation or standard named,True,True,True,True,1.0,2026,False,True,False,True
+77,No regulation or standard named,True,False,True,False,1.0,2026,True,False,True,False
+78,No regulation or standard named,True,False,False,False,0.0,2026,True,False,True,False
+79,No regulation or standard named,True,False,False,True,1.0,2026,True,False,True,False
+80,No regulation or standard named,True,True,False,True,1.0,2026,True,False,False,True
+81,No regulation or standard named,True,True,False,False,,2026,False,False,True,True
+82,No regulation or standard named,True,False,True,True,,2026,False,True,True,True
+83,No regulation or standard named,True,True,False,False,1.0,2026,False,False,False,True
+84,No regulation or standard named,True,True,False,False,,2026,False,True,True,True
+86,No regulation or standard named,True,True,False,True,,2026,False,False,False,False
+87,No regulation or standard named,True,True,True,True,,2026,False,False,False,False
+90,No regulation or standard named,True,False,False,True,1.0,2026,False,False,False,False
+91,No regulation or standard named,True,True,False,False,1.0,2026,False,False,False,False
+95,No regulation or standard named,True,True,True,True,0.0,2026,False,False,False,False
+97,No regulation or standard named,True,True,False,False,1.0,2026,False,False,False,False
+101,No regulation or standard named,True,True,False,False,1.0,2026,False,False,False,False
+106,No regulation or standard named,True,True,False,False,1.0,2025,False,False,False,False
+107,No regulation or standard named,True,True,False,False,,2025,False,False,True,True
+108,No regulation or standard named,True,True,False,False,1.0,2025,False,False,False,False
+109,No regulation or standard named,True,True,False,False,,2025,False,False,True,False
+113,No regulation or standard named,True,True,False,False,1.0,2025,False,False,False,False
+114,No regulation or standard named,True,True,False,False,1.0,2025,False,False,False,False
+115,No regulation or standard named,True,True,False,False,1.0,2025,False,False,False,False
+116,No regulation or standard named,True,True,True,True,1.0,2025,False,False,False,True
+117,No regulation or standard named,True,True,False,True,,2025,False,True,False,True
+118,No regulation or standard named,True,True,False,False,1.0,2025,False,False,False,False
+119,No regulation or standard named,True,True,False,False,1.0,2025,False,False,False,False
+125,No regulation or standard named,True,True,False,False,1.0,2025,False,False,False,False
+126,No regulation or standard named,True,True,False,False,1.0,2025,False,False,False,False
+127,No regulation or standard named,True,True,False,False,1.0,2025,False,False,False,False
+128,No regulation or standard named,True,True,False,False,0.0,2025,False,True,True,False
+136,No regulation or standard named,True,True,False,True,0.0,2025,False,False,False,False
+138,No regulation or standard named,True,True,False,False,0.0,2025,False,False,False,False
+139,No regulation or standard named,True,True,False,False,1.0,2025,False,True,True,False
+140,No regulation or standard named,True,True,False,False,,2026,True,False,False,False
+141,No regulation or standard named,True,True,False,False,1.0,2026,True,False,False,False
+142,No regulation or standard named,True,True,False,False,0.0,2025,True,False,True,False
+143,No regulation or standard named,True,True,False,False,1.0,2025,True,False,True,True
+147,No regulation or standard named,True,True,True,True,1.0,2026,False,False,False,False
+148,No regulation or standard named,True,False,True,True,1.0,2025,False,False,False,False
+149,No regulation or standard named,True,False,False,True,0.0,2024,False,False,False,True
+151,No regulation or standard named,True,False,False,True,1.0,2026,False,False,False,True
+152,No regulation or standard named,True,True,False,False,1.0,2025,False,False,True,False
+153,No regulation or standard named,True,True,False,False,1.0,2025,False,False,False,False
+154,No regulation or standard named,True,True,False,False,0.0,2025,False,False,False,False
+155,No regulation or standard named,True,True,False,False,1.0,2026,False,False,False,False
+158,No regulation or standard named,True,True,False,True,1.0,2026,False,True,True,False
+159,No regulation or standard named,True,False,False,True,1.0,2026,False,False,False,True
+161,No regulation or standard named,True,True,True,True,1.0,2026,False,False,True,False
+166,No regulation or standard named,True,True,False,False,1.0,2024,False,False,True,False
+167,No regulation or standard named,True,True,False,False,1.0,2024,False,False,False,False
+168,No regulation or standard named,True,True,False,True,0.0,2024,False,False,False,False
+169,No regulation or standard named,True,True,False,True,1.0,2024,False,False,False,False
+170,No regulation or standard named,True,True,False,False,1.0,2024,False,False,True,False
+173,No regulation or standard named,True,True,False,True,0.0,2024,False,False,False,False
+174,No regulation or standard named,True,True,False,False,0.0,2024,False,False,True,True
+175,No regulation or standard named,True,True,False,False,0.0,2024,False,False,True,True
+176,No regulation or standard named,True,True,False,True,0.0,2024,False,False,False,True
+177,No regulation or standard named,True,True,True,True,,2024,False,True,False,True
+178,No regulation or standard named,True,True,False,True,0.0,2024,False,True,True,True
+179,No regulation or standard named,True,True,False,False,0.0,2024,False,True,True,False
+180,No regulation or standard named,True,True,False,False,0.0,2024,False,False,False,False
+181,No regulation or standard named,True,True,False,True,0.0,2024,False,False,False,True
+187,No regulation or standard named,True,True,False,False,0.0,2024,False,False,True,False
+190,No regulation or standard named,True,True,False,True,0.0,2024,False,False,False,False
+191,No regulation or standard named,True,True,False,False,0.0,2026,False,True,True,False
+192,No regulation or standard named,True,True,False,False,0.0,2026,False,True,False,False
+193,No regulation or standard named,True,True,False,True,1.0,2026,False,True,False,False
+194,No regulation or standard named,True,True,False,True,0.0,2026,False,True,True,False
+195,No regulation or standard named,True,True,False,True,1.0,2026,False,True,False,False
+196,No regulation or standard named,True,True,False,True,,2026,False,True,True,False
+197,No regulation or standard named,True,True,False,True,1.0,2026,False,True,False,False
+198,No regulation or standard named,True,True,False,True,,2026,False,True,True,True
+199,No regulation or standard named,True,True,False,True,0.0,2026,False,True,True,False
+200,No regulation or standard named,True,True,False,True,,2026,False,True,True,False
+201,No regulation or standard named,True,True,False,False,1.0,2026,False,True,True,False
+202,No regulation or standard named,True,False,True,True,0.0,2026,True,False,False,True
+203,No regulation or standard named,True,False,True,True,0.0,2026,True,False,True,False
+204,No regulation or standard named,True,True,False,True,0.0,2025,True,False,True,False
+205,No regulation or standard named,True,True,False,True,1.0,2026,True,False,True,False
+206,No regulation or standard named,True,True,False,True,1.0,2026,True,False,True,False
+207,No regulation or standard named,True,False,False,True,1.0,2026,True,False,True,False
+1,Code or prompts not released,True,True,False,False,1.0,2026,False,True,False,True
+2,Code or prompts not released,True,True,False,False,1.0,2025,False,True,True,False
+3,Code or prompts not released,True,True,False,False,1.0,2024,False,False,False,False
+4,Code or prompts not released,True,True,False,False,,2025,False,False,False,False
+5,Code or prompts not released,True,True,False,False,1.0,2025,False,False,False,False
+7,Code or prompts not released,True,True,True,True,1.0,2025,False,False,False,False
+8,Code or prompts not released,True,True,False,False,1.0,2026,False,False,True,False
+9,Code or prompts not released,True,True,True,True,1.0,2025,False,False,True,False
+10,Code or prompts not released,True,False,False,False,1.0,2026,False,True,False,False
+11,Code or prompts not released,True,True,False,False,1.0,2025,False,True,False,True
+12,Code or prompts not released,True,True,False,False,1.0,2025,False,False,False,False
+14,Code or prompts not released,True,True,False,False,1.0,2025,False,False,False,True
+15,Code or prompts not released,True,False,False,True,1.0,2025,False,False,False,False
+16,Code or prompts not released,True,True,False,False,,2025,False,False,False,False
+17,Code or prompts not released,True,True,False,False,1.0,2025,False,False,False,False
+18,Code or prompts not released,True,True,False,False,,2025,False,False,False,False
+19,Code or prompts not released,True,False,False,False,1.0,2024,False,False,False,True
+20,Code or prompts not released,True,False,False,True,1.0,2026,False,True,False,False
+21,Code or prompts not released,True,True,False,False,1.0,2026,False,False,False,False
+22,Code or prompts not released,True,True,False,False,1.0,2026,False,False,False,False
+23,Code or prompts not released,True,True,False,False,1.0,2026,False,False,False,False
+24,Code or prompts not released,True,True,False,True,1.0,2026,False,False,False,False
+25,Code or prompts not released,True,True,False,False,0.0,2026,False,False,False,False
+26,Code or prompts not released,True,False,False,True,1.0,2026,False,False,False,False
+27,Code or prompts not released,True,True,False,False,0.0,2026,False,False,False,False
+29,Code or prompts not released,True,True,False,False,0.0,2026,False,True,False,False
+30,Code or prompts not released,True,True,False,True,1.0,2026,False,True,True,False
+31,Code or prompts not released,True,True,False,False,1.0,2026,False,False,False,False
+33,Code or prompts not released,True,True,False,True,1.0,2026,False,False,True,True
+34,Code or prompts not released,True,False,False,True,1.0,2026,False,True,True,False
+35,Code or prompts not released,True,True,True,True,,2025,False,False,False,True
+36,Code or prompts not released,True,False,False,True,1.0,2026,False,True,True,True
+37,Code or prompts not released,True,True,False,True,1.0,2026,False,True,True,True
+39,Code or prompts not released,True,False,False,False,1.0,2026,False,False,True,True
+40,Code or prompts not released,True,False,False,False,0.0,2026,False,True,True,False
+41,Code or prompts not released,True,True,False,False,1.0,2025,False,True,True,False
+42,Code or prompts not released,True,True,False,False,0.0,2025,False,True,True,False
+43,Code or prompts not released,True,True,False,False,0.0,2026,False,True,False,True
+44,Code or prompts not released,True,True,False,True,1.0,2025,False,True,True,False
+45,Code or prompts not released,True,True,False,True,1.0,2025,False,False,True,False
+46,Code or prompts not released,True,True,False,False,0.0,2025,False,False,True,False
+48,Code or prompts not released,True,True,False,False,1.0,2026,False,True,True,False
+49,Code or prompts not released,True,True,False,False,1.0,2026,False,True,True,False
+50,Code or prompts not released,True,False,False,False,1.0,2026,False,True,True,False
+51,Code or prompts not released,True,False,False,True,1.0,2026,False,True,True,False
+52,Code or prompts not released,True,True,False,False,1.0,2026,False,True,False,False
+53,Code or prompts not released,True,True,True,True,1.0,2026,False,False,True,True
+54,Code or prompts not released,True,False,False,False,1.0,2025,False,True,True,False
+55,Code or prompts not released,True,False,False,True,1.0,2026,False,True,True,False
+56,Code or prompts not released,True,False,True,True,0.0,2025,False,True,True,False
+57,Code or prompts not released,True,False,True,True,1.0,2026,False,True,True,False
+58,Code or prompts not released,True,False,False,False,1.0,2025,False,True,True,False
+59,Code or prompts not released,True,True,False,False,0.0,2026,False,True,True,True
+60,Code or prompts not released,True,True,False,True,1.0,2026,False,True,False,False
+61,Code or prompts not released,True,True,False,False,1.0,2026,False,False,False,True
+62,Code or prompts not released,True,False,True,True,1.0,2026,False,True,True,False
+63,Code or prompts not released,True,False,False,True,0.0,2026,False,True,True,True
+64,Code or prompts not released,True,False,False,False,0.0,2026,False,True,False,False
+67,Code or prompts not released,True,True,False,False,1.0,2026,False,False,False,False
+68,Code or prompts not released,True,True,False,False,0.0,2025,False,False,False,False
+69,Code or prompts not released,True,True,False,True,1.0,2025,False,False,False,False
+71,Code or prompts not released,True,True,False,False,1.0,2026,False,False,False,True
+72,Code or prompts not released,True,True,False,True,0.0,2026,False,False,False,False
+74,Code or prompts not released,True,True,False,False,1.0,2026,False,False,False,False
+75,Code or prompts not released,True,False,False,True,,2026,False,True,False,True
+76,Code or prompts not released,True,True,False,False,1.0,2026,False,True,False,True
+77,Code or prompts not released,True,True,False,False,1.0,2026,True,False,True,False
+78,Code or prompts not released,True,False,False,False,0.0,2026,True,False,True,False
+79,Code or prompts not released,True,True,False,True,1.0,2026,True,False,True,False
+80,Code or prompts not released,True,False,False,True,1.0,2026,True,False,False,True
+81,Code or prompts not released,True,False,False,False,,2026,False,False,True,True
+82,Code or prompts not released,True,False,True,True,,2026,False,True,True,True
+83,Code or prompts not released,True,True,False,False,1.0,2026,False,False,False,True
+84,Code or prompts not released,True,True,False,True,,2026,False,True,True,True
+86,Code or prompts not released,True,True,True,True,,2026,False,False,False,False
+87,Code or prompts not released,True,False,False,True,,2026,False,False,False,False
+90,Code or prompts not released,True,False,False,False,1.0,2026,False,False,False,False
+91,Code or prompts not released,True,True,False,False,1.0,2026,False,False,False,False
+95,Code or prompts not released,True,False,False,False,0.0,2026,False,False,False,False
+97,Code or prompts not released,True,False,False,False,1.0,2026,False,False,False,False
+101,Code or prompts not released,True,False,False,False,1.0,2026,False,False,False,False
+106,Code or prompts not released,True,False,False,False,1.0,2025,False,False,False,False
+107,Code or prompts not released,True,False,False,False,,2025,False,False,True,True
+108,Code or prompts not released,True,False,False,False,1.0,2025,False,False,False,False
+109,Code or prompts not released,True,False,False,False,,2025,False,False,True,False
+113,Code or prompts not released,True,True,False,False,1.0,2025,False,False,False,False
+114,Code or prompts not released,True,True,False,False,1.0,2025,False,False,False,False
+115,Code or prompts not released,True,False,False,False,1.0,2025,False,False,False,False
+116,Code or prompts not released,True,True,False,False,1.0,2025,False,False,False,True
+117,Code or prompts not released,True,False,False,True,,2025,False,True,False,True
+118,Code or prompts not released,True,True,False,False,1.0,2025,False,False,False,False
+119,Code or prompts not released,True,True,False,True,1.0,2025,False,False,False,False
+125,Code or prompts not released,True,True,False,False,1.0,2025,False,False,False,False
+126,Code or prompts not released,True,True,False,False,1.0,2025,False,False,False,False
+127,Code or prompts not released,True,True,False,False,1.0,2025,False,False,False,False
+128,Code or prompts not released,True,False,False,False,0.0,2025,False,True,True,False
+136,Code or prompts not released,True,True,False,False,0.0,2025,False,False,False,False
+138,Code or prompts not released,True,True,False,False,0.0,2025,False,False,False,False
+139,Code or prompts not released,True,False,False,True,1.0,2025,False,True,True,False
+140,Code or prompts not released,True,False,False,False,,2026,True,False,False,False
+141,Code or prompts not released,True,True,False,False,1.0,2026,True,False,False,False
+142,Code or prompts not released,True,True,False,False,0.0,2025,True,False,True,False
+143,Code or prompts not released,True,False,False,False,1.0,2025,True,False,True,True
+147,Code or prompts not released,True,True,False,True,1.0,2026,False,False,False,False
+148,Code or prompts not released,True,True,False,True,1.0,2025,False,False,False,False
+149,Code or prompts not released,True,True,False,False,0.0,2024,False,False,False,True
+151,Code or prompts not released,True,True,True,True,1.0,2026,False,False,False,True
+152,Code or prompts not released,True,True,False,False,1.0,2025,False,False,True,False
+153,Code or prompts not released,True,True,False,False,1.0,2025,False,False,False,False
+154,Code or prompts not released,True,True,False,True,0.0,2025,False,False,False,False
+155,Code or prompts not released,True,False,False,False,1.0,2026,False,False,False,False
+158,Code or prompts not released,True,False,False,True,1.0,2026,False,True,True,False
+159,Code or prompts not released,True,True,False,True,1.0,2026,False,False,False,True
+161,Code or prompts not released,True,True,False,False,1.0,2026,False,False,True,False
+166,Code or prompts not released,True,False,False,False,1.0,2024,False,False,True,False
+167,Code or prompts not released,True,True,False,False,1.0,2024,False,False,False,False
+168,Code or prompts not released,True,True,False,False,0.0,2024,False,False,False,False
+169,Code or prompts not released,True,False,False,False,1.0,2024,False,False,False,False
+170,Code or prompts not released,True,False,True,False,1.0,2024,False,False,True,False
+173,Code or prompts not released,True,True,True,True,0.0,2024,False,False,False,False
+174,Code or prompts not released,True,True,False,False,0.0,2024,False,False,True,True
+175,Code or prompts not released,True,True,False,False,0.0,2024,False,False,True,True
+176,Code or prompts not released,True,True,False,True,0.0,2024,False,False,False,True
+177,Code or prompts not released,True,True,False,False,,2024,False,True,False,True
+178,Code or prompts not released,True,False,False,False,0.0,2024,False,True,True,True
+179,Code or prompts not released,True,False,False,False,0.0,2024,False,True,True,False
+180,Code or prompts not released,True,True,False,False,0.0,2024,False,False,False,False
+181,Code or prompts not released,True,True,False,False,0.0,2024,False,False,False,True
+187,Code or prompts not released,True,True,False,False,0.0,2024,False,False,True,False
+190,Code or prompts not released,True,True,False,True,0.0,2024,False,False,False,False
+191,Code or prompts not released,True,False,False,True,0.0,2026,False,True,True,False
+192,Code or prompts not released,True,False,False,True,0.0,2026,False,True,False,False
+193,Code or prompts not released,True,True,False,False,1.0,2026,False,True,False,False
+194,Code or prompts not released,True,False,False,False,0.0,2026,False,True,True,False
+195,Code or prompts not released,True,False,False,False,1.0,2026,False,True,False,False
+196,Code or prompts not released,True,False,False,False,,2026,False,True,True,False
+197,Code or prompts not released,True,False,False,True,1.0,2026,False,True,False,False
+198,Code or prompts not released,True,False,False,True,,2026,False,True,True,True
+199,Code or prompts not released,True,False,False,False,0.0,2026,False,True,True,False
+200,Code or prompts not released,True,False,False,False,,2026,False,True,True,False
+201,Code or prompts not released,True,False,False,True,1.0,2026,False,True,True,False
+202,Code or prompts not released,True,False,False,True,0.0,2026,True,False,False,True
+203,Code or prompts not released,True,True,False,False,0.0,2026,True,False,True,False
+204,Code or prompts not released,True,True,False,False,0.0,2025,True,False,True,False
+205,Code or prompts not released,True,True,False,True,1.0,2026,True,False,True,False
+206,Code or prompts not released,True,False,False,False,1.0,2026,True,False,True,False
+207,Code or prompts not released,True,False,False,True,1.0,2026,True,False,True,False

@@ -1,0 +1,16 @@
+---
+import Base from '../layouts/Base.astro';
+import siteContent from '../content-in/site.json';
+import AskPrompt from '../components/data/AskPrompt.astro';
+import PlayApp from '../components/play/PlayApp';
+---
+
+<Base title={siteContent.name} description={siteContent.tagline} activeTab="play">
+  <PlayApp client:load />
+  <section id="ask" class="hm-explore-band" aria-labelledby="ask-title">
+    <div class="hm-explore-inner">
+      <h2 id="ask-title" class="hm-explore-title">Ask Claude or ChatGPT or other agents about these studies</h2>
+      <AskPrompt />
+    </div>
+  </section>
+</Base>

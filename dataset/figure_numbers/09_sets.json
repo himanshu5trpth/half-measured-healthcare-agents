@@ -1,0 +1,292 @@
+[
+ {
+  "abilities": {
+   "Planning": true,
+   "Memory": true,
+   "Reflection": true,
+   "External calls": true,
+   "Acts on its own": false
+  },
+  "studies": 32,
+  "assurance": [
+   1,
+   1,
+   1,
+   2,
+   2,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   4,
+   4,
+   4,
+   4,
+   4,
+   4,
+   5,
+   5,
+   5,
+   5,
+   5,
+   5,
+   6,
+   6,
+   6
+  ]
+ },
+ {
+  "abilities": {
+   "Planning": true,
+   "Memory": true,
+   "Reflection": false,
+   "External calls": true,
+   "Acts on its own": false
+  },
+  "studies": 13,
+  "assurance": [
+   1,
+   2,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   3,
+   4,
+   5,
+   5
+  ]
+ },
+ {
+  "abilities": {
+   "Planning": true,
+   "Memory": true,
+   "Reflection": true,
+   "External calls": true,
+   "Acts on its own": true
+  },
+  "studies": 12,
+  "assurance": [
+   2,
+   2,
+   2,
+   3,
+   3,
+   4,
+   4,
+   4,
+   5,
+   5,
+   5,
+   5
+  ]
+ },
+ {
+  "abilities": {
+   "Planning": true,
+   "Memory": false,
+   "Reflection": false,
+   "External calls": true,
+   "Acts on its own": false
+  },
+  "studies": 9,
+  "assurance": [
+   0,
+   1,
+   2,
+   2,
+   3,
+   3,
+   4,
+   4,
+   5
+  ]
+ },
+ {
+  "abilities": {
+   "Planning": true,
+   "Memory": false,
+   "Reflection": true,
+   "External calls": true,
+   "Acts on its own": false
+  },
+  "studies": 8,
+  "assurance": [
+   0,
+   1,
+   2,
+   3,
+   3,
+   4,
+   5,
+   5
+  ]
+ },
+ {
+  "abilities": {
+   "Planning": false,
+   "Memory": false,
+   "Reflection": false,
+   "External calls": true,
+   "Acts on its own": false
+  },
+  "studies": 7,
+  "assurance": [
+   1,
+   1,
+   2,
+   2,
+   2,
+   4,
+   4
+  ]
+ },
+ {
+  "abilities": {
+   "Planning": false,
+   "Memory": false,
+   "Reflection": false,
+   "External calls": false,
+   "Acts on its own": false
+  },
+  "studies": 6,
+  "assurance": [
+   2,
+   2,
+   2,
+   2,
+   2,
+   3
+  ]
+ },
+ {
+  "abilities": {
+   "Planning": false,
+   "Memory": true,
+   "Reflection": true,
+   "External calls": true,
+   "Acts on its own": true
+  },
+  "studies": 6,
+  "assurance": [
+   1,
+   1,
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ {
+  "abilities": {
+   "Planning": true,
+   "Memory": true,
+   "Reflection": false,
+   "External calls": true,
+   "Acts on its own": true
+  },
+  "studies": 6,
+  "assurance": [
+   1,
+   1,
+   2,
+   3,
+   3,
+   4
+  ]
+ },
+ {
+  "abilities": {
+   "Planning": false,
+   "Memory": true,
+   "Reflection": false,
+   "External calls": true,
+   "Acts on its own": false
+  },
+  "studies": 5,
+  "assurance": [
+   0,
+   1,
+   1,
+   4,
+   4
+  ]
+ },
+ {
+  "abilities": {
+   "Planning": true,
+   "Memory": true,
+   "Reflection": true,
+   "External calls": false,
+   "Acts on its own": false
+  },
+  "studies": 5,
+  "assurance": [
+   1,
+   3,
+   3,
+   4,
+   4
+  ]
+ },
+ {
+  "abilities": {
+   "Planning": true,
+   "Memory": false,
+   "Reflection": false,
+   "External calls": true,
+   "Acts on its own": true
+  },
+  "studies": 5,
+  "assurance": [
+   0,
+   2,
+   2,
+   3,
+   3
+  ]
+ },
+ {
+  "abilities": {
+   "Planning": false,
+   "Memory": false,
+   "Reflection": false,
+   "External calls": true,
+   "Acts on its own": true
+  },
+  "studies": 4,
+  "assurance": [
+   2,
+   3,
+   3,
+   3
+  ]
+ },
+ {
+  "abilities": {
+   "Planning": false,
+   "Memory": true,
+   "Reflection": true,
+   "External calls": true,
+   "Acts on its own": false
+  },
+  "studies": 4,
+  "assurance": [
+   0,
+   1,
+   1,
+   2
+  ]
+ }
+]

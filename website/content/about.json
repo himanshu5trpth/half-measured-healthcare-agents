@@ -1,0 +1,57 @@
+{
+ "title": "The Half-Measured Healthcare Agent",
+ "abstract": "Large language model (LLM) agents can plan tasks, utilize tools, and update health records. They rank rare diseases, draft intensive care handoffs, and call people who live alone, with most reports favorable. However, the same abilities let an error enter a record before a clinician reads it, and a high benchmark score does not say who can stop it or who checks the agent after an update. Assurance means an agent is tested, safeguarded, and maintained. To learn whether assurance matches capability, this systematic review screened 206 records and included 147 studies of healthcare agents (81 conference, 52 journal, 14 preprint) from 2024 through September 2026. We coded 51 fields under a taxonomy of 19 dimensions. We found that capability is not assurance. On average, studies reported 71% of the capabilities we counted, but 40% of testing and 25% of safeguards. Capability led testing in 684 of 700 ways to choose the parts. Of 45 studies of agents that act, 24 gave no route to a human decision maker, and only one had both a route and prospective data. More capability did not clearly come with more assurance (rank correlation 0.12, 95% interval −0.04 to 0.27). Maintenance is thinnest. Six studies built, measured, or specified a part, 23 named the need, and in 118 we found no mention. This paper introduces a reference architecture, a blueprint teams can adapt to their own systems, and a 15-item readiness checklist. Healthcare agents are half measured, and evidence must be built alongside ability.",
+ "authors": [
+  {
+   "name": "Himanshu Tripathi",
+   "affiliation": "The University of Alabama, Tuscaloosa, Alabama, USA",
+   "email": "htripathi@crimson.ua.edu"
+  },
+  {
+   "name": "Sagar Neupane",
+   "affiliation": "The University of Alabama, Tuscaloosa, Alabama, USA"
+  },
+  {
+   "name": "Taye Akinrele",
+   "affiliation": "The University of Alabama, Tuscaloosa, Alabama, USA"
+  },
+  {
+   "name": "Joseph Boadi",
+   "affiliation": "The University of Alabama, Tuscaloosa, Alabama, USA"
+  },
+  {
+   "name": "Sudip Mittal",
+   "affiliation": "The University of Alabama, Tuscaloosa, Alabama, USA"
+  },
+  {
+   "name": "Subash Neupane",
+   "affiliation": "The University of Alabama, Tuscaloosa, Alabama, USA"
+  },
+  {
+   "name": "Shahram Rahimi",
+   "affiliation": "The University of Alabama, Tuscaloosa, Alabama, USA"
+  }
+ ],
+ "correspondingAuthor": "Himanshu Tripathi",
+ "lab": {
+  "name": "Predictive Analytics and Technology Integration (PATENT) Lab",
+  "url": "https://sites.ua.edu/patent/"
+ },
+ "method": [
+  "We searched eight sources between 1 and 21 September 2026 and kept 206 records.",
+  "We removed 7 duplicates and read 199 papers in full.",
+  "147 studies met our criteria. They appeared from 2024 through September 2026.",
+  "We coded 51 fields for each study under a taxonomy of 19 dimensions.",
+  "The paper tells the limits of this work, for instance that no agreement statistic is available."
+ ],
+ "whatThisIsNot": [
+  "No certificate and no ranking of systems.",
+  "No medical advice.",
+  "No proof that a system without a report lacks a part.",
+  "No benchmark. The demo shows illustrative patient cases with predefined outputs."
+ ],
+ "funding": "No funding was received for this work.",
+ "conflict": "The authors declare no competing interests. One included study (Tripathi et al. 2026) was written by members of the author team.",
+ "useOfAI": "Some authors utilized an agentic AI tool to enter their own text into the extraction sheet. Claude (Anthropic) helped with the analysis, the figures, the companion website, and the writing of this paper. It also read the full texts for the additional items, namely maintenance, the results of comparisons, the verifier, the log, and the consent check. Claude also compared entries of the extraction sheet with the full texts, first for 21 studies and then for the other 126, and proposed corrections. The replies to the first proposals were entered with a script, and at least one author opened each of these 21 papers. For the second round, the authors opened the papers, checked the proposals, and approved the changes. ChatGPT (OpenAI) assisted with reviewing flagged entries against the papers, preparing responses to the checks, verifying calculations, and revising the manuscript.",
+ "contributions": "Himanshu Tripathi led the research and the writing of the manuscript. He worked with the team to assess study eligibility and decide which studies to include in the final review. Sagar Neupane and Taye Akinrele searched the literature and contributed to drafting the manuscript. Joseph Boadi contributed to drafting the manuscript. Sudip Mittal, Subash Neupane, and Shahram Rahimi supervised the research and reviewed the manuscript."
+}

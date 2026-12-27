@@ -1,0 +1,15 @@
+step,item,records
+identified,IEEE Xplore,77
+identified,ACM Digital Library,54
+identified,Springer,30
+identified,Nature,24
+identified,ArXiv,8
+identified,MedRxiv,6
+identified,ScienceDirect,4
+identified,PubMed,3
+removed,Not LLM-based,35
+removed,No system evaluated,7
+removed,Not agentic,7
+removed,Duplicate,7
+removed,Out of scope,3
+included,Included,147

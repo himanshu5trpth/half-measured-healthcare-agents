@@ -1,0 +1,237 @@
+---
+import '@fontsource-variable/bricolage-grotesque';
+import '@fontsource-variable/public-sans';
+import '@fontsource-variable/azeret-mono';
+import '../styles/tokens.css';
+import '../styles/global.css';
+import siteContent from '../content-in/site.json';
+import aboutContent from '../content-in/about.json';
+import { withBase } from '../lib/base';
+import ThemeToggle from '../components/ThemeToggle';
+import CommandPalette from '../components/CommandPalette';
+import StudyCard from '../components/StudyCard';
+
+interface Props {
+  title: string;
+  description?: string;
+  activeTab?: 'play' | 'blueprint' | 'results' | 'data' | 'about';
+}
+
+const {
+  title,
+  description = siteContent.tagline,
+  activeTab,
+} = Astro.props;
+
+const tabs = [
+  { id: 'play', label: 'Play', href: withBase('') },
+  { id: 'blueprint', label: 'Blueprint', href: withBase('blueprint/') },
+  { id: 'results', label: 'Results', href: withBase('results/') },
+  { id: 'data', label: 'Data', href: withBase('data/') },
+  { id: 'about', label: 'About', href: withBase('about/') },
+] as const;
+
+const fullTitle = title === siteContent.name ? title : `${title} | ${siteContent.shortName}`;
+const siteUrl = new URL(withBase(''), Astro.site).toString();
+const ogImageUrl = new URL(withBase('og-preview.png'), Astro.site).toString();
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'ScholarlyArticle',
+      name: aboutContent.title,
+      headline: aboutContent.title,
+      description: siteContent.tagline,
+      abstract: aboutContent.abstract,
+      url: siteUrl,
+      inLanguage: 'en',
+      dateModified: '2026',
+      author: aboutContent.authors.map((a) => ({
+        '@type': 'Person',
+        name: a.name,
+        affiliation: { '@type': 'Organization', name: a.affiliation },
+      })),
+    },
+    {
+      '@type': 'Dataset',
+      name: `${aboutContent.title} (147 Studies)`,
+      description: 'Structured review dataset of 147 healthcare AI agent studies with 81 coded fields.',
+      url: new URL(withBase('data/'), Astro.site).toString(),
+      inLanguage: 'en',
+      license: 'https://creativecommons.org/licenses/by/4.0/',
+      distribution: [
+        {
+          '@type': 'DataDownload',
+          encodingFormat: 'text/csv',
+          contentUrl: new URL(withBase('download/healthcare_agents_147.csv'), Astro.site).toString(),
+        },
+        {
+          '@type': 'DataDownload',
+          encodingFormat: 'application/json',
+          contentUrl: new URL(withBase('download/studies.json'), Astro.site).toString(),
+        },
+      ],
+    },
+  ],
+};
+---
+
+<!doctype html>
+<html lang="en" data-theme="light" data-mode="concise">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content={siteContent.release.public ? 'index, follow' : 'noindex, nofollow'} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={siteContent.name} />
+    <meta property="og:image" content={ogImageUrl} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <script type="application/ld+json" set:html={JSON.stringify(structuredData)} />
+    <link rel="icon" type="image/svg+xml" href={`data:image/svg+xml,${encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="7" fill="#0E1A2B"/><rect x="6" y="7" width="5" height="18" rx="1.5" fill="#5CA0FF"/><rect x="13.5" y="13" width="5" height="12" rx="1.5" fill="#35C9B0"/><rect x="21" y="17" width="5" height="8" rx="1.5" fill="#F29B58"/></svg>')}`} />
+    <script is:inline>
+      (function () {
+        var doc = document.documentElement;
+        try {
+          if (matchMedia('(prefers-color-scheme: dark)').matches) doc.dataset.theme = 'dark';
+          var t = localStorage.getItem('hm_theme');
+          if (t === 'dark' || t === 'light') doc.dataset.theme = t;
+        } catch (e) {}
+        try {
+          var q = new URLSearchParams(location.search).get('mode');
+          if (q === 'verbose' || q === 'concise') {
+            doc.dataset.mode = q;
+          } else {
+            var m = localStorage.getItem('hm_mode');
+            if (m === 'verbose' || m === 'concise') doc.dataset.mode = m;
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="hm-skip" href="#main">Skip to main content</a>
+
+    <header class="hm-header">
+      <div class="hm-header-inner">
+        <a class="hm-brand" href={withBase('')} data-tab-link="true">
+          <span class="hm-brand-mark" aria-hidden="true">
+            <span class="hm-brand-dot can-do"></span>
+            <span class="hm-brand-dot tested"></span>
+            <span class="hm-brand-dot safe"></span>
+          </span>
+          <span>{siteContent.shortName}</span>
+        </a>
+
+        <nav class="hm-nav" aria-label="Main navigation">
+          {tabs.map((tab) => (
+            <a
+              class="hm-nav-link"
+              href={tab.href}
+              aria-current={activeTab === tab.id ? 'page' : undefined}
+              data-tab-link="true"
+            >
+              {tab.label}
+            </a>
+          ))}
+        </nav>
+
+        <div class="hm-controls">
+          <button
+            type="button"
+            class="hm-icon-btn"
+            title="Search (Ctrl+K)"
+            data-open-search="true"
+          >
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <span class="hm-search-label">Search</span>
+            <span class="hm-kbd hm-search-kbd" aria-hidden="true">Ctrl K</span>
+          </button>
+          <ThemeToggle client:load />
+        </div>
+      </div>
+    </header>
+
+    <main id="main" class="hm-main" tabindex="-1">
+      <slot />
+    </main>
+
+    <footer class="hm-footer">
+      <div class="hm-footer-inner">
+        <span>{siteContent.name}</span>
+        <div class="hm-footer-links">
+          <a href={withBase('blueprint/')} data-tab-link="true">Blueprint</a>
+          <a href={withBase('results/')} data-tab-link="true">Results</a>
+          <a href={withBase('data/')} data-tab-link="true">Data</a>
+          <a href={withBase('about/')} data-tab-link="true">About</a>
+        </div>
+      </div>
+    </footer>
+
+    <CommandPalette client:idle />
+    <StudyCard client:idle />
+
+    <script is:inline>
+      (function () {
+        function syncTabLinks(mode) {
+          var links = document.querySelectorAll('a[data-tab-link="true"]');
+          links.forEach(function (a) {
+            try {
+              var u = new URL(a.getAttribute('href'), location.origin);
+              if (mode === 'verbose') {
+                u.searchParams.set('mode', 'verbose');
+              } else {
+                u.searchParams.delete('mode');
+              }
+              a.setAttribute('href', u.pathname + u.search + u.hash);
+            } catch (e) {}
+          });
+        }
+
+        function currentMode() {
+          return document.documentElement.dataset.mode === 'verbose' ? 'verbose' : 'concise';
+        }
+
+        function requestOpenSearch() {
+          window.__hmOpenSearch = true;
+          window.dispatchEvent(new CustomEvent('hm-open-search'));
+        }
+
+        syncTabLinks(currentMode());
+        window.addEventListener('hm-mode-change', function (ev) {
+          syncTabLinks(ev.detail === 'verbose' ? 'verbose' : 'concise');
+        });
+
+        document.addEventListener('keydown', function (ev) {
+          if ((ev.ctrlKey || ev.metaKey) && ev.key && ev.key.toLowerCase() === 'k') {
+            ev.preventDefault();
+            requestOpenSearch();
+          }
+        });
+
+        document.addEventListener('click', function (ev) {
+          var trigger = ev.target && ev.target.closest ? ev.target.closest('[data-open-search="true"]') : null;
+          if (trigger) {
+            ev.preventDefault();
+            requestOpenSearch();
+          }
+        });
+
+        document.addEventListener('pointermove', function (ev) {
+          var card = ev.target && ev.target.closest ? ev.target.closest('.hm-spotlight') : null;
+          if (!card) return;
+          var r = card.getBoundingClientRect();
+          card.style.setProperty('--mx', ev.clientX - r.left + 'px');
+          card.style.setProperty('--my', ev.clientY - r.top + 'px');
+        }, { passive: true });
+      })();
+    </script>
+  </body>
+</html>

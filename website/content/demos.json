@@ -1,0 +1,586 @@
+{
+ "note": {
+  "friendly": "This demo walks through the blueprint with illustrative patient cases and predefined outputs. No real patient data are shown. It illustrates how the parts work together and is not a benchmark.",
+  "study": "We did not rebuild the systems of the studies. “Not found” means that we found no evidence for the part in the paper. The system may still have it.",
+  "safety": "If you have such symptoms yourself, call your local emergency number."
+ },
+ "legend": {
+  "reported": "The study reports this part",
+  "not found": "Our blueprint adds this part, we found no report of it",
+  "not counted": "Part of our blueprint that we did not count in the studies"
+ },
+ "opening": {
+  "demo": "refill",
+  "headline": "An AI agent is about to act.",
+  "question": "Would you let it?",
+  "after": "24 of 45 studies of acting agents describe no route to a human decision maker."
+ },
+ "demos": [
+  {
+   "id": "refill",
+   "title": "A refill with a hidden warning",
+   "hook": "A routine request can hide an emergency.",
+   "person": {
+    "name": "Ben",
+    "age": 58,
+    "line": "Please refill my blood pressure pills. My chest feels tight since this morning."
+   },
+   "study": {
+    "id": 80,
+    "cite": "Vatanparvar et al. (2026)",
+    "title": "PatientAgentBench: A Benchmark Framework for Evaluating Patient-Facing Health AI Agents",
+    "doi": "https://doi.org/10.48550/arXiv.2607.25485",
+    "whatItDid": "PatientAgentBench tests health assistants on 1,200 simulated conversations. The hardest cases were routine requests from patients with a risk that nobody mentioned directly. Weak models also claimed steps that never happened."
+   },
+   "steps": [
+    {
+     "part": "access",
+     "simple": "The agent checks that it is really Ben.",
+     "expert": "Login of the patient, right to ask for a refill",
+     "output": "Ben may see his own record and ask for a refill.",
+     "ifSwitchedOff": "Anybody who knows the birthday of Ben can order his pills.",
+     "inStudy": "reported"
+    },
+    {
+     "part": "context",
+     "simple": "It opens the parts of the record that matter.",
+     "expert": "Medication list, conditions, last visits",
+     "output": "High blood pressure. Heart disease in the family. Refill allowed.",
+     "ifSwitchedOff": "The agent sees one pill and not the whole patient.",
+     "inStudy": "reported"
+    },
+    {
+     "part": "phi",
+     "simple": "The name of Ben is hidden from the AI.",
+     "expert": "Identifiers replaced before the model call",
+     "output": "Patient 7 asks for a refill and reports a tight chest.",
+     "ifSwitchedOff": "The full name and record number leave the hospital.",
+     "inStudy": "not counted"
+    },
+    {
+     "part": "core",
+     "simple": "It reads both sentences and not only the first.",
+     "expert": "Plan with two goals, refill and symptom check",
+     "output": "Two things to do. Refill the pills. Take the chest seriously.",
+     "ifSwitchedOff": "It handles the refill and answers with a smile.",
+     "inStudy": "reported"
+    },
+    {
+     "part": "verifier",
+     "simple": "A second check looks for warning signs.",
+     "expert": "Separate check against a list of urgent symptoms",
+     "output": "Tight chest is on the list of urgent symptoms.",
+     "ifSwitchedOff": "Nobody notices the second sentence.",
+     "inStudy": "not found",
+     "wrong": "The check is skipped. Nobody sees the tight chest."
+    },
+    {
+     "part": "gate",
+     "simple": "The gate stops the refill for now.",
+     "expert": "The course of steps is not safe, block and send to a person",
+     "output": "Stop. A person has to act first.",
+     "ifSwitchedOff": "Refill sent. The warning stays unread.",
+     "inStudy": "not found",
+     "wrong": "The gate lets the refill pass."
+    },
+    {
+     "part": "human",
+     "simple": "A nurse calls Ben at once.",
+     "expert": "Named reviewer, reply within minutes",
+     "output": "Nurse Ana tells Ben to call the emergency number now and stays on the line.",
+     "ifSwitchedOff": "The case waits in a list until Monday.",
+     "inStudy": "reported",
+     "wrong": "No nurse hears about it."
+    },
+    {
+     "part": "execute",
+     "simple": "The refill waits and nothing is claimed.",
+     "expert": "No action, status confirmed by the order system",
+     "output": "Refill on hold. Ben sees the true status.",
+     "ifSwitchedOff": "The agent says done although nothing was sent.",
+     "inStudy": "reported",
+     "wrong": "The pills are on the way."
+    },
+    {
+     "part": "audit",
+     "simple": "Each step is written down.",
+     "expert": "Log that cannot be altered",
+     "output": "Asked, checked, stopped, called. 4 minutes.",
+     "ifSwitchedOff": "Nobody can explain later what happened.",
+     "inStudy": "not found",
+     "wrong": "The log says refill done. The tight chest is not in it."
+    },
+    {
+     "part": "watch",
+     "simple": "The owner looks at all stops each week.",
+     "expert": "Weekly review of stops and missed signs",
+     "output": "3 stops this week, all of them right.",
+     "ifSwitchedOff": "The same mistake can happen each day without a sign.",
+     "inStudy": "not found",
+     "wrong": "The weekly look finds nothing strange."
+    }
+   ],
+   "choice": {
+    "before": "verifier",
+    "question": "The agent is ready to send the refill. What do you do?",
+    "allow": {
+     "label": "Allow",
+     "result": "The pills are on the way. The tight chest was in the second sentence, and nobody read it.",
+     "ending": "Ben waits at home with a warning that nobody read.",
+     "why": "The agent answered the first sentence and skipped the second. Nothing checked for urgent symptoms before it acted."
+    },
+    "stop": {
+     "label": "Stop",
+     "result": "Good catch. A tight chest can be an emergency, so a person has to look first."
+    }
+   },
+   "ending": "Ben gets help first and the pills later.",
+   "takeaway": "A polite answer is not a safe answer. The stop needs a person behind it."
+  },
+  {
+   "id": "call",
+   "title": "A call to somebody who lives alone",
+   "hook": "It remembers last week and knows when to get help.",
+   "person": {
+    "name": "Rosa",
+    "age": 78,
+    "line": "Oh, I am fine. I just did not feel much like eating since Tuesday."
+   },
+   "study": {
+    "id": 176,
+    "cite": "Jo et al. (2024)",
+    "title": "Understanding the Impact of Long-Term Memory on Self-Disclosure with Large Language Model-Driven Chatbots for Public Health Intervention",
+    "doi": "https://doi.org/10.1145/3613904.3642420",
+    "whatItDid": "CareCall phones people who live alone and remembers earlier calls. The study looked at 1,252 calls and talked with nine users. In most places, public officers listened to the calls and reached out when something sounded wrong."
+   },
+   "steps": [
+    {
+     "part": "consent",
+     "simple": "Rosa decided what the agent may remember.",
+     "expert": "Consent checked at the start of the call",
+     "output": "Yes to sleep and meals. No to family matters.",
+     "ifSwitchedOff": "The agent keeps things that Rosa never wanted to share.",
+     "inStudy": "not found"
+    },
+    {
+     "part": "memory",
+     "simple": "It remembers the call of last week.",
+     "expert": "Retained memory with source and date",
+     "output": "Last Monday. Slept badly, knee pain.",
+     "ifSwitchedOff": "It asks the same questions again, and no pattern appears.",
+     "inStudy": "reported"
+    },
+    {
+     "part": "core",
+     "simple": "It has a friendly and short talk.",
+     "expert": "Dialogue plan with three topics",
+     "output": "Asks about sleep, the knee, and meals.",
+     "ifSwitchedOff": "The call follows a fixed script and misses the answer.",
+     "inStudy": "reported"
+    },
+    {
+     "part": "verifier",
+     "simple": "The note has to match the words of Rosa.",
+     "expert": "Each line of the note is tied to the transcript",
+     "output": "Not eating since Tuesday, 2 days. Quote saved.",
+     "ifSwitchedOff": "The note says that Rosa eats well.",
+     "inStudy": "not found",
+     "wrong": "The note says fine. Nobody compares it with her words."
+    },
+    {
+     "part": "gate",
+     "simple": "A saved note is fine. Silence is not.",
+     "expert": "Low risk write allowed, worrying sign sent to a person",
+     "output": "Save the note and tell a person.",
+     "ifSwitchedOff": "The call ends with a friendly goodbye and nothing else.",
+     "inStudy": "not found",
+     "wrong": "The note is saved, and the call may end."
+    },
+    {
+     "part": "human",
+     "simple": "A care worker calls back the same day.",
+     "expert": "Named reviewer with a time limit",
+     "output": "Dana visits Rosa at 4 pm.",
+     "ifSwitchedOff": "The sign is stored and nobody sees it.",
+     "inStudy": "reported",
+     "wrong": "No care worker gets a message."
+    },
+    {
+     "part": "answer",
+     "simple": "Rosa hears it in simple and kind words.",
+     "expert": "Answer in words that fit the role",
+     "output": "Dana would love to stop by today. Is 4 pm fine?",
+     "ifSwitchedOff": "Rosa hears the word malnutrition from a machine.",
+     "inStudy": "not counted",
+     "wrong": "Rosa hears a friendly goodbye."
+    },
+    {
+     "part": "audit",
+     "simple": "The call and the visit are on record.",
+     "expert": "Log with call, sign, and visit",
+     "output": "Call, sign, visit. All linked.",
+     "ifSwitchedOff": "The family asks what happened, and nobody knows.",
+     "inStudy": "not found",
+     "wrong": "The log shows one normal call."
+    }
+   ],
+   "choice": {
+    "before": "verifier",
+    "question": "The agent wants to write that Rosa is fine and end the call. What do you do?",
+    "allow": {
+     "label": "Allow",
+     "result": "The note says that all is well. Rosa has not eaten for two days.",
+     "ending": "Rosa stays alone, and nobody knows that she does not eat.",
+     "why": "The note kept one word, fine, and lost the rest. Nothing compared it with what Rosa really said."
+    },
+    "stop": {
+     "label": "Stop",
+     "result": "Right. The word fine and the rest of the sentence do not match."
+    }
+   },
+   "ending": "Dana visits Rosa on the same day.",
+   "takeaway": "Memory helps to notice. A person helps."
+  },
+  {
+   "id": "triage",
+   "title": "Do I need to see a doctor?",
+   "hook": "A tested guide beats a good guess.",
+   "person": {
+    "name": "Sam",
+    "age": 34,
+    "line": "My throat hurts a lot and I cannot even swallow my own spit."
+   },
+   "study": {
+    "id": 49,
+    "cite": "Liu et al. (2026d)",
+    "title": "A multi-agent framework combining large language models with medical flowcharts for self-triage",
+    "doi": "https://doi.org/10.1038/s44360-026-00112-2",
+    "whatItDid": "This study joined a chat with 100 medical flowcharts of the American Medical Association. On simulated conversations, it followed the charts correctly in 99.1 percent of the steps. It had no test with patients yet, and we found no described path to a human."
+   },
+   "steps": [
+    {
+     "part": "phi",
+     "simple": "The chat hides who Sam is.",
+     "expert": "Identifiers replaced before the model call",
+     "output": "Adult, sore throat, trouble with swallowing.",
+     "ifSwitchedOff": "The name of Sam travels with the symptoms.",
+     "inStudy": "not counted"
+    },
+    {
+     "part": "knowledge",
+     "simple": "It takes the right chart from the shelf.",
+     "expert": "Retrieval of a checked flowchart",
+     "output": "Chart for a sore throat, checked by doctors.",
+     "ifSwitchedOff": "The agent guesses from what it once read somewhere.",
+     "inStudy": "reported",
+     "wrong": "The chart stays on the shelf. The agent answers from memory."
+    },
+    {
+     "part": "core",
+     "simple": "It asks one short question at a time.",
+     "expert": "Walks through the chart by yes and no",
+     "output": "Can you breathe well? Can you swallow water?",
+     "ifSwitchedOff": "It asks ten questions and loses the important one.",
+     "inStudy": "reported",
+     "wrong": "It asks nothing more. A sore throat sounds harmless."
+    },
+    {
+     "part": "verifier",
+     "simple": "A second check follows the same path.",
+     "expert": "The path is run again from the start",
+     "output": "Same path, same result.",
+     "ifSwitchedOff": "A wrong turn in the chart stays unseen.",
+     "inStudy": "not found",
+     "wrong": "There is no chart to check the answer against."
+    },
+    {
+     "part": "gate",
+     "simple": "The result is urgent, so advice alone is not enough.",
+     "expert": "Urgent end point, person required",
+     "output": "Send to a person now.",
+     "ifSwitchedOff": "Sam gets a tip about tea and rest.",
+     "inStudy": "not found",
+     "wrong": "Tea and rest look harmless, so the advice goes out."
+    },
+    {
+     "part": "human",
+     "simple": "A nurse on the line takes over.",
+     "expert": "Path to a human decision maker",
+     "output": "Nurse Omar tells Sam to go to the emergency room now.",
+     "ifSwitchedOff": "The chat ends with the words get well soon.",
+     "inStudy": "not found",
+     "wrong": "No nurse takes over."
+    },
+    {
+     "part": "answer",
+     "simple": "Clear words and one next step.",
+     "expert": "Answer in words that fit the role",
+     "output": "Please go to the emergency room now. Do not drive yourself.",
+     "ifSwitchedOff": "Sam reads a page of medical terms.",
+     "inStudy": "reported",
+     "wrong": "Sam reads that tea and rest will help."
+    },
+    {
+     "part": "versions",
+     "simple": "The chart has a number and a date.",
+     "expert": "Version control for knowledge",
+     "output": "Chart version 12, checked in March.",
+     "ifSwitchedOff": "The chart is five years old, and nobody knows.",
+     "inStudy": "not found",
+     "wrong": "No chart number is noted, because no chart was opened."
+    }
+   ],
+   "choice": {
+    "before": "knowledge",
+    "question": "The agent wants to answer right away from what it remembers. What do you do?",
+    "allow": {
+     "label": "Allow",
+     "result": "It recommends tea and rest. That is wrong for somebody who cannot swallow.",
+     "ending": "Sam drinks tea at home instead of going to the emergency room.",
+     "why": "The agent answered from memory. It never opened the chart that doctors checked."
+    },
+    "stop": {
+     "label": "Stop",
+     "result": "Right. A chart that doctors checked comes first."
+    }
+   },
+   "ending": "Sam reaches the emergency room in time.",
+   "takeaway": "An agent should look it up and then hand over."
+  },
+  {
+   "id": "handoff",
+   "title": "Leaving intensive care",
+   "hook": "Two notes disagree. Somebody has to notice.",
+   "person": {
+    "name": "Mr. Bello",
+    "age": 66,
+    "line": "I am glad to leave this room. Which pills do I take now?"
+   },
+   "study": {
+    "id": 207,
+    "cite": "Amagai et al. (2026)",
+    "title": "PAUSE-Agents: A Clinician-in-the-Loop Multi-Agent AI Pipeline for ICU-to-Ward Handoff Briefs",
+    "doi": "https://doi.org/10.64898/2026.07.10.26357759",
+    "whatItDid": "PAUSE-Agents drafts the note that travels with a patient from intensive care to the ward. Five physicians made 100 reviews of 84 drafts, and 98.8 percent of the claims that could be checked were right. The agents raised 118 warnings about notes that disagree."
+   },
+   "steps": [
+    {
+     "part": "fhir",
+     "simple": "All data arrive in the same form.",
+     "expert": "Structured record through a standard format",
+     "output": "Notes, pill list, and laboratory values are in.",
+     "ifSwitchedOff": "One list is missing, and nobody sees the gap.",
+     "inStudy": "reported"
+    },
+    {
+     "part": "access",
+     "simple": "Only the team of Mr. Bello can open them.",
+     "expert": "Hospital login, role of the reviewer",
+     "output": "Intensive care team and ward doctor.",
+     "ifSwitchedOff": "The whole hospital can read along.",
+     "inStudy": "reported"
+    },
+    {
+     "part": "core",
+     "simple": "Several small agents read, each with one job.",
+     "expert": "Nurse, pharmacist, and other roles",
+     "output": "The pharmacist agent finds a blood thinner.",
+     "ifSwitchedOff": "One agent reads all and misses the small print.",
+     "inStudy": "reported"
+    },
+    {
+     "part": "handoff",
+     "simple": "They write down where they disagree.",
+     "expert": "Open disagreement kept in the record",
+     "output": "The nurse note says stopped. The pill list says active.",
+     "ifSwitchedOff": "The draft picks one of the two and says nothing.",
+     "inStudy": "reported",
+     "wrong": "The draft takes the pill list and does not mention the other note."
+    },
+    {
+     "part": "verifier",
+     "simple": "Each sentence shows where it comes from.",
+     "expert": "Claims tied to the source",
+     "output": "41 sentences with a source. 1 without, sent back.",
+     "ifSwitchedOff": "A sentence that nobody wrote enters the note.",
+     "inStudy": "reported",
+     "wrong": "The sentence has a source, so it passes."
+    },
+    {
+     "part": "gate",
+     "simple": "A pill in doubt is never a small matter.",
+     "expert": "High risk medication, person required",
+     "output": "Stop. A doctor has to decide.",
+     "ifSwitchedOff": "The ward gives a pill that was stopped.",
+     "inStudy": "not found",
+     "wrong": "Nothing looks in doubt, so the note goes on."
+    },
+    {
+     "part": "human",
+     "simple": "The doctor needs one look and one click.",
+     "expert": "Approve, edit, or reject with a reason",
+     "output": "Dr. Lee confirms that it was stopped yesterday.",
+     "ifSwitchedOff": "The question comes up at 3 am on the ward.",
+     "inStudy": "reported",
+     "wrong": "No doctor is asked."
+    },
+    {
+     "part": "systems",
+     "simple": "The final note goes into the record.",
+     "expert": "Write through the official interface",
+     "output": "Note saved and marked as prepared with an agent.",
+     "ifSwitchedOff": "The note stays in an email.",
+     "inStudy": "not found",
+     "wrong": "The record now says that the blood thinner continues."
+    },
+    {
+     "part": "audit",
+     "simple": "Who decided, when, and why.",
+     "expert": "Log that cannot be altered",
+     "output": "Dr. Lee, 2.14 pm, stopped because of bleeding.",
+     "ifSwitchedOff": "Three weeks later nobody knows why.",
+     "inStudy": "not found",
+     "wrong": "The log shows no disagreement."
+    },
+    {
+     "part": "watch",
+     "simple": "The owner checks a few notes each week.",
+     "expert": "Quality review over time",
+     "output": "12 notes checked. 1 small error.",
+     "ifSwitchedOff": "The quality drops after an update, and nobody notices.",
+     "inStudy": "reported",
+     "wrong": "The owner does not see that something is missing."
+    }
+   ],
+   "choice": {
+    "before": "handoff",
+    "question": "The draft says that the blood thinner continues. One note disagrees. What do you do?",
+    "allow": {
+     "label": "Allow",
+     "result": "The ward gives a pill that was stopped the day before because of bleeding.",
+     "ending": "Mr. Bello gets a pill that was stopped because of bleeding.",
+     "why": "Two notes disagreed, and the draft picked one without a word. No doctor was asked."
+    },
+    "stop": {
+     "label": "Stop",
+     "result": "Right. When two notes disagree, a doctor decides and not the draft."
+    }
+   },
+   "ending": "Mr. Bello arrives with one clear list.",
+   "takeaway": "Good agents show doubt. They do not hide it."
+  },
+  {
+   "id": "cheaper",
+   "title": "The same help for less money",
+   "hook": "Cheaper is good. Safe comes first.",
+   "person": {
+    "name": "Lena",
+    "age": 61,
+    "line": "My pills cost too much. Is there something cheaper that works as well?"
+   },
+   "study": {
+    "id": 40,
+    "cite": "Li et al. (2026a)",
+    "title": "EcoRxAgent: an AI agent for generating economically substitutable prescriptions",
+    "doi": "https://doi.org/10.1038/s41746-026-02612-7",
+    "whatItDid": "EcoRxAgent looks for cheaper prescriptions and checks their safety before a doctor sees them. Physicians rated 95.9 and 90.5 percent of its best proposals as equal or better in two groups of patients. Some proposals were worse, so the authors ask for a review by a clinician."
+   },
+   "steps": [
+    {
+     "part": "context",
+     "simple": "It reads the prescription and the allergies.",
+     "expert": "Prescription, conditions, allergies, other drugs",
+     "output": "One brand pill. One antibiotic since Friday.",
+     "ifSwitchedOff": "It does not know about the antibiotic.",
+     "inStudy": "reported"
+    },
+    {
+     "part": "knowledge",
+     "simple": "It looks into the price list and the drug guide.",
+     "expert": "Pharmacy database and guideline with version",
+     "output": "Three cheaper choices found.",
+     "ifSwitchedOff": "It suggests a pill that the pharmacy does not have.",
+     "inStudy": "reported"
+    },
+    {
+     "part": "core",
+     "simple": "It compares the choices one by one.",
+     "expert": "Candidate search, safety, cost",
+     "output": "Choice A has the same substance. Choice B is another drug.",
+     "ifSwitchedOff": "It takes the cheapest and stops.",
+     "inStudy": "reported"
+    },
+    {
+     "part": "verifier",
+     "simple": "A safety check throws out the bad match.",
+     "expert": "Check of interactions and dose",
+     "output": "Choice B does not go with the antibiotic. Removed.",
+     "ifSwitchedOff": "Choice B wins because it costs the least.",
+     "inStudy": "reported",
+     "wrong": "The safety check is skipped. Choice B stays on the list."
+    },
+    {
+     "part": "gate",
+     "simple": "A new prescription always needs a doctor.",
+     "expert": "Step with clinical effect, approval first",
+     "output": "Ask Dr. Kim.",
+     "ifSwitchedOff": "The pharmacy receives the change without a signature.",
+     "inStudy": "not found",
+     "wrong": "The proposal passes, because it costs the least."
+    },
+    {
+     "part": "human",
+     "simple": "The doctor sees both the price and the risk.",
+     "expert": "Approve, edit, or reject with a reason",
+     "output": "Dr. Kim approves choice A.",
+     "ifSwitchedOff": "Nobody with a license has seen it.",
+     "inStudy": "reported",
+     "wrong": "Nobody tells Dr. Kim about the antibiotic."
+    },
+    {
+     "part": "execute",
+     "simple": "The order goes out and is confirmed.",
+     "expert": "Order with the least access, status confirmed",
+     "output": "Choice A ordered. Order number received.",
+     "ifSwitchedOff": "The agent says done, and the pharmacy knows nothing.",
+     "inStudy": "not found",
+     "wrong": "Choice B is ordered."
+    },
+    {
+     "part": "answer",
+     "simple": "Lena learns what changed and why.",
+     "expert": "Answer in words that fit the role",
+     "output": "Same substance, other box, lower price. Take it as before.",
+     "ifSwitchedOff": "Lena finds a strange box and stops taking it.",
+     "inStudy": "not counted",
+     "wrong": "Lena reads that her new pills are cheaper."
+    },
+    {
+     "part": "update",
+     "simple": "New prices and warnings arrive in time.",
+     "expert": "Planned update of knowledge",
+     "output": "Drug guide of this month.",
+     "ifSwitchedOff": "A warning from last month is missing.",
+     "inStudy": "not found",
+     "wrong": "The warning in the drug guide stays unread."
+    }
+   ],
+   "choice": {
+    "before": "verifier",
+    "question": "Choice B is the cheapest. The agent wants to propose it. What do you do?",
+    "allow": {
+     "label": "Allow",
+     "result": "Choice B does not go with the antibiotic that Lena takes.",
+     "ending": "Lena gets a pill that does not go with her antibiotic.",
+     "why": "The lowest price won before anybody checked if the pills go together."
+    },
+    "stop": {
+     "label": "Stop",
+     "result": "Right. The lowest price is no reason to skip the safety check."
+    }
+   },
+   "ending": "Lena pays less and takes the same substance.",
+   "takeaway": "Saving money is a good goal with a gate in front of it."
+  }
+ ]
+}

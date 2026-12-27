@@ -1,0 +1,22 @@
+task,act,No real patient data,Past patient data,Pilot,Prospective data
+Diagnosis,Acts after approval,0,1,0,0
+Diagnosis,Acts on its own,3,8,0,0
+Diagnosis,Only advises,7,19,2,1
+Documentation,Acts on its own,1,2,0,0
+Documentation,Only advises,2,7,1,1
+Medical QA,Acts after approval,1,0,0,0
+Medical QA,Acts on its own,2,0,0,0
+Medical QA,Only advises,9,4,0,0
+Patient engagement,Acts after approval,1,0,0,1
+Patient engagement,Acts on its own,3,0,2,0
+Patient engagement,Only advises,3,1,8,2
+Research,Acts after approval,0,1,0,0
+Research,Acts on its own,1,4,0,0
+Research,Only advises,0,4,0,0
+Risk prediction,Acts after approval,1,0,0,0
+Risk prediction,Acts on its own,0,5,0,0
+Risk prediction,Only advises,0,8,1,0
+Treatment,Acts on its own,0,1,0,0
+Treatment,Only advises,3,8,0,1
+Workflow,Acts on its own,9,4,0,0
+Workflow,Only advises,1,2,0,0

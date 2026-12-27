@@ -1,0 +1,134 @@
+/* Design tokens: Clinical Instrument Atelier */
+
+:root {
+  color-scheme: light;
+
+  /* Core surfaces */
+  --bg: #f4f7fa;
+  --surface: #ffffff;
+  --well: #e9eff5;
+  --ink: #0e1a2b;
+  --ink-muted: #3d5068;
+  --border: #cfd9e4;
+  --border-strong: #9fb0c4;
+  --header-bg: rgba(244, 247, 250, 0.96);
+
+  /* Action accents */
+  --accent: #0e1a2b;
+  --accent-ink: #ffffff;
+  --accent-hover: #1e324d;
+  --focus-ring: #1858b8;
+
+  /* Decision feedback tokens (calm, clinical) */
+  --allow-bg: #eef2f6;
+  --allow-border: #8fa3b8;
+  --allow-ink: #1e324d;
+  --stop-bg: #fdf0e5;
+  --stop-border: #b45714;
+  --stop-ink: #8f420c;
+
+  /* Tri-group invariant semantic tokens (Light Mode, WCAG AA >= 4.5:1) */
+  --can-do: #1858b8;
+  --can-do-tint: #e6f0fd;
+  --can-do-border: rgba(24, 88, 184, 0.28);
+
+  --tested: #0b7a68;
+  --tested-tint: #e2f5f1;
+  --tested-border: rgba(11, 122, 104, 0.28);
+
+  --safe: #b45714;
+  --safe-ink: #8f420c;
+  --safe-tint: #fdf0e5;
+  --safe-border: rgba(180, 87, 20, 0.3);
+
+  /* Diagram frame invariant */
+  --diagram-bg: #ffffff;
+  --diagram-border: #cfd9e4;
+
+  /* Elevation */
+  --shadow-xs: 0 1px 2px rgba(14, 26, 43, 0.05);
+  --shadow-sm: 0 4px 12px rgba(14, 26, 43, 0.06), 0 1px 3px rgba(14, 26, 43, 0.04);
+  --shadow-md: 0 12px 32px rgba(14, 26, 43, 0.08), 0 2px 6px rgba(14, 26, 43, 0.04);
+
+  /* Spotlight */
+  --spotlight-color: rgba(24, 88, 184, 0.08);
+
+  /* Typography */
+  --font-display: 'Bricolage Grotesque Variable', 'Bricolage Grotesque', system-ui, -apple-system, sans-serif;
+  --font-body: 'Public Sans Variable', 'Public Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Azeret Mono Variable', 'Azeret Mono', ui-monospace, SFMono-Regular, monospace;
+
+  /* Type scale */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.875rem;
+  --text-3xl: clamp(2rem, 4.2vw, 2.85rem);
+  --text-hero: clamp(2.35rem, 6vw, 4.25rem);
+
+  /* Layout and radii */
+  --container: 1180px;
+  --container-narrow: 780px;
+  --header-h: 64px;
+  --radius-xs: 6px;
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease-spring: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 140ms;
+  --dur-base: 220ms;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg: #0b1320;
+  --surface: #121e30;
+  --well: #080e18;
+  --ink: #edf3fa;
+  --ink-muted: #9fb2c9;
+  --border: #22344d;
+  --border-strong: #375175;
+  --header-bg: rgba(11, 19, 32, 0.96);
+
+  --accent: #edf3fa;
+  --accent-ink: #0b1320;
+  --accent-hover: #d7e4f2;
+  --focus-ring: #5ca0ff;
+
+  --allow-bg: #17253a;
+  --allow-border: #3a557a;
+  --allow-ink: #edf3fa;
+  --stop-bg: rgba(242, 155, 88, 0.14);
+  --stop-border: #f29b58;
+  --stop-ink: #f8b783;
+
+  /* Tri-group invariant semantic tokens (Dark Mode, WCAG AA >= 4.5:1) */
+  --can-do: #5ca0ff;
+  --can-do-tint: rgba(92, 160, 255, 0.14);
+  --can-do-border: rgba(92, 160, 255, 0.34);
+
+  --tested: #35c9b0;
+  --tested-tint: rgba(53, 201, 176, 0.14);
+  --tested-border: rgba(53, 201, 176, 0.34);
+
+  --safe: #f29b58;
+  --safe-ink: #f29b58;
+  --safe-tint: rgba(242, 155, 88, 0.14);
+  --safe-border: rgba(242, 155, 88, 0.36);
+
+  /* Diagram stays on a crisp light card in dark mode */
+  --diagram-bg: #ffffff;
+  --diagram-border: #375175;
+
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-sm: 0 6px 18px rgba(0, 0, 0, 0.28), 0 1px 3px rgba(0, 0, 0, 0.24);
+  --shadow-md: 0 16px 40px rgba(0, 0, 0, 0.42), 0 2px 8px rgba(0, 0, 0, 0.3);
+
+  --spotlight-color: rgba(92, 160, 255, 0.12);
+}

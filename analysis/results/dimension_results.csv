@@ -1,0 +1,70 @@
+id,name,k1,n1,k0,n0,est,lo,hi,p,method,note
+M01,Talk about looking after the system in use,29,147,,,0.19727891156462585,0.14101667134288653,0.2689598649766497,,"Share, Wilson interval",
+M01,"Build, measure or specify a part of it",6,147,,,0.04081632653061224,0.018838561435727368,0.08618202736356909,,"Share, Wilson interval",
+M02,Watch performance or drift,12,147,,,0.08163265306122448,0.04731230080355687,0.13726201343580213,,"Share, Wilson interval",
+M02,Update knowledge or guidelines,9,147,,,0.061224489795918366,0.03254150178396888,0.11225594973535885,,"Share, Wilson interval",
+M02,Update model or software,11,147,,,0.07482993197278912,0.04229500478273306,0.1290203552166155,,"Share, Wilson interval",
+M02,Version and change control,6,147,,,0.04081632653061224,0.018838561435727368,0.08618202736356909,,"Share, Wilson interval",
+M02,Handle incidents,1,147,,,0.006802721088435374,0.0012018583516737805,0.03752395924757055,,"Share, Wilson interval",
+M02,Retire the system,1,147,,,0.006802721088435374,0.0012018583516737805,0.03752395924757055,,"Share, Wilson interval",
+M02,Any update,18,147,,,0.12244897959183673,0.078875707383624,0.18525233229579757,,"Share, Wilson interval",
+M03,Systems that act on their own,14,45,,,0.3111111111111111,0.1952869926365341,0.45664805577366824,,"Share, Wilson interval",Talk about maintenance
+M03,Advisory or approval only,14,101,,,0.13861386138613863,0.08439988610512009,0.21931068010467694,,"Share, Wilson interval",Talk about maintenance
+M03,Prospective data or a pilot,2,20,,,0.1,0.027866481213768224,0.3010336452284873,,"Share, Wilson interval",Talk about maintenance
+M04,Acts v does not act,14,45,14.0,101.0,0.1724972497249725,0.03133350447958205,0.32780390565923406,0.021867772369809614,"Risk difference, Fisher",Talk about maintenance
+M04,Multi-agent v single-agent,18,90,8.0,39.0,-0.00512820512820511,-0.17067066298778233,0.13027922159678665,1.0,"Risk difference, Fisher",Talk about maintenance
+M04,Real patient data v none,12,96,17.0,51.0,-0.20833333333333331,-0.354863956127769,-0.06885207657450965,0.004166638173335961,"Risk difference, Fisher",Talk about maintenance
+M04,Prospective data v none,2,19,27.0,128.0,-0.10567434210526316,-0.21492007216110826,0.11194062228695198,0.36729419502052946,"Risk difference, Fisher",Talk about maintenance
+M04,Names a law or standard v not,9,25,20.0,122.0,0.1960655737704918,0.021276960521918603,0.39855893948504806,0.049260152636393564,"Risk difference, Fisher",Talk about maintenance
+K01,Better,83,97,,,0.8556701030927835,0.7722059515958346,0.9120364305248829,,"Share, Wilson interval",Studies with a non-agentic comparison
+K01,Mixed or equal,13,97,,,0.13402061855670103,0.0800245668040993,0.21589993854994483,,"Share, Wilson interval",Studies with a non-agentic comparison
+K01,Worse,1,97,,,0.010309278350515464,0.0018221648082868518,0.05610499024289903,,"Share, Wilson interval",Studies with a non-agentic comparison
+K01,Not stated,0,97,,,0.0,0.0,0.03809404252594769,,"Share, Wilson interval",Studies with a non-agentic comparison
+K02,"Better, where a result is stated",83,97,,,0.8556701030927835,0.7722059515958346,0.9120364305248829,,"Share, Wilson interval",
+K03,Uncertainty reported v not,58,70,25.0,27.0,-0.0973544973544973,-0.2149740445300875,0.07716376913886641,0.33699476075219975,"Risk difference, Fisher","Reports the agent as better, where a result is stated"
+K03,Real patient data v none,56,66,27.0,31.0,-0.022482893450635366,-0.15343225319079942,0.15054080046152318,1.0,"Risk difference, Fisher","Reports the agent as better, where a result is stated"
+K03,Expert evaluation v none,32,38,51.0,59.0,-0.022301516503122287,-0.18246910618134976,0.11561768097308786,0.7744671104156222,"Risk difference, Fisher","Reports the agent as better, where a result is stated"
+K03,Multi-agent v single-agent,49,56,22.0,25.0,-0.0050000000000000044,-0.141064316483593,0.18532561290015293,1.0,"Risk difference, Fisher","Reports the agent as better, where a result is stated"
+K03,Prospective data v none,8,10,75.0,87.0,-0.06206896551724128,-0.37714822400567233,0.10603382682821455,0.6341016268957717,"Risk difference, Fisher","Reports the agent as better, where a result is stated"
+K04,"Better, but no interval, spread or test found",25,83,,,0.30120481927710846,0.21310689683441345,0.40689027446902215,,"Share, Wilson interval",
+K04,"Better, but no real patient data",27,83,,,0.3253012048192771,0.23419333708259782,0.43186478315375454,,"Share, Wilson interval",
+K04,"Better, with real data, expert evaluation and uncertainty",18,83,,,0.21686746987951808,0.14181562277368154,0.31696822726454466,,"Share, Wilson interval",
+N01,Images or signals,3,147,,,2764.0,1832.0,4103.0,,Median and quartiles of the main evaluation size,
+N01,"Patients, cases or records",54,147,,,549.0,157.75,3073.5,,Median and quartiles of the main evaluation size,
+N01,Questions or tasks,36,147,,,302.5,53.0,1218.25,,Median and quartiles of the main evaluation size,
+N01,Simulated runs,7,147,,,1350.0,903.0,2850.0,,Median and quartiles of the main evaluation size,
+N01,People who used it,19,147,,,27.0,14.0,37.5,,Median and quartiles of the main evaluation size,
+N01,Size not stated or not clear,28,147,,,0.19047619047619047,0.1352002708222827,0.2615173112572431,,"Share, Wilson interval",
+N02,Experts per study,51,60,,,4.0,3.0,9.5,,Median and quartiles,k1 of n1: studies that give a clear number
+N02,Three experts or fewer,22,51,,,0.43137254901960786,0.3050123610790954,0.5673469789069776,,"Share, Wilson interval",
+N02,Expert evaluation without a clear number,9,60,,,0.15,0.08097440580167739,0.2611458906977855,,"Share, Wilson interval",
+L01,Several countries,48,147,,,0.32653061224489793,0.2559823897760879,0.40591427710364636,,"Share, Wilson interval",
+L02,USA,80,147,,,0.54421768707483,0.4636045520221076,0.6225786505379604,,"Share, Wilson interval",
+L02,China,36,147,,,0.24489795918367346,0.18246265666962241,0.3203265593299867,,"Share, Wilson interval",
+L02,UK,11,147,,,0.07482993197278912,0.04229500478273306,0.1290203552166155,,"Share, Wilson interval",
+L02,India,7,147,,,0.047619047619047616,0.023255417425864768,0.09502412561344212,,"Share, Wilson interval",
+L02,Singapore,6,147,,,0.04081632653061224,0.018838561435727368,0.08618202736356909,,"Share, Wilson interval",
+L02,South Korea,6,147,,,0.04081632653061224,0.018838561435727368,0.08618202736356909,,"Share, Wilson interval",
+L02,Germany,6,147,,,0.04081632653061224,0.018838561435727368,0.08618202736356909,,"Share, Wilson interval",
+L02,Italy,5,147,,,0.034013605442176874,0.014614424794915794,0.07714720976437026,,"Share, Wilson interval",
+L02,Canada,5,147,,,0.034013605442176874,0.014614424794915794,0.07714720976437026,,"Share, Wilson interval",
+L02,Hong Kong,5,147,,,0.034013605442176874,0.014614424794915794,0.07714720976437026,,"Share, Wilson interval",
+L02,Ireland,3,147,,,0.02040816326530612,0.0069645133345185885,0.058279212744746595,,"Share, Wilson interval",
+L02,Australia,3,147,,,0.02040816326530612,0.0069645133345185885,0.058279212744746595,,"Share, Wilson interval",
+L02,Switzerland,3,147,,,0.02040816326530612,0.0069645133345185885,0.058279212744746595,,"Share, Wilson interval",
+L02,France,3,147,,,0.02040816326530612,0.0069645133345185885,0.058279212744746595,,"Share, Wilson interval",
+L02,Japan,3,147,,,0.02040816326530612,0.0069645133345185885,0.058279212744746595,,"Share, Wilson interval",
+X01,Pairs of fields tested,110,810,,,,,,,"Cramer's V, 9,999 permutations, Benjamini-Hochberg 5%",Median strength 0.08. 10 pairs that are linked by definition are left out
+T01,Real-world / prospective validation,90,147,,,0.6122448979591837,0.5315787115011819,0.6871940334589901,,"Share, Wilson interval",
+T01,"Small or narrow data, generalizability",52,147,,,0.35374149659863946,0.28107374299964316,0.4338587408401329,,"Share, Wilson interval",
+T01,"Hallucination, errors and safety",50,147,,,0.3401360544217687,0.2684943603289964,0.41992021503075877,,"Share, Wilson interval",
+T01,Multimodality,48,147,,,0.32653061224489793,0.2559823897760879,0.40591427710364636,,"Share, Wilson interval",
+T01,"Privacy, regulation and ethics",33,147,,,0.22448979591836735,0.16455200609184534,0.29846034718773257,,"Share, Wilson interval",
+T01,Long-term memory / longitudinal care,33,147,,,0.22448979591836735,0.16455200609184534,0.29846034718773257,,"Share, Wilson interval",
+T01,"Cost, latency and scalability",32,147,,,0.21768707482993196,0.15862956700884095,0.2911238320307265,,"Share, Wilson interval",
+T01,Bias and fairness,27,147,,,0.1836734693877551,0.12941290260642646,0.25404572523308894,,"Share, Wilson interval",
+T01,Explainability and transparency,26,147,,,0.17687074829931973,0.1236557603722161,0.24654391322728886,,"Share, Wilson interval",
+T01,EHR / workflow integration,24,147,,,0.16326530612244897,0.11223750811999308,0.23144425699949098,,"Share, Wilson interval",
+T01,Dependence on closed models / reproducibility,19,147,,,0.1292517006802721,0.0843305183468415,0.1930564755725905,,"Share, Wilson interval",
+T01,Clinician / human evaluation,14,147,,,0.09523809523809523,0.057580719706139864,0.15351150301323996,,"Share, Wilson interval",
+T01,Human oversight and autonomy,11,147,,,0.07482993197278912,0.04229500478273306,0.1290203552166155,,"Share, Wilson interval",
