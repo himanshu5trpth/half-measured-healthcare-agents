@@ -112,7 +112,7 @@ This release is designed to be checked, not quoted from memory.
 
 **What are the main limitations?** Two authors searched eight sources and resolved inclusion by discussion; there is no agreement statistic, and some entries may be wrong. Scopus, Web of Science, and Embase were not searched. The data record what papers report.
 
-**Does the dataset contain patient data?** No. It describes published papers and preprints. The website demo uses illustrative cases and outputs written in advance.
+**Does the dataset contain patient data?** No. It describes published papers and preprints. The website demo uses illustrative cases.
 
 **How should I cite it?** Use the citation under [How to cite this work](#how-to-cite-this-work) and include the dataset version or access date.
 
@@ -123,7 +123,7 @@ This release is designed to be checked, not quoted from memory.
 - The review did not search Scopus, Web of Science, or Embase. Two authors searched eight sources and settled inclusion by discussion; there is no agreement statistic. Some entries can be wrong.
 - The ACM Digital Library supplies most studies from 2024, so trends over the years need care.
 - This is not medical advice, a ranking, or a certificate.
-- The demo shows illustrative cases with outputs written in advance. No patient data are in this repository.
+- The demo shows illustrative cases. No patient data are in this repository.
 
 ## How to cite this work
 
