@@ -35,12 +35,12 @@ test('?mode=verbose persists across tabs, and the switch stands on the cards and
   await expect(page.locator('.hm-only-verbose').first()).toBeHidden();
 });
 
-test('concise is the start, and the help says what each mode shows', async ({ page }) => {
+test('Everyday terms is the default, and the help says what each mode shows', async ({ page }) => {
   await page.goto('results/');
   const place = page.locator('[data-place="findings"]');
   await expect(place.locator('[data-mode-option="concise"]')).toHaveAttribute('aria-pressed', 'true');
-  await place.getByRole('button', { name: 'What Concise and Verbose show' }).click();
-  await expect(place.getByTestId('mode-help')).toContainText('Also the intervals');
+  await place.getByRole('button', { name: 'How Everyday terms and Research terms differ' }).click();
+  await expect(place.getByTestId('mode-help')).toContainText('Includes intervals');
   await page.keyboard.press('Escape');
   await expect(place.getByTestId('mode-help')).toHaveCount(0);
 });
@@ -77,4 +77,15 @@ test('command palette opens with Ctrl+K and searches local data', async ({ page 
   await expect(palette.getByRole('option').first()).toContainText('Amagai');
   await page.keyboard.press('Escape');
   await expect(palette).toBeHidden();
+});
+
+test('blueprint opens the demo stories and keeps the selected terminology', async ({ page }) => {
+  await page.goto('blueprint/');
+  await page.getByTestId('blueprint-tour').getByRole('link', { name: 'Play Demo Story' }).click();
+  await expect(page.getByTestId('opening-allow')).toBeVisible();
+  const names = page.locator('[data-place="names"]').first();
+  await names.getByRole('button', { name: 'Research terms', exact: true }).click();
+  await expect(names.getByRole('button', { name: 'Research terms', exact: true })).toHaveAttribute('aria-pressed', 'true');
+  await page.goto('results/');
+  await expect(page.locator('[data-place="findings"] [data-mode-option="verbose"]').first()).toHaveAttribute('aria-pressed', 'true');
 });
