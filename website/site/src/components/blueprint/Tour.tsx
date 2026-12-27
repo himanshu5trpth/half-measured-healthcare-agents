@@ -64,7 +64,7 @@ export default function Tour({ tourIndex, onStart, onPrev, onNext, onLeave }: To
           </p>
         </div>
         <div className="bp-tour-actions">
-          <a className="hm-btn hm-btn-sm" href={BASE}>
+          <a className="hm-btn hm-btn-sm" href={`${BASE}?story=triage`}>
             <Play size={15} aria-hidden="true" />
             Play Demo Story
           </a>
